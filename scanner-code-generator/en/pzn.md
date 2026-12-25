@@ -22,8 +22,8 @@ The PZN Barcode Generator operates by converting the PZN number into a scannable
 
 1. **Access the Tool**: Visit the [PZN Barcode Generator](https://www.inayam.co/barcode/pzn) page.
 2. **Input the PZN**: Enter the desired PZN number in the provided text field.
-3. **Generate the Barcode**: Click on the "Generate" button to create your barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use on your product packaging.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your product packaging.
 
 ## Best Practices for Optimal Usage of the PZN Barcode Generator
 
@@ -35,7 +35,7 @@ The PZN Barcode Generator operates by converting the PZN number into a scannable
 
 ## Technical Details of the PZN Barcode Generator
 
-- **Input Fields**: The tool requires two text fields for inputting the PZN numbers.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output Format**: The generated barcodes are available in various formats suitable for different applications.
 - **Limitations**: The tool is designed specifically for PZN barcodes and may not support other barcode formats. Ensure that you are using the correct PZN format to avoid errors.
 

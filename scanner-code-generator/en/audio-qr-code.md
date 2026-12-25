@@ -22,7 +22,7 @@ This tool generates a QR code that links directly to an audio file hosted online
 
 1. **Access the Tool**: Visit the [Audio QR Code tool](https://www.inayam.co/barcode/audio-qr-code).
 2. **Input Your Audio URL**: Enter the URL of the audio file you wish to share in the provided configuration field.
-3. **Generate QR Code**: Click on the button to create your QR code.
+3. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 4. **Download or Share**: Once generated, download the QR code image or share it directly through your preferred channels.
 5. **Test the QR Code**: Always scan the QR code yourself to ensure it directs to the correct audio file.
 

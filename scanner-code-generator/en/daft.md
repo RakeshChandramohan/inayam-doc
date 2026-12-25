@@ -19,7 +19,7 @@ The Custom 4 State Symbology Tool works by allowing users to input specific text
 ### Usage Guide
 1. **Access the Tool**: Visit the [Custom 4 State Symbology Tool](https://www.inayam.co/barcode/daft).
 2. **Input Your Data**: Enter the text you wish to encode in the provided input fields.
-3. **Generate the Barcode**: Click the “Generate” button to create your custom barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download Your Barcode**: Once generated, you can download the barcode for use in your postal applications.
 
 ### Best Practices for Optimal Usage
@@ -41,7 +41,7 @@ The Custom 4 State Symbology Tool utilizes a specific encoding method that allow
    - 4 State Symbology is a type of barcode encoding used primarily for postal applications, allowing for efficient scanning and processing of postal data.
 
 2. **How do I generate a barcode using this tool?**
-   - Simply enter the desired text in the input fields and click “Generate” to create your custom barcode.
+   - Simply enter the desired text in the input fields; the barcode appears as you type.
 
 3. **Can I use the generated barcodes for commercial purposes?**
    - Yes, the generated barcodes can be used for commercial applications, provided they meet postal standards.
@@ -53,4 +53,4 @@ The Custom 4 State Symbology Tool utilizes a specific encoding method that allow
    - Yes, there may be character limits based on the specifications of the 4 State Symbology. Please refer to the tool’s guidelines for more information.
 
 ### Call to Action
-Start using the Custom 4 State Symbology Tool now to generate your unique postal barcodes and enhance your mailing efficiency. Calculate your results instantly and streamline your postal operations today!
+Start using the Custom 4 State Symbology Tool now to generate your unique postal barcodes and enhance your mailing efficiency. Create your barcode now and streamline your postal operations today!

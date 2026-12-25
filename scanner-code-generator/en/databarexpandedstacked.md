@@ -21,8 +21,8 @@ The GS1 DataBar Expanded Stacked barcode is a powerful tool for encoding detaile
 
 1. **Access the Tool**: Visit the [GS1 DataBar Expanded Stacked Generator](https://www.inayam.co/barcode/databarexpandedstacked).
 2. **Input Data**: Enter the required text in the designated fields. This may include product codes, descriptions, or any other relevant information.
-3. **Generate Barcode**: Click on the "Generate" button to create your barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use on your products.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your products.
 
 ### Best Practices for Optimal Usage of the GS1 DataBar Expanded Stacked Tool
 
@@ -48,7 +48,7 @@ The GS1 DataBar Expanded Stacked barcode is a powerful tool for encoding detaile
    - The GS1 DataBar Expanded Stacked is a barcode format that allows for compact data encoding, ideal for products with limited labeling space.
 
 2. **How do I generate a GS1 DataBar Expanded Stacked barcode?**
-   - Simply enter the required text in the tool's input fields and click "Generate" to create your barcode.
+   - Simply enter the required text in the tool's input fields; the barcode appears as you type.
 
 3. **What types of data can be encoded?**
    - You can encode GTINs, expiration dates, batch numbers, and other relevant product information.
@@ -57,8 +57,8 @@ The GS1 DataBar Expanded Stacked barcode is a powerful tool for encoding detaile
    - Yes, the GS1 DataBar Expanded Stacked can encode up to 74 characters, depending on the data type.
 
 5. **Can I print the generated barcode?**
-   - Yes, you can download the barcode image or print it directly from the tool.
+   - Yes, you can download the barcode as PNG, JPG, SVG or PDF and print it.
 
 ### Start Using the Tool Now!
 
-Unlock the potential of efficient data encoding with our **GS1 DataBar Expanded Stacked Generator**. [Calculate your results instantly](https://www.inayam.co/barcode/databarexpandedstacked) and enhance your product labeling today!
+Unlock the potential of efficient data encoding with our **GS1 DataBar Expanded Stacked Generator**. [Create your barcode now](https://www.inayam.co/barcode/databarexpandedstacked) and enhance your product labeling today!

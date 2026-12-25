@@ -22,8 +22,8 @@ A UPC-A Composite barcode combines a standard UPC-A barcode with an additional c
 
 1. **Access the Tool**: Visit the [UPC-A Composite Barcode Generator](https://www.inayam.co/barcode/upcacomposite).
 2. **Input Product Information**: Enter the required text fields, including the primary UPC-A code and any additional product details.
-3. **Generate Barcode**: Click the "Generate" button to create your composite barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use on your products.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your products.
 
 ## Best Practices for Optimal Usage
 
@@ -36,7 +36,7 @@ A UPC-A Composite barcode combines a standard UPC-A barcode with an additional c
 ## Technical Details of the UPC-A Composite Barcode Tool
 
 - **Tool Type**: GS1Comp
-- **Configuration Fields**: The tool requires two text inputs: the primary UPC-A code and the additional product information.
+- **Configuration Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The tool is designed specifically for UPC-A composite barcodes and may not support other barcode formats. Ensure that your product information complies with GS1 standards for optimal results.
 
 ## FAQs
@@ -45,7 +45,7 @@ A UPC-A Composite barcode combines a standard UPC-A barcode with an additional c
    - A UPC-A Composite Barcode is a barcode that combines a standard UPC-A barcode with additional information about a product, often used for multi-component items.
 
 2. **How do I generate a UPC-A Composite Barcode?**
-   - Simply enter the required product information in the input fields on the UPC-A Composite Barcode Generator and click "Generate."
+   - Simply enter the required product information in the input fields on the UPC-A Composite Barcode Generator; the barcode appears as you type.
 
 3. **Can I use the generated barcode for retail purposes?**
    - Yes, the generated UPC-A Composite Barcode is compatible with most retail systems and can be used for product tracking and sales.

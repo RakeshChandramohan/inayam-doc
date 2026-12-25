@@ -22,8 +22,8 @@ The EAN-13 barcode consists of 13 digits, which include a country code, manufact
 
 1. **Access the Tool**: Visit [EAN-13 Barcode Generator](https://www.inayam.co/barcode/ean13).
 2. **Input Your Data**: Enter the required text in the designated fields. This typically includes your product identifier and any additional information you wish to encode.
-3. **Generate Barcode**: Click on the "Generate" button to create your EAN-13 barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use on your product packaging.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your product packaging.
 
 ### Best Practices for Optimal Usage of the EAN-13 Barcode Generator
 
@@ -35,7 +35,7 @@ The EAN-13 barcode consists of 13 digits, which include a country code, manufact
 ### Technical Details of the EAN-13 Barcode Tool
 
 - **Tool Type**: 1D Barcode Generator
-- **Configuration Fields**: Two text input fields for entering product information.
+- **Configuration Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The EAN-13 barcode must adhere to the 13-digit format. Ensure that the input does not exceed this limit, as it may lead to generation errors.
 
 ### Frequently Asked Questions (FAQs)
@@ -44,7 +44,7 @@ The EAN-13 barcode consists of 13 digits, which include a country code, manufact
    - An EAN-13 barcode is a 13-digit standard used globally for product identification, facilitating easy scanning and tracking in retail environments.
 
 2. **How do I generate an EAN-13 barcode?**
-   - Simply enter the required text in the input fields on our EAN-13 Barcode Generator tool and click "Generate" to create your barcode.
+   - Simply enter the required text in the input fields on our EAN-13 Barcode Generator tool; the barcode appears as you type.
 
 3. **Can I customize my EAN-13 barcode?**
    - Yes, you can input specific product information in the text fields to customize your barcode.
@@ -57,4 +57,4 @@ The EAN-13 barcode consists of 13 digits, which include a country code, manufact
 
 ### Start Using the EAN-13 Barcode Generator Now!
 
-Enhance your product identification process with our EAN-13 Barcode Generator. Generate your barcodes instantly and ensure your products are ready for global distribution. [Calculate your results instantly!](https://www.inayam.co/barcode/ean13)
+Enhance your product identification process with our EAN-13 Barcode Generator. Generate your barcodes instantly and ensure your products are ready for global distribution. [Create your barcode now!](https://www.inayam.co/barcode/ean13)

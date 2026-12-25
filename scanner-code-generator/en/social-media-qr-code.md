@@ -22,7 +22,7 @@ This tool generates a QR code that, when scanned, redirects users to a specified
 
 1. **Visit the Tool**: Go to [Social Media QR Code Tool](https://www.inayam.co/barcode/social-media-qr-code).
 2. **Input Your Profile URL**: Enter the URL of your social media profile or the specific post you want to share in the configuration field.
-3. **Generate QR Code**: Click the button to create your QR code.
+3. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 4. **Download and Share**: Once generated, download the QR code and use it in your marketing materials, websites, or social media posts.
 
 ### Best Practices for Optimal Usage
@@ -45,7 +45,7 @@ This tool generates a QR code that, when scanned, redirects users to a specified
    - A Social Media QR Code is a QR code that links directly to a social media profile or post, allowing users to access it quickly by scanning the code.
 
 2. **How do I create a Social Media QR Code?**
-   - Simply enter your social media profile URL in the provided field on the tool, and click to generate your QR code.
+   - Simply enter your social media profile URL in the provided field on the tool; the QR code appears as you type.
 
 3. **Can I customize my QR code?**
    - Yes, you can customize the appearance of your QR code to align with your branding.
@@ -58,4 +58,4 @@ This tool generates a QR code that, when scanned, redirects users to a specified
 
 ### Start Using the Tool Now!
 
-Enhance your social media engagement effortlessly with our **Social Media QR Code** tool. **Calculate your results instantly** and watch your online presence grow!
+Enhance your social media engagement effortlessly with our **Social Media QR Code** tool. **Create your QR code now** and watch your online presence grow!

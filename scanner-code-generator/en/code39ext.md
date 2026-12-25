@@ -20,8 +20,8 @@ Code 39 Extended is an enhancement of the traditional Code 39 barcode, which sup
 Using the **Code 39 Extended Barcode Generator** is straightforward:
 1. **Visit the Tool**: Go to [Code 39 Extended Barcode Generator](https://www.inayam.co/barcode/code39ext).
 2. **Input Text**: Enter the text you wish to encode in the provided field. You can input any ASCII character.
-3. **Generate Barcode**: Click the "Generate" button to create your barcode instantly.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for your use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for your use.
 
 ### Best Practices for Optimal Usage
 - **Check Character Limitations**: Ensure that the text you input adheres to the limitations of the Code 39 Extended format.
@@ -41,7 +41,7 @@ Using the **Code 39 Extended Barcode Generator** is straightforward:
    Code 39 Extended is a barcode format that supports full ASCII encoding, allowing for a wider range of characters than standard Code 39.
 
 2. **How do I generate a barcode?**
-   Simply enter your desired text in the input field and click the "Generate" button to create your barcode instantly.
+   Simply enter your desired text in the input field; the barcode appears as you type.
 
 3. **Can I use special characters in my barcode?**
    Yes, the Code 39 Extended format allows for the inclusion of all ASCII characters, including special symbols and punctuation.
@@ -55,4 +55,4 @@ Using the **Code 39 Extended Barcode Generator** is straightforward:
 ### Conclusion
 The **Code 39 Extended Barcode Generator** is an invaluable tool for anyone needing to create barcodes with full ASCII support. With its user-friendly interface and instant generation capabilities, you can streamline your operations and enhance your data management. 
 
-**Start using the tool now** and experience the efficiency of generating custom barcodes tailored to your needs. **Calculate your results instantly** and take your barcode generation to the next level!
+**Start using the tool now** and experience the efficiency of generating custom barcodes tailored to your needs. **Create your barcode now** and take your barcode generation to the next level!

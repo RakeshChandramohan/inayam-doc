@@ -22,8 +22,8 @@ The ISSN (International Standard Serial Number) is an eight-digit number that se
 
 1. **Access the Tool**: Visit the [ISSN Barcode Generator](https://www.inayam.co/barcode/issn) page.
 2. **Input Fields**: Enter the required information in the provided text fields. Typically, this includes the ISSN number and any additional details you wish to include.
-3. **Generate Barcode**: Click the "Generate" button to create your ISSN barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use in your publications.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use in your publications.
 
 ## Best Practices for Optimal Usage of the ISSN Tool
 
@@ -36,7 +36,7 @@ The ISSN (International Standard Serial Number) is an eight-digit number that se
 ## Technical Details of the ISSN Tool
 
 - **Tool Type**: POS (Point of Sale)
-- **Configuration Fields**: The tool requires two text input fields for the ISSN number and any additional information.
+- **Configuration Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The tool is designed specifically for ISSN barcodes and may not support other barcode formats. Ensure that the ISSN entered is valid and follows the standard format.
 
 ## FAQs
@@ -45,7 +45,7 @@ The ISSN (International Standard Serial Number) is an eight-digit number that se
    - An ISSN (International Standard Serial Number) is an eight-digit number used to uniquely identify serial publications like journals and magazines.
 
 2. **How do I generate an ISSN barcode?**
-   - Simply enter your ISSN number in the tool's input fields and click "Generate" to create your barcode.
+   - Simply enter your ISSN number in the tool's input fields; the barcode appears as you type.
 
 3. **Can I use the ISSN barcode for digital publications?**
    - Yes, the ISSN barcode can be used for both print and digital formats, enhancing the discoverability of your publication.

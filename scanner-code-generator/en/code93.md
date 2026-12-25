@@ -22,7 +22,7 @@ Code 93 is a barcode symbology that supports a wide range of characters, includi
 To use the **Code 93 Barcode Generator**, follow these simple steps:
 
 1. **Input Text**: Enter the text you wish to encode in the provided input field. Ensure that the text complies with the limitations of Code 93.
-2. **Generate Barcode**: Click on the "Generate" button to create your barcode.
+2. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 3. **Download or Print**: Once the barcode is generated, you can download it for digital use or print it for physical applications.
 
 ### Best Practices for Optimal Usage
@@ -44,7 +44,7 @@ To use the **Code 93 Barcode Generator**, follow these simple steps:
    Code 93 is a barcode symbology that allows for high-density encoding of alphanumeric characters, making it suitable for various applications.
 
 2. **How do I generate a Code 93 barcode?**
-   Simply enter the text you wish to encode in the input field and click the "Generate" button.
+   Simply enter the text you wish to encode in the input field; the barcode appears as you type.
 
 3. **What are the limitations of Code 93?**
    Code 93 has a maximum character limit and supports only a specific set of characters. Ensure your input adheres to these limitations.

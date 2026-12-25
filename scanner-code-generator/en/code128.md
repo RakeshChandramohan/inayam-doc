@@ -19,8 +19,8 @@ Code 128 is a linear barcode symbology that can encode all 128 ASCII characters.
 To use the Code 128 Barcode Generator, follow these simple steps:
 1. **Access the Tool**: Visit our [Code 128 Barcode Generator](https://www.inayam.co/barcode/code128) page.
 2. **Input Your Data**: Enter the text you wish to encode in the provided input field. Ensure that your data is within the limitations of the Code 128 format.
-3. **Generate the Barcode**: Click on the "Generate" button to create your barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for your use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for your use.
 
 ### Best Practices for Optimal Usage
 - **Limitations**: Be mindful of the character limit when entering data. Code 128 can encode a maximum of 48 characters efficiently.
@@ -42,13 +42,13 @@ By utilizing our **Code 128 Barcode Generator**, you can create versatile barcod
    Code 128 is a high-density linear barcode format that can encode alphanumeric characters and is widely used in various industries.
 
 2. **How do I generate a Code 128 barcode?**
-   Simply enter your desired text in the input field on our [Code 128 Barcode Generator](https://www.inayam.co/barcode/code128) page and click "Generate."
+   Simply enter your desired text in the input field on our [Code 128 Barcode Generator](https://www.inayam.co/barcode/code128) page; the barcode appears as you type.
 
 3. **What are the limitations of Code 128?**
    Code 128 can efficiently encode a maximum of 48 characters. Ensure your data fits within this limit for optimal results.
 
 4. **Can I print the generated barcodes?**
-   Yes, you can download the generated barcode image and print it directly for your use.
+   Yes, you can download the barcode as PNG, JPG, SVG or PDF and print it.
 
 5. **Is the Code 128 Barcode Generator free to use?**
    Yes, our Code 128 Barcode Generator is completely free and easy to use for anyone needing to create barcodes.

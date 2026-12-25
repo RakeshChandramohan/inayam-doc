@@ -24,8 +24,8 @@ Using the DotCode Barcode Generator is straightforward:
 
 1. **Access the Tool**: Visit the [DotCode Barcode Generator](https://www.inayam.co/barcode/dotcode).
 2. **Input Text**: Enter the desired text in the provided input fields. This text will be encoded into the DotCode barcode.
-3. **Generate Barcode**: Click on the "Generate" button to create your DotCode barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for immediate use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for immediate use.
 
 ## Best Practices for Optimal Usage
 
@@ -47,7 +47,7 @@ Using the DotCode Barcode Generator is straightforward:
    - DotCode is a 2D barcode format designed for high-speed industrial printing, allowing for efficient product marking and inventory management.
 
 2. **How do I generate a DotCode barcode?**
-   - Simply enter your desired text in the input fields on the DotCode Barcode Generator page and click "Generate."
+   - Simply enter your desired text in the input fields on the DotCode Barcode Generator page; the barcode appears as you type.
 
 3. **Can I customize the text in my DotCode barcode?**
    - Yes, you can customize the text in the input fields to suit your specific needs.
@@ -60,4 +60,4 @@ Using the DotCode Barcode Generator is straightforward:
 
 ## Conclusion
 
-Start using the **DotCode Barcode Generator** now to enhance your industrial printing processes. Generate your DotCode barcodes instantly and experience the benefits of high-speed, reliable barcode creation. Don’t miss out on optimizing your product marking and inventory management—calculate your results instantly!
+Start using the **DotCode Barcode Generator** now to enhance your industrial printing processes. Generate your DotCode barcodes instantly and experience the benefits of high-speed, reliable barcode creation. Don’t miss out on optimizing your product marking and inventory management—create your barcode now!

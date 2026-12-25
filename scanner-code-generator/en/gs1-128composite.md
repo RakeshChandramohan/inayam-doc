@@ -21,8 +21,8 @@ The GS1-128 barcode is a standard used globally for encoding product information
 
 1. **Access the Tool**: Visit the [GS1-128 Composite Barcode Generator](https://www.inayam.co/barcode/gs1-128composite).
 2. **Input Data**: Enter the required information in the provided fields. This typically includes the primary data and any supplementary data you wish to encode.
-3. **Generate Barcode**: Click the "Generate" button to create your barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for your use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for your use.
 
 ### Best Practices for Optimal Usage
 
@@ -34,7 +34,7 @@ The GS1-128 barcode is a standard used globally for encoding product information
 ### Technical Details
 
 - **Tool Type**: GS1Comp
-- **Input Fields**: Two text fields for primary and supplementary data.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The tool may have limitations on the length of the input data. Ensure that your data fits within the specified parameters.
 
 ### FAQs

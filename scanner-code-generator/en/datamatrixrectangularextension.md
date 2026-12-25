@@ -20,7 +20,7 @@ This tool utilizes a 2D barcode format, which allows for the encoding of a large
 To use the **Data Matrix Rectangular Extension** tool, follow these simple steps:
 1. **Access the Tool**: Visit [Data Matrix Rectangular Extension Barcode Generator](https://www.inayam.co/barcode/datamatrixrectangularextension).
 2. **Input Data**: Enter the text or data you wish to encode in the provided fields.
-3. **Generate Barcode**: Click on the "Generate" button to create your barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download**: Once generated, you can download the barcode image for your use.
 
 ### Best Practices for Optimal Usage
@@ -31,7 +31,7 @@ To use the **Data Matrix Rectangular Extension** tool, follow these simple steps
 
 ### Technical Details
 - **Tool Type**: 2D Barcode Generator
-- **Input Fields**: Two text fields for data entry
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: Ensure that the data entered does not exceed the maximum encoding capacity of the rectangular Data Matrix format to avoid generation errors.
 
 ### FAQs
@@ -40,7 +40,7 @@ To use the **Data Matrix Rectangular Extension** tool, follow these simple steps
    - It is an advanced version of the Data Matrix barcode that allows for more data to be encoded in a rectangular format.
 
 2. **How do I generate a barcode using this tool?**
-   - Simply enter your data in the input fields and click "Generate" to create your barcode.
+   - Simply enter your data in the input fields; the barcode appears as you type.
 
 3. **Can I customize the size of the barcode?**
    - Yes, the tool allows for customization options to tailor the barcode to your specific needs.
@@ -52,4 +52,4 @@ To use the **Data Matrix Rectangular Extension** tool, follow these simple steps
    - Yes, while the tool supports complex data structures, it is important to stay within the limitations of the Data Matrix format to ensure successful generation.
 
 ### Call to Action
-Start using the **Data Matrix Rectangular Extension** tool now to create your advanced barcodes! Enhance your data encoding capabilities and streamline your operations today. Calculate your results instantly and experience the efficiency of our barcode generator!
+Start using the **Data Matrix Rectangular Extension** tool now to create your advanced barcodes! Enhance your data encoding capabilities and streamline your operations today. Create your barcode now and experience the efficiency of our barcode generator!

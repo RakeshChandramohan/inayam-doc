@@ -22,7 +22,7 @@ The GS1 DataBar Limited Composite is a barcode format that combines a traditiona
 
 1. **Visit the Tool**: Go to the [GS1 DataBar Limited Composite Generator](https://www.inayam.co/barcode/databarlimitedcomposite).
 2. **Input Data**: Enter the required text in the provided fields. This typically includes the main item identifier and any additional information you wish to encode.
-3. **Generate Barcode**: Click on the generate button to create your barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download**: Once generated, you can download the barcode image for printing or digital use.
 
 ### Best Practices for Optimal Usage
@@ -43,7 +43,7 @@ The GS1 DataBar Limited Composite is a barcode format that combines a traditiona
    - It is a barcode format that combines a traditional DataBar with additional data layers for enhanced item identification.
 
 2. **How do I generate a GS1 DataBar Limited Composite barcode?**
-   - Simply enter your data into the input fields on the tool page and click generate.
+   - Simply enter your data into the input fields on the tool page; the barcode appears as you type.
 
 3. **Can I use this tool for large items?**
    - This tool is optimized for small items; larger items may require different barcode formats.
@@ -56,4 +56,4 @@ The GS1 DataBar Limited Composite is a barcode format that combines a traditiona
 
 ### Start Using the Tool Now!
 
-Unlock the potential of your product labeling with the GS1 DataBar Limited Composite Generator. Create your barcodes instantly and ensure your items are easily identifiable in the marketplace. [Calculate your results instantly!](https://www.inayam.co/barcode/databarlimitedcomposite)
+Unlock the potential of your product labeling with the GS1 DataBar Limited Composite Generator. Create your barcodes instantly and ensure your items are easily identifiable in the marketplace. [Create your barcode now!](https://www.inayam.co/barcode/databarlimitedcomposite)

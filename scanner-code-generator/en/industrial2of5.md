@@ -18,7 +18,7 @@ The Industrial 2 of 5 barcode generator works by encoding numerical data into a 
 ### Usage Guide
 1. **Access the Tool**: Visit the [Industrial 2 of 5 Barcode Generator](https://www.inayam.co/barcode/industrial2of5).
 2. **Input Data**: Enter the numerical data you wish to encode in the provided text fields.
-3. **Generate Barcode**: Click the 'Generate' button to create your barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download**: Once generated, you can download the barcode in various formats for printing or digital use.
 
 ### Best Practices for Optimal Usage
@@ -31,7 +31,7 @@ The Industrial 2 of 5 barcode generator works by encoding numerical data into a 
 ### Technical Details
 - **Tool Type**: 1D Barcode Generator
 - **Encoding Method**: 2 of 5
-- **Input Fields**: Two text fields for entering numerical data.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The Industrial 2 of 5 barcode only supports numeric characters (0-9) and is not suitable for encoding alphabetic or special characters.
 
 ### Frequently Asked Questions (FAQs)

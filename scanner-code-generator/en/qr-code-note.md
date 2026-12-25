@@ -22,7 +22,7 @@ QR codes (Quick Response codes) are two-dimensional barcodes that can be scanned
 
 1. **Visit the Tool**: Go to the [Plain Text QR Code Generator](https://www.inayam.co/barcode/qr-code-note).
 2. **Enter Your Text**: In the configuration field, input the text you want to encode.
-3. **Generate QR Code**: Click the "Generate" button to create your QR code.
+3. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 4. **Download**: Once generated, download the QR code image for use in your marketing materials, presentations, or anywhere else you need it.
 5. **Test the QR Code**: Before sharing, scan the QR code with your smartphone to ensure it directs to the correct text.
 

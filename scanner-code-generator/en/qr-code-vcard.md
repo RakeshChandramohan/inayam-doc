@@ -22,7 +22,7 @@ The vCard QR Code tool simplifies the process of creating a digital business car
 
 1. **Access the Tool**: Visit [vCard QR Code Tool](https://www.inayam.co/barcode/qr-code-vcard).
 2. **Input Your Details**: Fill in the required fields: full name, organization, email, and phone number.
-3. **Generate the QR Code**: Click the 'Generate' button to create your unique vCard QR code.
+3. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 4. **Download or Share**: Save the QR code image or share it directly through social media or email.
 
 ### Best Practices for Optimal Usage
@@ -60,4 +60,4 @@ While the vCard QR Code tool is highly effective, it does have limitations. The 
 
 ### Start Using the Tool Now!
 
-Enhance your networking experience with the vCard QR Code tool. **Calculate your results instantly** by generating your unique QR code today! By incorporating this innovative tool into your professional toolkit, you can ensure that your contact information is always just a scan away.
+Enhance your networking experience with the vCard QR Code tool. **Create your QR code now** by generating your unique QR code today! By incorporating this innovative tool into your professional toolkit, you can ensure that your contact information is always just a scan away.

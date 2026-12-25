@@ -23,7 +23,7 @@ QR codes, or Quick Response codes, are two-dimensional barcodes that can store a
 1. **Visit the QR Code Generator**: Go to [QR Code Generator](https://www.inayam.co/barcode/qrcode).
 2. **Input Your Data**: Enter the text or URL you want to encode in the provided fields.
 3. **Customize Your QR Code** (optional): Choose colors or add a logo to personalize your QR code.
-4. **Generate the QR Code**: Click the "Generate" button to create your QR code.
+4. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 5. **Download Your QR Code**: Save the generated QR code to your device for immediate use.
 
 ### Best Practices for Optimal Usage of the QR Code Generator
@@ -59,4 +59,4 @@ QR codes, or Quick Response codes, are two-dimensional barcodes that can store a
 
 ### Start Using the QR Code Generator Now!
 
-Create your own QR codes effortlessly and enhance your communication strategy. **Calculate your results instantly** by visiting our QR Code Generator today!
+Create your own QR codes effortlessly and enhance your communication strategy. **Create your QR code now** by visiting our QR Code Generator today!

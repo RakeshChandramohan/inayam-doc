@@ -18,7 +18,7 @@ The GS1 DataBar Stacked Composite barcode consists of two parts: the stacked bar
 ### Usage Guide
 1. **Access the Tool**: Visit the [GS1 DataBar Stacked Composite Generator](https://www.inayam.co/barcode/databarstackedcomposite).
 2. **Input Text**: Enter the required text values in the designated fields. Ensure that the information is accurate and formatted correctly.
-3. **Generate Barcode**: Click on the 'Generate' button to create your barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download**: Once generated, download the barcode image for your records or immediate use.
 
 ### Best Practices for Optimal Usage
@@ -29,7 +29,7 @@ The GS1 DataBar Stacked Composite barcode consists of two parts: the stacked bar
 
 ### Technical Details
 - **Barcode Type**: GS1 DataBar Stacked Composite
-- **Input Fields**: Two text fields for data entry
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output Format**: High-resolution barcode image for printing and digital use
 
 ### Frequently Asked Questions (FAQs)
@@ -38,7 +38,7 @@ The GS1 DataBar Stacked Composite barcode consists of two parts: the stacked bar
    - A GS1 DataBar Stacked Composite is a type of barcode that combines a stacked barcode with additional data layers for enhanced information storage.
 
 2. **How do I generate a GS1 DataBar Stacked Composite?**
-   - Simply enter the required text in the provided fields on our tool, click 'Generate', and download your barcode.
+   - Simply enter the required text in the provided fields on our tool, check the preview, and download your barcode.
 
 3. **Can I customize the data in the barcode?**
    - Yes, you can enter specific text values to customize the barcode according to your needs.
@@ -50,4 +50,4 @@ The GS1 DataBar Stacked Composite barcode consists of two parts: the stacked bar
    - While the GS1 DataBar Stacked Composite allows for extensive data storage, it’s essential to adhere to GS1 standards and guidelines for optimal results.
 
 ### Start Using the Tool Now!
-Unlock the potential of your product data with the **GS1 DataBar Stacked Composite Generator**. Create and manage your barcodes efficiently to enhance your business operations. **Calculate your results instantly!**
+Unlock the potential of your product data with the **GS1 DataBar Stacked Composite Generator**. Create and manage your barcodes efficiently to enhance your business operations. **Create your barcode now!**

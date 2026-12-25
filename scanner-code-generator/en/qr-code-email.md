@@ -23,7 +23,7 @@ The Email QR Code tool operates by encoding specific information into a QR code 
 1. **Visit the Tool**: Go to the [Email QR Code tool](https://www.inayam.co/barcode/qr-code-email).
 2. **Input Email Address**: Enter the email address you want the message to be sent to.
 3. **Set the Subject**: Customize the subject line of the email.
-4. **Generate QR Code**: Click the "Generate" button to create your QR code.
+4. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 5. **Download or Share**: Save the QR code image or share it directly to your audience.
 
 ## Best Practices for Optimal Usage of the Email QR Code Tool
@@ -67,4 +67,4 @@ The Email QR Code tool operates by encoding specific information into a QR code 
 
 Start using the Email QR Code tool now to enhance your communication strategy! Generate your QR code and make it easier for your audience to reach out to you instantly. 
 
-By utilizing the Email QR Code tool, you can streamline your communication efforts and improve engagement with your audience. Don't miss out on this opportunity to simplify your outreach—calculate your results instantly!
+By utilizing the Email QR Code tool, you can streamline your communication efforts and improve engagement with your audience. Don't miss out on this opportunity to simplify your outreach—create your QR code now!

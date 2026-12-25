@@ -22,8 +22,8 @@ The KIX Code tool simplifies the process of generating barcodes that comply with
 
 1. **Access the Tool**: Visit our KIX Code Barcode Generator [here](https://www.inayam.co/barcode/kix).
 2. **Input Parameters**: Enter the necessary text in the provided fields. Ensure that the information complies with postal requirements.
-3. **Generate Barcode**: Click on the "Generate" button to create your KIX code.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use on your mail items.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your mail items.
 5. **Track Your Mail**: Use the KIX code to track your mail through the Dutch postal system.
 
 ### Best Practices for Optimal Usage of the KIX Code Tool
@@ -37,7 +37,7 @@ The KIX Code tool simplifies the process of generating barcodes that comply with
 ### Technical Details of the KIX Code Tool
 
 - **Tool Type**: POST
-- **Configuration Fields**: Two text fields for input parameters.
+- **Configuration Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: Ensure that the text entered adheres to the character limits set by the Dutch postal service to avoid issues during mail processing.
 
 ### Frequently Asked Questions (FAQs)
@@ -46,7 +46,7 @@ The KIX Code tool simplifies the process of generating barcodes that comply with
    - A KIX Code is a barcode used by the Dutch postal service for sorting and tracking mail.
 
 2. **How do I generate a KIX Code?**
-   - Simply enter the required text in the input fields on our KIX Code Barcode Generator and click "Generate."
+   - Simply enter the required text in the input fields on our KIX Code Barcode Generator; the barcode appears as you type.
 
 3. **Can I use KIX Codes for international mail?**
    - KIX Codes are specifically designed for domestic mail within the Netherlands. For international shipments, please refer to the appropriate postal guidelines.
@@ -59,6 +59,6 @@ The KIX Code tool simplifies the process of generating barcodes that comply with
 
 ### Start Using the KIX Code Tool Now!
 
-Enhance your mail sorting and tracking processes with our KIX Code Barcode Generator. Create your KIX codes instantly and experience the benefits of efficient postal management. [Calculate your results instantly!](https://www.inayam.co/barcode/kix) 
+Enhance your mail sorting and tracking processes with our KIX Code Barcode Generator. Create your KIX codes instantly and experience the benefits of efficient postal management. [Create your barcode now!](https://www.inayam.co/barcode/kix) 
 
 By utilizing the KIX Code tool, you can ensure that your mail is sorted and tracked effectively, improving your overall shipping experience. Don't miss out on this essential resource for your mailing needs!

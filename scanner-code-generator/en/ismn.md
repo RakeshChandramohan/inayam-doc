@@ -22,8 +22,8 @@ The ISMN is an internationally recognized identifier for printed music. Each ISM
 
 1. **Access the Tool**: Visit the [ISMN Barcode Generator](https://www.inayam.co/barcode/ismn) page.
 2. **Input Fields**: Enter the required information in the provided text fields. This typically includes the title of the music publication and the relevant ISMN number.
-3. **Generate Barcode**: Click on the "Generate" button to create your ISMN barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use on your publications.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your publications.
 
 ## Best Practices for Optimal Usage of the ISMN Tool
 
@@ -35,7 +35,7 @@ The ISMN is an internationally recognized identifier for printed music. Each ISM
 
 ## Technical Details of the ISMN Tool
 
-- **Input Fields**: The tool requires two text inputs: the title of the music publication and the ISMN number.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output Formats**: The generated barcodes can be downloaded in various formats, including PNG and JPEG, suitable for both digital and print use.
 
 ## Frequently Asked Questions (FAQs)
@@ -44,7 +44,7 @@ The ISMN is an internationally recognized identifier for printed music. Each ISM
    - An ISMN is a unique identifier for printed music publications, similar to ISBN for books.
 
 2. **How do I generate an ISMN barcode?**
-   - Simply enter the required information in the tool's input fields and click "Generate" to create your barcode.
+   - Simply enter the required information in the tool's input fields; the barcode appears as you type.
 
 3. **Can I use the ISMN tool for digital music?**
    - The ISMN is specifically designed for printed music publications, but it can help in cataloging digital music as well.
@@ -57,4 +57,4 @@ The ISMN is an internationally recognized identifier for printed music. Each ISM
 
 ## Conclusion
 
-The ISMN Barcode Generator is an invaluable tool for anyone involved in the music publishing industry. By generating unique ISMN barcodes, you can enhance the visibility and organization of your music publications. **Start using the tool now** to streamline your music publication process and ensure your works are easily identifiable in the market. **Calculate your results instantly** and take your music publishing to the next level!
+The ISMN Barcode Generator is an invaluable tool for anyone involved in the music publishing industry. By generating unique ISMN barcodes, you can enhance the visibility and organization of your music publications. **Start using the tool now** to streamline your music publication process and ensure your works are easily identifiable in the market. **Create your barcode now** and take your music publishing to the next level!

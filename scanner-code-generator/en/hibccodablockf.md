@@ -18,8 +18,8 @@ The HIBC Codablock F is a stacked barcode format that encodes data in a compact 
 To use the HIBC Codablock F Generator, follow these simple steps:
 1. **Access the Tool**: Visit the [HIBC Codablock F Generator](https://www.inayam.co/barcode/hibccodablockf) page.
 2. **Input Your Data**: Enter the required text in the provided fields. This could include product identifiers, batch numbers, or any other relevant information.
-3. **Generate Barcode**: Click on the "Generate" button to create your HIBC-compliant Codablock F barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for labeling purposes.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for labeling purposes.
 
 ### Best Practices for Optimal Usage
 - **Verify Input Data**: Ensure that the information entered is accurate to avoid mislabeling.
@@ -30,7 +30,7 @@ To use the HIBC Codablock F Generator, follow these simple steps:
 ### Technical Details of the HIBC Codablock F Tool
 - **Barcode Type**: Stacked barcode format
 - **Standard Compliance**: Follows Health Industry Barcode (HIBC) specifications
-- **Input Fields**: Two text fields for customizable data entry
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 
 ### Limitations
 - The tool currently supports only the Codablock F format and may not generate other barcode types.
@@ -42,7 +42,7 @@ To use the HIBC Codablock F Generator, follow these simple steps:
    - HIBC Codablock F is a stacked barcode format used for healthcare product labeling, ensuring compliance with industry standards.
 
 2. **How do I generate a barcode using this tool?**
-   - Simply enter your data in the provided fields and click "Generate" to create your HIBC-compliant barcode.
+   - Simply enter your data in the provided fields; the barcode appears as you type.
 
 3. **Can I customize the text in the barcode?**
    - Yes, the tool allows you to input custom text for your specific healthcare products.
@@ -54,4 +54,4 @@ To use the HIBC Codablock F Generator, follow these simple steps:
    - Use the HIBC Codablock F Generator to create your barcode, as it is designed to meet the necessary compliance requirements.
 
 ### Start Using the Tool Now!
-Enhance your healthcare product labeling with the HIBC Codablock F Generator. **Calculate your results instantly** and ensure compliance with industry standards. Visit [HIBC Codablock F Generator](https://www.inayam.co/barcode/hibccodablockf) to get started today!
+Enhance your healthcare product labeling with the HIBC Codablock F Generator. **Create your barcode now** and ensure compliance with industry standards. Visit [HIBC Codablock F Generator](https://www.inayam.co/barcode/hibccodablockf) to get started today!

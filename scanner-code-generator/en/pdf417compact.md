@@ -22,8 +22,8 @@ PDF417 is a two-dimensional barcode format that can encode a significant amount 
 
 1. **Access the Tool**: Visit the [PDF417 Compact Barcode Generator](https://www.inayam.co/barcode/pdf417compact).
 2. **Input Data**: Enter the text or data you wish to encode in the provided input fields.
-3. **Generate Barcode**: Click the "Generate" button to create your compact PDF417 barcode.
-4. **Download/Print**: Once generated, you can download or print the barcode for your use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download/Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for your use.
 
 ### Best Practices for Optimal Usage
 
@@ -36,7 +36,7 @@ PDF417 is a two-dimensional barcode format that can encode a significant amount 
 ### Technical Details of PDF417 Compact
 
 - **Tool Type**: 2D Barcode Generator
-- **Input Fields**: Two text fields for data entry
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: While the PDF417 Compact is designed for high-density encoding, extremely large data sets may still require larger barcodes. Always consider the scanning capabilities of your equipment.
 
 ### Frequently Asked Questions (FAQs)
@@ -45,17 +45,17 @@ PDF417 is a two-dimensional barcode format that can encode a significant amount 
    - PDF417 Compact is a barcode generator that creates a smaller version of the PDF417 barcode, allowing for high data capacity in limited space.
 
 2. **How do I use the PDF417 Compact tool?**
-   - Simply enter your data in the input fields and click "Generate" to create your barcode.
+   - Simply enter your data in the input fields; the barcode appears as you type.
 
 3. **What are the limitations of PDF417 Compact?**
    - The main limitation is that while it can encode a lot of data, very large data sets may still require a larger barcode for optimal scanning.
 
 4. **Can I print the generated barcode?**
-   - Yes, once generated, you can download or print the barcode directly from the tool.
+   - Yes, once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it.
 
 5. **Is the PDF417 Compact barcode scanner-friendly?**
    - Yes, as long as the barcode is printed clearly and within the recommended size, it should be easily scannable.
 
 ### Start Using the Tool Now!
 
-Don’t miss out on the opportunity to enhance your data encoding capabilities. **Start using the PDF417 Compact Barcode Generator now** and experience the benefits of compact, high-capacity barcodes. **Calculate your results instantly** and streamline your data management processes today!
+Don’t miss out on the opportunity to enhance your data encoding capabilities. **Start using the PDF417 Compact Barcode Generator now** and experience the benefits of compact, high-capacity barcodes. **Create your barcode now** and streamline your data management processes today!

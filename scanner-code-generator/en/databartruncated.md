@@ -16,8 +16,8 @@ The GS1 DataBar Truncated tool allows users to create barcodes that conform to G
 
 ### Usage Guide
 1. **Input Fields**: Start by entering the required text in the designated fields. This typically includes the product's GTIN or other relevant identifiers.
-2. **Generate Barcode**: Click on the "Generate" button to create your GS1 DataBar Truncated barcode.
-3. **Download/Print**: Once generated, you can download the barcode image or print it directly for use on your products.
+2. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+3. **Download/Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your products.
 
 ### Best Practices for Optimal Usage
 - **Ensure Accuracy**: Double-check the input data to avoid errors in barcode generation.
@@ -36,7 +36,7 @@ The GS1 DataBar Truncated tool allows users to create barcodes that conform to G
    - The GS1 DataBar Truncated is a compact barcode format designed for efficient product identification, particularly in retail settings.
 
 2. **How do I generate a GS1 DataBar Truncated barcode?**
-   - Simply enter the required text in the input fields on our tool and click "Generate" to create your barcode.
+   - Simply enter the required text in the input fields on our tool; the barcode appears as you type.
 
 3. **Can I use the GS1 DataBar Truncated for all products?**
    - While it is versatile, it is best suited for products with shorter identifiers. For longer data, consider other barcode formats.

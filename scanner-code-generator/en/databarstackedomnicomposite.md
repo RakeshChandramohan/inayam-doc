@@ -22,7 +22,7 @@ The GS1 DataBar Stacked Omnidirectional Composite barcode is a sophisticated enc
 
 1. **Access the Tool**: Visit the [GS1 DataBar Stacked Omnidirectional Composite Generator](https://www.inayam.co/barcode/databarstackedomnicomposite).
 2. **Input Data**: Enter the required text in the configuration fields provided. This may include product identifiers or additional information you wish to encode.
-3. **Generate Barcode**: Click on the "Generate" button to create your barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download**: Once generated, you can download the barcode image for printing or digital use.
 5. **Test the Barcode**: Use a barcode scanner to ensure the barcode is readable and contains the correct information.
 
@@ -62,4 +62,4 @@ The GS1 DataBar Stacked Omnidirectional Composite barcode is a sophisticated enc
 
 The **GS1 DataBar Stacked Omnidirectional Composite** tool is an essential resource for businesses looking to enhance their product labeling and inventory management processes. With its advanced data encoding capabilities and user-friendly interface, you can create high-quality barcodes that meet your specific needs. 
 
-**Start using the tool now** to streamline your operations and improve your product identification processes. **Calculate your results instantly** and experience the benefits of efficient barcode generation!
+**Start using the tool now** to streamline your operations and improve your product identification processes. **Create your barcode now** and experience the benefits of efficient barcode generation!

@@ -25,8 +25,8 @@ The OneCode barcode system integrates seamlessly with USPS services, allowing fo
 
 1. **Access the Tool**: Visit [OneCode (USPS Intelligent Mail) Barcode Generator](https://www.inayam.co/barcode/onecode).
 2. **Input Required Information**: Enter the necessary details in the provided text fields. This typically includes the tracking number and any additional information you wish to encode.
-3. **Generate Barcode**: Click on the "Generate" button to create your OneCode barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use on your mail.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your mail.
 
 ### Best Practices for Optimal Usage
 
@@ -38,7 +38,7 @@ The OneCode barcode system integrates seamlessly with USPS services, allowing fo
 ### Technical Details of OneCode Tool
 
 - **Tool Type**: 1D Barcode Generator
-- **Input Fields**: Two text fields for tracking number and additional information.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The tool is designed specifically for USPS Intelligent Mail barcodes and may not be suitable for other types of barcodes. Ensure that the information entered adheres to USPS guidelines to avoid issues with mail processing.
 
 ### Frequently Asked Questions (FAQs)
@@ -47,7 +47,7 @@ The OneCode barcode system integrates seamlessly with USPS services, allowing fo
    - OneCode is a barcode system used by USPS for sorting and tracking mail efficiently.
 
 2. **How do I generate a OneCode barcode?**
-   - Simply enter the required information in the input fields on our tool and click "Generate."
+   - Simply enter the required information in the input fields on our tool; the barcode appears as you type.
 
 3. **Can I use OneCode for international shipping?**
    - OneCode is primarily designed for domestic USPS mail. For international shipping, check with USPS for appropriate barcode options.

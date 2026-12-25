@@ -17,8 +17,8 @@ The GS1 DataBar Stacked Omnidirectional barcode is a specific type of barcode th
 ### Usage Guide
 1. **Access the Tool:** Visit the [GS1 DataBar Stacked Omnidirectional Generator](https://www.inayam.co/barcode/databarstackedomni).
 2. **Input Data:** Enter the required text in the provided fields. Ensure that the data complies with GS1 standards for optimal results.
-3. **Generate Barcode:** Click on the generate button to create your barcode.
-4. **Download or Print:** Once generated, you can download the barcode image or print it directly for use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print:** Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use.
 
 ### Best Practices for Optimal Usage
 - **Ensure Data Accuracy:** Double-check the information entered to avoid errors in the generated barcode.
@@ -28,7 +28,7 @@ The GS1 DataBar Stacked Omnidirectional barcode is a specific type of barcode th
 
 ### Technical Details
 - **Tool Type:** GS1
-- **Configuration Fields:** Two text input fields for data entry.
+- **Configuration Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations:** Ensure that the data entered does not exceed the maximum character limits set by GS1 standards for DataBar barcodes.
 
 ### Frequently Asked Questions (FAQs)
@@ -37,7 +37,7 @@ The GS1 DataBar Stacked Omnidirectional barcode is a specific type of barcode th
    - It is a type of barcode that can encode a variety of data in a stacked format, allowing for omnidirectional scanning.
 
 2. **How do I generate a GS1 DataBar Stacked Omnidirectional barcode?**
-   - Simply enter your data into the input fields on our tool page and click the generate button.
+   - Simply enter your data into the input fields on our tool page; the barcode appears as you type.
 
 3. **What are the advantages of using this barcode type?**
    - The main advantages include space efficiency, flexibility in data encoding, and ease of scanning from multiple angles.
@@ -49,4 +49,4 @@ The GS1 DataBar Stacked Omnidirectional barcode is a specific type of barcode th
    - Yes, ensure that the data complies with GS1 standards and does not exceed the maximum character limits.
 
 ### Start Using the Tool Now!
-Enhance your product labeling and inventory management processes by generating your GS1 DataBar Stacked Omnidirectional barcodes today. **Calculate your results instantly** and experience the benefits of efficient data encoding!
+Enhance your product labeling and inventory management processes by generating your GS1 DataBar Stacked Omnidirectional barcodes today. **Create your barcode now** and experience the benefits of efficient data encoding!

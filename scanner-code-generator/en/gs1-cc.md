@@ -18,7 +18,7 @@ The GS1 Composite 2D Component simplifies the process of creating complex barcod
 ### Usage Guide: How to Use the GS1 Composite 2D Component
 1. **Access the Tool**: Visit [GS1 Composite 2D Barcode Generator](https://www.inayam.co/barcode/gs1-cc).
 2. **Input Your Data**: Fill in the required fields with your GS1 data and any additional information you wish to encode.
-3. **Generate the Barcode**: Click on the generate button to create your barcode instantly.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download or Print**: Save your barcode for printing or digital use.
 
 ### Best Practices for Optimal Usage
@@ -29,7 +29,7 @@ The GS1 Composite 2D Component simplifies the process of creating complex barcod
 
 ### Technical Details of the GS1 Composite 2D Component
 - **Barcode Type**: GS1 Composite 2D
-- **Input Fields**: Two text fields for GS1 data and supplementary information.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output Format**: High-resolution image suitable for printing and digital use.
 
 ### Frequently Asked Questions (FAQs)
@@ -38,7 +38,7 @@ The GS1 Composite 2D Component simplifies the process of creating complex barcod
    - A GS1 Composite 2D barcode is a type of barcode that combines standard GS1 data with additional product information, allowing for enhanced data storage.
 
 2. **How do I generate a GS1 Composite 2D barcode?**
-   - Simply input your GS1 data and any additional information into the provided fields on the tool, then click generate to create your barcode.
+   - Simply input your GS1 data and any additional information into the provided fields on the tool; the barcode appears as you type.
 
 3. **Can I use this tool for any type of product?**
    - Yes, the GS1 Composite 2D Component is versatile and can be used for various products across different industries.

@@ -19,7 +19,7 @@ QR codes (Quick Response codes) are two-dimensional barcodes that can store a va
 1. **Visit the Tool**: Go to [QR Code Link Tool](https://www.inayam.co/barcode/qr-code-url).
 2. **Enter Your Link**: Input the URL you want to convert into a QR code in the provided field.
 3. **Customize Your Code**: Choose any design options available to personalize your QR code.
-4. **Generate the QR Code**: Click on the generate button to create your QR code.
+4. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 5. **Download or Share**: Save the QR code to your device or share it directly through various platforms.
 
 ### Best Practices for Optimal Usage of the QR Code Link Tool

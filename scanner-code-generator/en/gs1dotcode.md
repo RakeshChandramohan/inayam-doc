@@ -19,8 +19,8 @@ The GS1 DotCode tool allows users to input specific text data that will be encod
 To use the GS1 DotCode Barcode Generator, follow these simple steps:
 1. **Access the Tool**: Visit [GS1 DotCode Barcode Generator](https://www.inayam.co/barcode/gs1dotcode).
 2. **Input Data**: Enter the text you wish to encode in the provided input fields.
-3. **Generate Barcode**: Click on the "Generate" button to create your DotCode barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for immediate use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for immediate use.
 
 ### Best Practices for Optimal Usage
 - **Ensure Data Accuracy**: Double-check the text input to avoid errors in the generated barcode.
@@ -51,4 +51,4 @@ To use the GS1 DotCode Barcode Generator, follow these simple steps:
    Yes, the GS1 DotCode Barcode Generator allows for customization of the barcode size to fit your specific labeling needs.
 
 ### Conclusion
-The **GS1 DotCode Barcode Generator** is an essential tool for businesses looking to enhance their operational efficiency through reliable barcode generation. Start using the tool now to create your GS1 DotCode barcodes and streamline your processes. **Calculate your results instantly** and experience the benefits of high-speed printing and GS1-standard encoding!
+The **GS1 DotCode Barcode Generator** is an essential tool for businesses looking to enhance their operational efficiency through reliable barcode generation. Start using the tool now to create your GS1 DotCode barcodes and streamline your processes. **Create your barcode now** and experience the benefits of high-speed printing and GS1-standard encoding!

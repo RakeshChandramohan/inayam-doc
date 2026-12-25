@@ -26,7 +26,7 @@ To use the Video QR Code tool effectively, you need to understand its configurat
 
 1. **Access the Tool**: Visit the [Video QR Code tool](https://www.inayam.co/barcode/video-qr-code).
 2. **Enter Video URL**: Input the direct link to your video in the provided field.
-3. **Generate QR Code**: Click on the generate button to create your QR code.
+3. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 4. **Download or Share**: Save the QR code image or share it directly in your marketing materials.
 
 ### Best Practices for Optimal Usage
@@ -52,7 +52,7 @@ While the Video QR Code tool is powerful, there are some limitations to consider
    - Most smartphones come with built-in QR code scanners in their camera apps, so no special app is usually required.
 
 3. **Can I customize the appearance of the QR code?**
-   - While the basic tool generates a standard QR code, you can use graphic design software to customize its appearance after downloading.
+   - Yes. Open "Customise" to change the colours, margin and size, or to add a logo.
 
 4. **Is there a limit to how many times the QR code can be scanned?**
    - No, the QR code can be scanned an unlimited number of times as long as the video URL remains active.
@@ -62,4 +62,4 @@ While the Video QR Code tool is powerful, there are some limitations to consider
 
 ### Start Using the Tool Now!
 
-Unlock the potential of your video content with the Video QR Code tool. **Calculate your results instantly** and engage your audience like never before. Visit [Video QR Code tool](https://www.inayam.co/barcode/video-qr-code) to get started today!
+Unlock the potential of your video content with the Video QR Code tool. **Create your QR code now** and engage your audience like never before. Visit [Video QR Code tool](https://www.inayam.co/barcode/video-qr-code) to get started today!

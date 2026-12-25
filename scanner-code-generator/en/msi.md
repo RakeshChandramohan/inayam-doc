@@ -22,8 +22,8 @@ The MSI Modified Plessey barcode format is a variation of the traditional Plesse
 
 1. **Access the Tool**: Visit the [MSI Barcode Generator](https://www.inayam.co/barcode/msi) page.
 2. **Input Text**: Enter the text or numerical data you want to encode in the designated input fields.
-3. **Generate Barcode**: Click the "Generate" button to create your MSI Modified Plessey barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use.
 
 ## Best Practices for Optimal Usage of the MSI Modified Plessey Tool
 
@@ -35,7 +35,7 @@ The MSI Modified Plessey barcode format is a variation of the traditional Plesse
 ## Technical Details of the MSI Modified Plessey Tool
 
 - **Barcode Format**: MSI Modified Plessey
-- **Input Fields**: Two text fields for user input
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output**: High-resolution barcode image suitable for printing
 - **Applications**: Retail, inventory management, product tracking
 
@@ -45,7 +45,7 @@ The MSI Modified Plessey barcode format is a variation of the traditional Plesse
    - An MSI Modified Plessey barcode is a type of barcode used primarily for inventory and retail applications, based on the Plessey Code format.
 
 2. **How do I generate an MSI barcode?**
-   - Simply enter the desired text or numerical data into the input fields on the MSI Barcode Generator tool and click "Generate."
+   - Simply enter the desired text or numerical data into the input fields on the MSI Barcode Generator tool; the barcode appears as you type.
 
 3. **Can I print the generated barcode?**
    - Yes, you can download the generated barcode image and print it on labels or directly on products.
@@ -60,4 +60,4 @@ The MSI Modified Plessey barcode format is a variation of the traditional Plesse
 
 The MSI Modified Plessey tool is a powerful resource for businesses looking to enhance their inventory management and retail operations. By generating high-quality barcodes quickly and efficiently, this tool can significantly improve your operational workflow. 
 
-**Start using the tool now** to streamline your inventory processes and boost your retail efficiency! Calculate your results instantly and see the difference MSI barcodes can make for your business.
+**Start using the tool now** to streamline your inventory processes and boost your retail efficiency! Create your barcode now and see the difference MSI barcodes can make for your business.

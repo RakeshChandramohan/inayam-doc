@@ -21,7 +21,7 @@ Micro QR Codes are a smaller variant of standard QR codes, designed specifically
 
 1. **Access the Tool**: Visit the [Micro QR Code Generator](https://www.inayam.co/barcode/microqrcode).
 2. **Input Your Data**: Enter the text or URL you want to encode into the Micro QR Code in the provided fields.
-3. **Generate the Code**: Click the "Generate" button to create your Micro QR Code.
+3. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 4. **Download or Share**: Once generated, you can download the Micro QR Code image or share it directly.
 
 ### Best Practices for Optimal Usage
@@ -56,4 +56,4 @@ Micro QR Codes are a smaller variant of standard QR codes, designed specifically
 
 ### Start Using the Micro QR Code Generator Now!
 
-Unlock the potential of compact data storage with our **Micro QR Code Generator**. Create your Micro QR Codes instantly and enhance your marketing materials, product packaging, or personal projects. **Calculate your results instantly** and experience the convenience of Micro QR Codes today!
+Unlock the potential of compact data storage with our **Micro QR Code Generator**. Create your Micro QR Codes instantly and enhance your marketing materials, product packaging, or personal projects. **Create your QR code now** and experience the convenience of Micro QR Codes today!

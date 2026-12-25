@@ -17,8 +17,8 @@ The Italian Pharmacode operates on the Code 32 standard, which is specifically d
 ### Usage Guide: How to Use the Italian Pharmacode Tool
 1. **Visit the Tool Page**: Go to [Italian Pharmacode Generator](https://www.inayam.co/barcode/code32).
 2. **Input Required Information**: Enter the necessary text fields as prompted. This typically includes product details such as the name and any relevant identifiers.
-3. **Generate Barcode**: Click the “Generate” button to create your barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use on your packaging.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your packaging.
 
 ### Best Practices for Optimal Usage
 - **Double-Check Input Information**: Ensure that all entered details are accurate to avoid errors in the generated barcode.
@@ -28,7 +28,7 @@ The Italian Pharmacode operates on the Code 32 standard, which is specifically d
 
 ### Technical Details of the Italian Pharmacode Tool
 - **Barcode Standard**: Code 32 (Italian Pharmacode)
-- **Input Fields**: Two text fields for product information
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output Format**: High-resolution barcode image suitable for printing
 
 ### Limitations
@@ -41,7 +41,7 @@ The Italian Pharmacode operates on the Code 32 standard, which is specifically d
    - The Italian Pharmacode is a barcode standard used for identifying pharmaceutical products in Italy, ensuring compliance with local regulations.
 
 2. **How do I generate a barcode using this tool?**
-   - Simply enter the required product information in the text fields and click the “Generate” button to create your barcode.
+   - Simply enter the required product information in the text fields; the barcode appears as you type.
 
 3. **Can I use the generated barcode for international products?**
    - The Italian Pharmacode is specifically tailored for the Italian market and may not be recognized in other countries.
@@ -53,4 +53,4 @@ The Italian Pharmacode operates on the Code 32 standard, which is specifically d
    - There is no specific limit; you can generate as many barcodes as needed as long as you provide the required information for each.
 
 ### Start Using the Tool Now!
-Enhance your pharmaceutical packaging with the Italian Pharmacode Generator. **Calculate your results instantly** and ensure compliance with Italian regulations. Visit [Italian Pharmacode Generator](https://www.inayam.co/barcode/code32) and streamline your operations today!
+Enhance your pharmaceutical packaging with the Italian Pharmacode Generator. **Create your barcode now** and ensure compliance with Italian regulations. Visit [Italian Pharmacode Generator](https://www.inayam.co/barcode/code32) and streamline your operations today!

@@ -22,8 +22,8 @@ The EAN-2 barcode consists of two digits that are added to the existing EAN-13 b
 
 1. **Access the Tool**: Visit the [EAN-2 Addon Barcode Generator](https://www.inayam.co/barcode/ean2).
 2. **Input Your Data**: Fill in the required text fields with the information you want to encode in your EAN-2 barcode.
-3. **Generate Barcode**: Click on the "Generate" button to create your EAN-2 barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for your product labeling needs.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for your product labeling needs.
 
 ### Best Practices for Optimal Usage
 
@@ -35,7 +35,7 @@ The EAN-2 barcode consists of two digits that are added to the existing EAN-13 b
 
 ### Technical Details of EAN-2 Tool
 
-- **Input Fields**: The tool requires two text inputs for generating the EAN-2 barcode.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output Format**: The generated barcode can be downloaded in various formats suitable for printing.
 - **Limitations**: The EAN-2 barcode is limited to two digits, which may restrict the amount of information you can encode. It is essential to use this tool in conjunction with the EAN-13 barcode for complete product identification.
 
@@ -45,7 +45,7 @@ The EAN-2 barcode consists of two digits that are added to the existing EAN-13 b
    - An EAN-2 barcode is a 2-digit addon used alongside an EAN-13 barcode to provide additional product information.
 
 2. **How do I generate an EAN-2 barcode?**
-   - Simply enter the required information in the text fields on our EAN-2 Addon Barcode Generator and click "Generate."
+   - Simply enter the required information in the text fields on our EAN-2 Addon Barcode Generator; the barcode appears as you type.
 
 3. **Can I use EAN-2 barcodes for any product?**
    - Yes, EAN-2 barcodes can be used for any product that requires additional information beyond the EAN-13 barcode.
@@ -58,4 +58,4 @@ The EAN-2 barcode consists of two digits that are added to the existing EAN-13 b
 
 ### Start Using the Tool Now!
 
-Enhance your product data with the EAN-2 Addon Barcode Generator. **Calculate your results instantly** and streamline your product management process today!
+Enhance your product data with the EAN-2 Addon Barcode Generator. **Create your barcode now** and streamline your product management process today!

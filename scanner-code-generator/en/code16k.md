@@ -20,8 +20,8 @@ Code 16K is a stacked barcode symbology that enhances the traditional Code 128 b
 To use the Code 16K Barcode Generator, follow these simple steps:
 1. **Access the Tool**: Visit [Code 16K Barcode Generator](https://www.inayam.co/barcode/code16k).
 2. **Input Data**: Enter the text you wish to encode in the provided input fields.
-3. **Generate Barcode**: Click the "Generate" button to create your barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it.
 
 ### Best Practices for Optimal Usage
 - **Test Scanning**: Always test the generated barcode with a scanner to ensure it reads correctly before mass printing.
@@ -44,7 +44,7 @@ To use the Code 16K Barcode Generator, follow these simple steps:
    - Code 16K is a stacked barcode symbology that allows for compact encoding of alphanumeric data, derived from Code 128.
 
 2. **How do I generate a Code 16K barcode?**
-   - Simply enter the desired text in the input fields on the Code 16K Barcode Generator page and click "Generate."
+   - Simply enter the desired text in the input fields on the Code 16K Barcode Generator page; the barcode appears as you type.
 
 3. **What are the advantages of using Code 16K?**
    - The main advantages include compact design, support for alphanumeric data, and high-quality output for easy integration.

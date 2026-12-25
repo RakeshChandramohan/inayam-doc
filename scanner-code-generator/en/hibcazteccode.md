@@ -6,7 +6,7 @@ The **HIBC Aztec Code Generator** is a powerful tool designed to create Aztec Co
 
 - **Compliance**: Generates Aztec Codes that adhere to HIBC standards, ensuring your labels are industry-compliant.
 - **User-Friendly Interface**: Simple and intuitive design that allows users to create codes effortlessly.
-- **Versatile Input Options**: Supports multiple text inputs for comprehensive data encoding.
+- **Versatile Input Options**: Type one code, or make up to 1,000 from an Excel or CSV list.
 - **Instant Results**: Generate your HIBC Aztec Code in seconds, ready for immediate use.
 - **High-Quality Output**: Produces high-resolution barcodes suitable for printing and digital use.
 
@@ -22,8 +22,8 @@ The HIBC Aztec Code Generator is designed specifically for healthcare profession
 
 1. **Access the Tool**: Visit the [HIBC Aztec Code Generator](https://www.inayam.co/barcode/hibcazteccode).
 2. **Input Data**: Enter the required text in the designated fields. You can input multiple pieces of information as needed.
-3. **Generate Code**: Click on the "Generate" button to create your HIBC Aztec Code.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for your labeling needs.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for your labeling needs.
 
 ### Best Practices for Optimal Usage
 
@@ -36,7 +36,7 @@ The HIBC Aztec Code Generator is designed specifically for healthcare profession
 
 - **Tool Type**: 2D Barcode Generator
 - **Supported Formats**: Generates Aztec Codes compliant with HIBC standards.
-- **Input Fields**: Two text fields for data entry.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: Ensure that the input text does not exceed the maximum character limit set by HIBC standards to avoid encoding errors.
 
 ### Frequently Asked Questions (FAQs)
@@ -45,7 +45,7 @@ The HIBC Aztec Code Generator is designed specifically for healthcare profession
    - An HIBC Aztec Code is a 2D barcode used for labeling healthcare products, ensuring compliance with industry standards.
 
 2. **How do I generate an HIBC Aztec Code?**
-   - Simply enter the required text in the input fields on our tool and click "Generate" to create your code.
+   - Simply enter the required text in the input fields on our tool; the barcode appears as you type.
 
 3. **Can I use this tool for other types of barcodes?**
    - No, this tool is specifically designed for generating HIBC-compliant Aztec Codes.
@@ -58,4 +58,4 @@ The HIBC Aztec Code Generator is designed specifically for healthcare profession
 
 ### Start Using the Tool Now!
 
-Don't miss out on the opportunity to streamline your healthcare product labeling process. **Calculate your results instantly** with our HIBC Aztec Code Generator and ensure your products meet industry standards. Visit [HIBC Aztec Code Generator](https://www.inayam.co/barcode/hibcazteccode) to get started today!
+Don't miss out on the opportunity to streamline your healthcare product labeling process. **Create your barcode now** with our HIBC Aztec Code Generator and ensure your products meet industry standards. Visit [HIBC Aztec Code Generator](https://www.inayam.co/barcode/hibcazteccode) to get started today!

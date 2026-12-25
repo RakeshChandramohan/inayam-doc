@@ -22,8 +22,8 @@ This tool allows users to generate GS1 barcodes that encode coupon information. 
 
 1. **Access the Tool**: Visit the [GS1 North American Coupon Barcode Generator](https://www.inayam.co/barcode/gs1northamericancoupon).
 2. **Input Text**: Enter the necessary text information in the provided fields. This typically includes the coupon code and any additional details you wish to encode.
-3. **Generate Barcode**: Click the "Generate" button to create your GS1 barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use on your coupons.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your coupons.
 
 ### Best Practices for Optimal Usage
 
@@ -36,7 +36,7 @@ This tool allows users to generate GS1 barcodes that encode coupon information. 
 ### Technical Details
 
 - **Tool Type**: GS1
-- **Configuration Fields**: Two text fields for inputting coupon information.
+- **Configuration Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The tool generates barcodes based on the input provided; ensure that the information complies with GS1 standards to avoid scanning issues.
 
 ### Frequently Asked Questions (FAQs)
@@ -45,7 +45,7 @@ This tool allows users to generate GS1 barcodes that encode coupon information. 
    - A GS1 North American Coupon Barcode is a standardized barcode used for identifying and processing coupons in retail environments across North America.
 
 2. **How do I generate a GS1 barcode?**
-   - Simply enter the required text in the input fields of the GS1 North American Coupon Barcode Generator and click "Generate."
+   - Simply enter the required text in the input fields of the GS1 North American Coupon Barcode Generator; the barcode appears as you type.
 
 3. **Can I use the generated barcode for digital coupons?**
    - Yes, the generated barcode can be used for both physical and digital coupons.

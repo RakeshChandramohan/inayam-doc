@@ -22,7 +22,7 @@ This tool operates by allowing users to input text that will be encoded into a r
 
 1. **Access the Tool**: Visit the [Data Matrix Rectangular Barcode Generator](https://www.inayam.co/barcode/datamatrixrectangular).
 2. **Input Text**: Enter the text you wish to encode in the provided input fields.
-3. **Generate Barcode**: Click on the "Generate" button to create your barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download**: Once generated, you can download the barcode image for printing or digital use.
 5. **Print and Use**: Print the barcode on labels or directly on products for easy scanning.
 
@@ -37,7 +37,7 @@ This tool operates by allowing users to input text that will be encoded into a r
 ### Technical Details
 
 - **Tool Type**: 2D Barcode Generator
-- **Input Fields**: Two text fields for user input
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: While the Data Matrix Rectangular Barcode Generator is versatile, it is essential to note that the amount of data encoded may be limited by the size of the barcode. Ensure that your text fits within the constraints of the barcode size you choose.
 
 ### Frequently Asked Questions (FAQs)
@@ -46,7 +46,7 @@ This tool operates by allowing users to input text that will be encoded into a r
    - A Data Matrix barcode is a two-dimensional barcode that can store a large amount of data in a compact format, making it ideal for various applications.
 
 2. **How do I use the Data Matrix Rectangular Barcode Generator?**
-   - Simply enter your desired text in the input fields, click "Generate," and download your barcode for use.
+   - Simply enter your desired text in the input fields, check the preview, and download your barcode for use.
 
 3. **Can I customize the size of the barcode?**
    - The generator produces a standard rectangular size, but you can adjust the printing size based on your requirements.

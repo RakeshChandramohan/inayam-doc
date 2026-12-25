@@ -22,7 +22,7 @@ The Instagram QR Code tool works by converting a URL into a QR code format. When
 
 1. **Visit the Tool**: Go to the [Instagram QR Code Tool](https://www.inayam.co/barcode/instagram-qr-code).
 2. **Input Your URL**: Enter the URL of your Instagram profile or the specific post you want to link to in the designated field.
-3. **Generate QR Code**: Click on the button to generate your QR code.
+3. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 4. **Download or Share**: Once generated, you can download the QR code image or share it directly on social media.
 
 ## Best Practices for Optimal Usage
@@ -45,7 +45,7 @@ The Instagram QR Code tool works by converting a URL into a QR code format. When
    - An Instagram QR Code is a scannable code that links directly to an Instagram profile or post, making it easy for users to access your content.
 
 2. **How do I create an Instagram QR Code?**
-   - Simply enter your Instagram URL into the tool, click generate, and download your QR code.
+   - Simply enter your Instagram URL into the tool, check the preview, and download your QR code.
 
 3. **Can I customize my Instagram QR Code?**
    - Yes, you can customize the appearance of your QR code to align with your branding.

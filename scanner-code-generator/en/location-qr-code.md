@@ -21,7 +21,7 @@ This tool operates by taking specific geographic coordinates (latitude and longi
 ### Usage Guide
 
 1. **Input Coordinates**: Enter the latitude and longitude of the location you want to share.
-2. **Generate QR Code**: Click on the "Generate" button to create your QR code.
+2. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 3. **Download or Share**: Save the QR code image or share it directly with others.
 4. **Scan and Navigate**: Recipients can scan the QR code with their smartphones to access the location instantly.
 
@@ -48,7 +48,7 @@ This tool operates by taking specific geographic coordinates (latitude and longi
 ### FAQs
 
 1. **How do I use the Location QR Code tool?**
-   - Simply enter the latitude and longitude of your desired location, click "Generate," and share the QR code.
+   - Simply enter the latitude and longitude of your desired location, check the preview, and share the QR code.
 
 2. **Can I customize the QR code?**
    - Yes, you can customize the QR code by adding logos or changing colors to match your branding.
@@ -64,4 +64,4 @@ This tool operates by taking specific geographic coordinates (latitude and longi
 
 ### Start using the Location QR Code tool now!
 
-Enhance your location-sharing experience with our easy-to-use Location QR Code tool. **Calculate your results instantly** and ensure your audience can find you with just a quick scan! Visit [Location QR Code Tool](https://www.inayam.co/barcode/location-qr-code) today!
+Enhance your location-sharing experience with our easy-to-use Location QR Code tool. **Create your QR code now** and ensure your audience can find you with just a quick scan! Visit [Location QR Code Tool](https://www.inayam.co/barcode/location-qr-code) today!

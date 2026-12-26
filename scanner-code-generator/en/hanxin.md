@@ -24,8 +24,8 @@ Using the Han Xin Code is simple and straightforward:
 
 1. **Access the Tool**: Visit the [Han Xin Barcode Generator](https://www.inayam.co/barcode/hanxin).
 2. **Input Data**: Enter the text or numeric data you wish to encode into the designated fields.
-3. **Generate Barcode**: Click on the "Generate" button to create your Han Xin barcode.
-4. **Download or Print**: Save the generated barcode as an image file or print it directly for use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Save the generated barcode as PNG, JPG, SVG or PDF, then print it.
 
 ## Best Practices for Optimal Usage
 
@@ -47,7 +47,7 @@ Using the Han Xin Code is simple and straightforward:
    - The Han Xin Code is a 2D barcode used primarily in China for encoding text and numeric data.
 
 2. **How do I generate a Han Xin barcode?**
-   - Simply enter your desired text or numeric data into the tool and click "Generate" to create your barcode.
+   - Simply enter your desired text or numeric data into the tool; the barcode appears as you type.
 
 3. **Can I use the Han Xin Code outside of China?**
    - Yes, the Han Xin Code can be used globally, provided that the scanning devices support 2D barcode formats.
@@ -60,4 +60,4 @@ Using the Han Xin Code is simple and straightforward:
 
 ## Call to Action
 
-Ready to streamline your data encoding process? **Start using the Han Xin Code now** and generate your barcodes instantly! Whether for inventory management or product labeling, this tool is designed to enhance your efficiency and accuracy. **Calculate your results instantly** and experience the benefits of the Han Xin Code today!
+Ready to streamline your data encoding process? **Start using the Han Xin Code now** and generate your barcodes instantly! Whether for inventory management or product labeling, this tool is designed to enhance your efficiency and accuracy. **Create your barcode now** and experience the benefits of the Han Xin Code today!

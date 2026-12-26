@@ -25,8 +25,8 @@ The HIBC Code 128 Generator is tailored for users in the pharmaceutical industry
 
 1. **Access the Tool**: Visit the [HIBC Code 128 Generator](https://www.inayam.co/barcode/hibccode128) page.
 2. **Input Parameters**: Enter the required text in the designated fields. You can specify the text that will be encoded in the barcode.
-3. **Generate Barcode**: Click on the "Generate" button to create your HIBC-compliant Code 128 barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for immediate use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for immediate use.
 
 ### Best Practices for Optimal Usage
 
@@ -39,7 +39,7 @@ The HIBC Code 128 Generator is tailored for users in the pharmaceutical industry
 
 - **Barcode Type**: Code 128
 - **Standard Compliance**: HIBC (Health Industry Barcode)
-- **Input Fields**: Two text fields for custom input
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output Format**: High-resolution barcode image suitable for printing
 
 ### FAQs
@@ -48,7 +48,7 @@ The HIBC Code 128 Generator is tailored for users in the pharmaceutical industry
    - HIBC Code 128 is a barcode format specifically designed for the healthcare industry, ensuring compliance with industry standards for tracking medical products.
 
 2. **How do I generate a barcode using this tool?**
-   - Simply enter the required text in the input fields, click "Generate," and download or print your barcode.
+   - Simply enter the required text in the input fields, check the preview, and download your barcode.
 
 3. **Can I customize the text in the barcode?**
    - Yes, you can input specific text parameters to create unique barcodes tailored to your needs.
@@ -61,4 +61,4 @@ The HIBC Code 128 Generator is tailored for users in the pharmaceutical industry
 
 ### Start Using the Tool Now!
 
-Enhance your healthcare operations by generating HIBC-compliant Code 128 barcodes today. Visit our [HIBC Code 128 Generator](https://www.inayam.co/barcode/hibccode128) and calculate your results instantly!
+Enhance your healthcare operations by generating HIBC-compliant Code 128 barcodes today. Visit our [HIBC Code 128 Generator](https://www.inayam.co/barcode/hibccode128) and create your barcode now!

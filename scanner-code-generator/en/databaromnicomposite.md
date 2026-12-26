@@ -24,8 +24,8 @@ To use the GS1 DataBar Omnidirectional Composite tool, follow these simple steps
 
 1. **Access the Tool**: Visit our [GS1 DataBar Omnidirectional Composite Generator](https://www.inayam.co/barcode/databaromnicomposite).
 2. **Input Data**: Enter the required text data in the designated fields. Ensure that the information is accurate and complete.
-3. **Generate Barcode**: Click on the "Generate" button to create your barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use.
 
 ### Best Practices for Optimal Usage
 
@@ -37,7 +37,7 @@ To use the GS1 DataBar Omnidirectional Composite tool, follow these simple steps
 ### Technical Details of the GS1 DataBar Omnidirectional Composite Tool
 
 - **Barcode Type**: GS1 DataBar Omnidirectional Composite
-- **Input Fields**: Two text fields for data entry
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The tool may have restrictions on the length and format of the input data, which should be adhered to for successful barcode generation.
 
 ### Frequently Asked Questions (FAQs)
@@ -46,7 +46,7 @@ To use the GS1 DataBar Omnidirectional Composite tool, follow these simple steps
    - It is a composite barcode that combines GS1 DataBar Omnidirectional with additional data layers for enhanced data encoding.
 
 2. **How do I generate a GS1 DataBar Omnidirectional Composite barcode?**
-   - Simply enter your data into the provided fields on our tool page and click "Generate."
+   - Simply enter your data into the provided fields on our tool page; the barcode appears as you type.
 
 3. **What are the benefits of using this barcode type?**
    - It allows for more data storage, improved scanning efficiency, and compliance with industry standards.
@@ -59,4 +59,4 @@ To use the GS1 DataBar Omnidirectional Composite tool, follow these simple steps
 
 ### Start Using the Tool Now!
 
-Unlock the potential of efficient data encoding with our GS1 DataBar Omnidirectional Composite Generator. **Calculate your results instantly** and enhance your product tracking capabilities today!
+Unlock the potential of efficient data encoding with our GS1 DataBar Omnidirectional Composite Generator. **Create your barcode now** and enhance your product tracking capabilities today!

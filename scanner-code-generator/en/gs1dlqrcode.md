@@ -22,7 +22,7 @@ The GS1 Digital Link is a standardized way to encode product information in a QR
 
 1. **Access the Tool**: Visit the [GS1 Digital Link QR Code Generator](https://www.inayam.co/barcode/gs1dlqrcode).
 2. **Input Product Information**: Enter the necessary text fields required for generating the QR code.
-3. **Generate the QR Code**: Click on the generate button to create your QR code.
+3. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 4. **Download and Use**: Save the QR code image and incorporate it into your product packaging, marketing materials, or digital platforms.
 
 ### Best Practices for Optimal Usage of the GS1 Digital Link QR Code Tool
@@ -35,7 +35,7 @@ The GS1 Digital Link is a standardized way to encode product information in a QR
 
 ### Technical Details of the GS1 Digital Link QR Code Tool
 
-- **Input Fields**: The tool requires two text fields for input, which can include product identifiers, URLs, or any relevant data.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: Ensure that the input data adheres to GS1 standards for optimal functionality. The QR code may not work properly if the data exceeds the character limit or is incorrectly formatted.
 
 ### FAQs
@@ -44,7 +44,7 @@ The GS1 Digital Link is a standardized way to encode product information in a QR
    - A GS1 Digital Link QR Code is a type of QR code that links to detailed product information encoded in a standardized format.
 
 2. **How do I generate a GS1 Digital Link QR Code?**
-   - Simply enter the required information in the tool, click generate, and download your QR code.
+   - Simply enter the required information in the tool, check the preview, and download your QR code.
 
 3. **Can I customize my QR Code?**
    - Yes, you can customize your QR code with branding elements to make it recognizable.
@@ -57,4 +57,4 @@ The GS1 Digital Link is a standardized way to encode product information in a QR
 
 ### Start Using the Tool Now!
 
-Enhance your product marketing strategy with the GS1 Digital Link QR Code Generator. **Calculate your results instantly** and provide your customers with the interactive product data they crave. Visit [GS1 Digital Link QR Code Generator](https://www.inayam.co/barcode/gs1dlqrcode) to get started today!
+Enhance your product marketing strategy with the GS1 Digital Link QR Code Generator. **Create your QR code now** and provide your customers with the interactive product data they crave. Visit [GS1 Digital Link QR Code Generator](https://www.inayam.co/barcode/gs1dlqrcode) to get started today!

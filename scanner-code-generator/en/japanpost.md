@@ -19,8 +19,8 @@ The Japan Post 4 State Customer Code tool operates by converting your input data
 ### Usage Guide
 1. **Access the Tool**: Visit [Japan Post 4 State Customer Code Tool](https://www.inayam.co/barcode/japanpost).
 2. **Input Your Data**: Enter the required text in the designated fields. Ensure that the information is accurate to avoid any sorting issues.
-3. **Generate Barcode**: Click on the "Generate" button to create your KIX barcode.
-4. **Download or Print**: Once generated, you can download or print the barcode for your mailing needs.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for your mailing needs.
 
 ### Best Practices for Optimal Usage
 - **Double-Check Input**: Always verify the information you input to ensure accuracy.
@@ -30,7 +30,7 @@ The Japan Post 4 State Customer Code tool operates by converting your input data
 
 ### Technical Details
 - **Tool Type**: POST
-- **Configuration Fields**: The tool requires two text fields for input.
+- **Configuration Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The tool may have limitations on the length of the text input. Ensure that your data adheres to Japan Post specifications for KIX codes.
 
 ### SEO-Optimized Content
@@ -42,16 +42,16 @@ By utilizing the Japan Post 4 State Customer Code tool, you can enhance your mai
    - A KIX code is a barcode used by Japan Post for sorting and tracking mail efficiently.
 
 2. **How do I generate a KIX barcode?**
-   - Simply input your data into the tool and click the "Generate" button to create your barcode.
+   - Simply input your data into the tool; the barcode appears as you type.
 
 3. **Are there any limitations on the input data?**
    - Yes, ensure that your input data adheres to Japan Post specifications for KIX codes, including length and format.
 
 4. **Can I print the generated barcode?**
-   - Yes, once generated, you can download or print the barcode for your mailing needs.
+   - Yes, once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for your mailing needs.
 
 5. **Is the tool free to use?**
    - Yes, the Japan Post 4 State Customer Code tool is available for free on our website.
 
 ### Call to Action
-Don’t wait any longer! Start using the Japan Post 4 State Customer Code tool now to generate your KIX barcodes and enhance your mailing efficiency. Calculate your results instantly and experience the benefits of streamlined mail sorting and tracking!
+Don’t wait any longer! Start using the Japan Post 4 State Customer Code tool now to generate your KIX barcodes and enhance your mailing efficiency. Create your barcode now and experience the benefits of streamlined mail sorting and tracking!

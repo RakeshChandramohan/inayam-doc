@@ -21,8 +21,8 @@ The GS1 DataBar Expanded Stacked Composite barcode is a powerful encoding soluti
 ### Usage Guide for the GS1 DataBar Expanded Stacked Composite Tool
 
 1. **Input Data**: Enter the required information in the provided text fields. This typically includes product details and any additional data you wish to encode.
-2. **Generate Barcode**: Click the "Generate" button to create your GS1 DataBar Expanded Stacked Composite barcode.
-3. **Download or Print**: Once generated, you can download the barcode image or print it directly for immediate use.
+2. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+3. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for immediate use.
 
 ### Best Practices for Optimal Usage of the Tool
 
@@ -34,7 +34,7 @@ The GS1 DataBar Expanded Stacked Composite barcode is a powerful encoding soluti
 ### Technical Details of the GS1 DataBar Expanded Stacked Composite Tool
 
 - **Format**: GS1 DataBar Expanded Stacked Composite
-- **Input Fields**: Two text fields for data entry
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output**: High-quality barcode image in various formats
 - **Compatibility**: Works with most barcode scanners and inventory management systems
 
@@ -44,10 +44,10 @@ The GS1 DataBar Expanded Stacked Composite barcode is a powerful encoding soluti
    - It is a composite barcode that combines the GS1 DataBar Expanded Stacked format with additional layers of information, allowing for extensive data encoding.
 
 2. **How do I generate a barcode using this tool?**
-   - Simply enter your data in the text fields and click the "Generate" button to create your barcode.
+   - Simply enter your data in the text fields; the barcode appears as you type.
 
 3. **Can I print the generated barcode?**
-   - Yes, you can download the barcode image or print it directly from the tool.
+   - Yes, you can download the barcode as PNG, JPG, SVG or PDF and print it.
 
 4. **Is there a limit to the amount of data I can encode?**
    - While the tool allows for extensive data encoding, ensure that the data fits within the specifications of the GS1 DataBar format.

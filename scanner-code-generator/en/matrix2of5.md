@@ -18,7 +18,7 @@ The Matrix 2 of 5 barcode is a type of linear barcode that uses a series of wide
 ### Usage Guide
 1. **Access the Tool**: Visit the [Matrix 2 of 5 Barcode Generator](https://www.inayam.co/barcode/matrix2of5).
 2. **Input Your Data**: Enter the text or numeric data you wish to encode in the provided fields.
-3. **Generate the Barcode**: Click on the "Generate" button to create your barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download Your Barcode**: Once generated, you can download the barcode image for use in your projects.
 
 ### Best Practices for Optimal Usage
@@ -29,7 +29,7 @@ The Matrix 2 of 5 barcode is a type of linear barcode that uses a series of wide
 
 ### Technical Details of the Matrix 2 of 5 Tool
 - **Type**: 1D Barcode
-- **Input Fields**: Two text fields for data entry.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The Matrix 2 of 5 format is limited to numeric data only. Ensure that your input consists solely of numbers to avoid errors during barcode generation.
 
 ### Frequently Asked Questions (FAQs)
@@ -50,4 +50,4 @@ The Matrix 2 of 5 barcode is a type of linear barcode that uses a series of wide
    - Yes, you can adjust the printing size of the barcode after downloading it, but ensure that the dimensions remain proportional for accurate scanning.
 
 ### Start Using the Tool Now!
-Unlock the power of efficient data encoding with our Matrix 2 of 5 Barcode Generator. **Calculate your results instantly** and streamline your data management processes today! Visit us at [Matrix 2 of 5 Barcode Generator](https://www.inayam.co/barcode/matrix2of5) to get started!
+Unlock the power of efficient data encoding with our Matrix 2 of 5 Barcode Generator. **Create your barcode now** and streamline your data management processes today! Visit us at [Matrix 2 of 5 Barcode Generator](https://www.inayam.co/barcode/matrix2of5) to get started!

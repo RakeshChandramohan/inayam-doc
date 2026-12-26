@@ -22,7 +22,7 @@ The GS1 DataBar Truncated Composite combines a standard GS1 DataBar Truncated ba
 
 1. **Access the Tool**: Visit the [GS1 DataBar Truncated Composite Generator](https://www.inayam.co/barcode/databartruncatedcomposite).
 2. **Input Data**: Enter the required text in the provided fields. Ensure that the data is accurate and formatted correctly.
-3. **Generate Barcode**: Click on the 'Generate' button to create your barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download**: Once generated, you can download the barcode image for printing or digital use.
 
 ### Best Practices for Optimal Usage
@@ -34,7 +34,7 @@ The GS1 DataBar Truncated Composite combines a standard GS1 DataBar Truncated ba
 
 ### Technical Details of the GS1 DataBar Truncated Composite Tool
 
-- **Input Fields**: The tool requires two text inputs for generating the barcode.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: Ensure that the data entered does not exceed the maximum character limits set for GS1 DataBar Truncated. Additionally, the tool may not support all types of data formats.
 - **Output Format**: The generated barcode can be downloaded in various formats suitable for printing.
 
@@ -44,7 +44,7 @@ The GS1 DataBar Truncated Composite combines a standard GS1 DataBar Truncated ba
 A GS1 DataBar Truncated Composite is a type of barcode that combines a GS1 DataBar Truncated with additional data, allowing for compact encoding of product information.
 
 **2. How do I use the GS1 DataBar Truncated Composite Generator?**  
-Simply enter your data in the input fields on the tool's page, click 'Generate', and download your barcode.
+Simply enter your data in the input fields on the tool's page, check the preview, and download your barcode.
 
 **3. Can I use this tool for any type of product?**  
 Yes, this tool is versatile and can be used for a wide range of products across various industries.
@@ -57,4 +57,4 @@ No, the GS1 DataBar Truncated Composite Generator is free to use.
 
 ### Start Using the Tool Now!
 
-Unlock the potential of efficient product labeling and inventory management with the GS1 DataBar Truncated Composite Generator. **Calculate your results instantly** and enhance your business operations today!
+Unlock the potential of efficient product labeling and inventory management with the GS1 DataBar Truncated Composite Generator. **Create your barcode now** and enhance your business operations today!

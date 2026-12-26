@@ -22,8 +22,8 @@ Mailmark barcodes are unique identifiers that Royal Mail uses to automate the so
 
 1. **Access the Tool**: Visit our [Mailmark Barcode Generator](https://www.inayam.co/barcode/mailmark).
 2. **Input Required Information**: Fill in the necessary fields, including the text for the barcode and any additional details required.
-3. **Generate Barcode**: Click the "Generate" button to create your Mailmark barcode.
-4. **Download or Print**: Once generated, you can download or print the barcode for use on your mail items.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your mail items.
 
 ### Best Practices for Optimal Usage of the Mailmark Barcode Tool
 
@@ -35,7 +35,7 @@ Mailmark barcodes are unique identifiers that Royal Mail uses to automate the so
 ### Technical Details of the Mailmark Barcode Tool
 
 - **Tool Type**: POST
-- **Input Fields**: Two text fields for barcode information.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The tool is designed for generating standard Mailmark barcodes. Ensure that the input data complies with Royal Mail's guidelines to avoid issues with processing.
 
 ### Frequently Asked Questions (FAQs)
@@ -44,7 +44,7 @@ Mailmark barcodes are unique identifiers that Royal Mail uses to automate the so
    - A Mailmark Barcode is a unique identifier used by Royal Mail for automated mail processing and tracking.
 
 2. **How do I generate a Mailmark Barcode?**
-   - Simply fill in the required fields on our Mailmark Barcode Generator and click "Generate."
+   - Simply fill in the required fields on our Mailmark Barcode Generator; the barcode appears as you type.
 
 3. **Can I use the Mailmark Barcode for international shipping?**
    - Mailmark Barcodes are primarily designed for UK postal services. For international shipping, check with your postal service for specific requirements.
@@ -57,4 +57,4 @@ Mailmark barcodes are unique identifiers that Royal Mail uses to automate the so
 
 ### Start Using the Tool Now!
 
-Enhance your mailing efficiency with our Mailmark Barcode Generator. **Calculate your results instantly** and experience the benefits of automated mail processing. Visit our [Mailmark Barcode Tool](https://www.inayam.co/barcode/mailmark) today and streamline your mailing operations!
+Enhance your mailing efficiency with our Mailmark Barcode Generator. **Create your barcode now** and experience the benefits of automated mail processing. Visit our [Mailmark Barcode Tool](https://www.inayam.co/barcode/mailmark) today and streamline your mailing operations!

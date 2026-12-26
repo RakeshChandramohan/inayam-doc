@@ -22,8 +22,8 @@ The GS1 DataBar Expanded Composite format is a barcode standard that allows for 
 
 1. **Access the Tool**: Visit the [GS1 DataBar Expanded Composite Generator](https://www.inayam.co/barcode/databarexpandedcomposite).
 2. **Input Your Data**: Enter the required text in the designated fields. Ensure that the information is accurate and formatted correctly.
-3. **Generate the Barcode**: Click on the "Generate" button to create your GS1 DataBar Expanded Composite barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use.
 
 ### Best Practices for Optimal Usage
 
@@ -35,7 +35,7 @@ The GS1 DataBar Expanded Composite format is a barcode standard that allows for 
 
 ### Technical Details of the GS1 DataBar Expanded Composite Tool
 
-- **Input Fields**: The tool requires two text input fields for data entry.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output Format**: Generated barcodes can be downloaded in various formats suitable for printing and digital use.
 - **Limitations**: Ensure that the data entered adheres to GS1 standards to avoid issues with scanning and compatibility.
 
@@ -45,7 +45,7 @@ The GS1 DataBar Expanded Composite format is a barcode standard that allows for 
    - A GS1 DataBar Expanded Composite is a barcode format that combines standard GS1 DataBar information with additional composite data for enhanced product information encoding.
 
 2. **How do I use the GS1 DataBar Expanded Composite Generator?**
-   - Simply enter your data in the provided fields, click "Generate," and download or print your barcode.
+   - Simply enter your data in the provided fields, check the preview, and download your barcode.
 
 3. **What are the limitations of this tool?**
    - The main limitation is ensuring that the data entered complies with GS1 standards to maintain barcode functionality.
@@ -58,4 +58,4 @@ The GS1 DataBar Expanded Composite format is a barcode standard that allows for 
 
 ### Start Using the Tool Now!
 
-Enhance your product labeling and inventory management with the **GS1 DataBar Expanded Composite Generator**. Create your barcodes instantly and experience the benefits of efficient data encoding. [Calculate your results instantly](https://www.inayam.co/barcode/databarexpandedcomposite) and streamline your operations today!
+Enhance your product labeling and inventory management with the **GS1 DataBar Expanded Composite Generator**. Create your barcodes instantly and experience the benefits of efficient data encoding. [Create your barcode now](https://www.inayam.co/barcode/databarexpandedcomposite) and streamline your operations today!

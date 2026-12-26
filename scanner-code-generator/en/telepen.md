@@ -20,8 +20,8 @@ Telepen is a unique barcode symbology that allows for the encoding of a wide ran
 ### Usage Guide for the Telepen Barcode Generator
 1. **Access the Tool**: Visit the [Telepen Barcode Generator](https://www.inayam.co/barcode/telepen).
 2. **Input Your Data**: Enter the text you wish to encode in the provided input fields.
-3. **Generate the Barcode**: Click the 'Generate' button to create your Telepen barcode.
-4. **Download or Print**: Save the generated barcode for future use or print it directly.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Save the generated barcode as PNG, JPG, SVG or PDF, then print it.
 
 ### Best Practices for Optimal Usage
 - **Keep Data Concise**: Ensure that the text you input is clear and concise to avoid scanning errors.
@@ -40,7 +40,7 @@ Telepen is a unique barcode symbology that allows for the encoding of a wide ran
    - A Telepen barcode is a type of barcode symbology that encodes both alphabetic and numeric characters, making it versatile for various applications.
 
 2. **How do I generate a Telepen barcode?**
-   - Simply enter your desired text in the input fields on the Telepen Barcode Generator and click 'Generate' to create your barcode.
+   - Simply enter your desired text in the input fields on the Telepen Barcode Generator; the barcode appears as you type.
 
 3. **What are the limitations of the Telepen barcode?**
    - The Telepen barcode has specific character limits that may vary based on the implementation. Always check the guidelines for exact limits.

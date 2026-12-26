@@ -21,8 +21,8 @@ The Compact Aztec Code Generator operates by taking your input text and converti
 
 1. **Access the Tool**: Visit the [Compact Aztec Code Generator](https://www.inayam.co/barcode/azteccodecompact).
 2. **Input Your Data**: Enter the text you wish to encode in the provided text field.
-3. **Generate the Code**: Click on the "Generate" button to create your Compact Aztec Code.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use.
 
 ### Best Practices for Optimal Usage
 
@@ -49,7 +49,7 @@ The Compact Aztec Code Generator operates by taking your input text and converti
    - Yes, the generated Compact Aztec Codes are designed to be easily scanned by most barcode readers and mobile devices.
 
 4. **Can I customize the appearance of the barcode?**
-   - The tool focuses on generating the barcode itself; however, you can customize its appearance after downloading it using graphic design software.
+   - Yes. Open "Customise" to change the size, rotation, text and background colour.
 
 5. **What should I do if the barcode is not scanning?**
    - Ensure that the barcode is printed clearly, with high contrast against its background, and test it with a reliable barcode scanner.

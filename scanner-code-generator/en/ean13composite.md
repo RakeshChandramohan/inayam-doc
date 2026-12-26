@@ -24,8 +24,8 @@ Using the EAN-13 Composite Barcode Generator is straightforward:
 
 1. **Access the Tool**: Visit the [EAN-13 Composite Barcode Generator](https://www.inayam.co/barcode/ean13composite).
 2. **Input Required Fields**: Enter the necessary information in the provided text fields. This typically includes the EAN-13 number and any additional data you wish to encode.
-3. **Generate Barcode**: Click on the "Generate" button to create your composite barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for your products.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for your products.
 
 ### Best Practices for Optimal Usage
 
@@ -38,7 +38,7 @@ Using the EAN-13 Composite Barcode Generator is straightforward:
 ### Technical Details of the EAN-13 Composite Tool
 
 - **Tool Type**: GS1Comp
-- **Configuration Fields**: Two text fields for inputting the EAN-13 number and additional information.
+- **Configuration Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: While the EAN-13 Composite tool is versatile, it is important to note that it may not support all types of 2D components. Ensure that the additional data you wish to encode is compatible with the chosen format.
 
 ### Frequently Asked Questions (FAQs)
@@ -47,7 +47,7 @@ Using the EAN-13 Composite Barcode Generator is straightforward:
    - An EAN-13 Composite Barcode combines a standard EAN-13 barcode with a 2D component, allowing for additional product information to be encoded.
 
 2. **How do I generate an EAN-13 Composite Barcode?**
-   - Simply enter the required EAN-13 number and any additional information in the tool, then click "Generate" to create your barcode.
+   - Simply enter the required EAN-13 number and any additional information in the tool; the barcode appears as you type.
 
 3. **What types of additional information can I encode?**
    - You can encode various types of information, including expiration dates, batch numbers, and promotional details.
@@ -60,4 +60,4 @@ Using the EAN-13 Composite Barcode Generator is straightforward:
 
 ### Start Using the Tool Now!
 
-Unlock the potential of your product labeling with the EAN-13 Composite Barcode Generator. **Calculate your results instantly** and enhance your inventory management today! Visit [EAN-13 Composite Barcode Generator](https://www.inayam.co/barcode/ean13composite) to get started!
+Unlock the potential of your product labeling with the EAN-13 Composite Barcode Generator. **Create your barcode now** and enhance your inventory management today! Visit [EAN-13 Composite Barcode Generator](https://www.inayam.co/barcode/ean13composite) to get started!

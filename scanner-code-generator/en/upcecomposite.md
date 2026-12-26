@@ -22,8 +22,8 @@ A UPC-E Composite barcode consists of two main components: the UPC-E code, which
 
 1. **Access the Tool**: Visit the [UPC-E Composite Barcode Generator](https://www.inayam.co/barcode/upcecomposite).
 2. **Input Parameters**: Enter the required text in the designated fields. This typically includes the UPC-E code and any additional product information.
-3. **Generate Barcode**: Click the "Generate" button to create your composite barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use on your products.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your products.
 
 ## Best Practices for Optimal Usage
 
@@ -35,7 +35,7 @@ A UPC-E Composite barcode consists of two main components: the UPC-E code, which
 ## Technical Details of the UPC-E Composite Barcode Tool
 
 - **Tool Type**: GS1Comp
-- **Input Fields**: The tool requires two text inputs for the UPC-E code and additional product information.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The tool may have limitations regarding the length of the input text. Ensure that the UPC-E code adheres to the standard format to avoid generation errors.
 
 ## Frequently Asked Questions (FAQs)
@@ -44,7 +44,7 @@ A UPC-E Composite barcode consists of two main components: the UPC-E code, which
    - A UPC-E Composite Barcode combines a UPC-E code with additional product information, allowing for efficient product tracking and identification.
 
 2. **How do I generate a UPC-E Composite Barcode?**
-   - Simply enter the required text into the designated fields on our [UPC-E Composite Barcode Generator](https://www.inayam.co/barcode/upcecomposite) and click "Generate."
+   - Simply enter the required text into the designated fields on our [UPC-E Composite Barcode Generator](https://www.inayam.co/barcode/upcecomposite); the barcode appears as you type.
 
 3. **Can I use the generated barcode for retail purposes?**
    - Yes, the generated UPC-E Composite Barcodes are designed for retail use and can be scanned at checkout.
@@ -57,4 +57,4 @@ A UPC-E Composite barcode consists of two main components: the UPC-E code, which
 
 ## Call to Action
 
-Start using the UPC-E Composite Barcode Generator now to streamline your product tracking and enhance your inventory management. **Calculate your results instantly** and take your retail operations to the next level!
+Start using the UPC-E Composite Barcode Generator now to streamline your product tracking and enhance your inventory management. **Create your barcode now** and take your retail operations to the next level!

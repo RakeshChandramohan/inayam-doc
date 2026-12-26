@@ -22,8 +22,8 @@ Code 25, also known as Code 2 of 5, is a barcode symbology that encodes numeric 
 
 1. **Access the Tool**: Visit the [Code 25 Barcode Generator](https://www.inayam.co/barcode/code2of5).
 2. **Input Your Data**: Enter the numeric text you wish to encode in the provided text fields.
-3. **Generate the Barcode**: Click on the "Generate" button to create your barcode instantly.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for your use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for your use.
 
 ### Best Practices for Optimal Usage
 
@@ -59,4 +59,4 @@ Code 25, also known as Code 2 of 5, is a barcode symbology that encodes numeric 
 
 ### Start Using the Tool Now!
 
-Unlock the potential of efficient inventory management and product tracking by using the **Code 25 Barcode Generator** today. Generate your barcodes instantly and streamline your industrial processes. [Calculate your results instantly!](https://www.inayam.co/barcode/code2of5)
+Unlock the potential of efficient inventory management and product tracking by using the **Code 25 Barcode Generator** today. Generate your barcodes instantly and streamline your industrial processes. [Create your barcode now!](https://www.inayam.co/barcode/code2of5)

@@ -22,7 +22,7 @@ POSTNET (Postal Numeric Encoding Technique) is a barcode system that encodes ZIP
 
 1. **Access the Tool**: Visit the [USPS POSTNET Barcode Generator](https://www.inayam.co/barcode/postnet).
 2. **Input Required Information**: Enter the necessary text fields, such as the ZIP code and any additional delivery information.
-3. **Generate Barcode**: Click on the "Generate" button to create your POSTNET barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download and Print**: Once generated, you can download the barcode image and print it for use on your mail.
 
 ### Best Practices for Optimal Usage of the USPS POSTNET Barcode Generator
@@ -35,7 +35,7 @@ POSTNET (Postal Numeric Encoding Technique) is a barcode system that encodes ZIP
 
 ### Technical Details of the USPS POSTNET Barcode Generator
 
-- **Input Fields**: The tool requires two text fields for input, typically for the ZIP code and any additional delivery information.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output Format**: The generated barcode can be downloaded in various formats suitable for printing.
 - **Limitations**: The tool is designed specifically for USPS POSTNET barcodes and may not support other barcode formats.
 
@@ -45,7 +45,7 @@ POSTNET (Postal Numeric Encoding Technique) is a barcode system that encodes ZIP
    - A POSTNET barcode is a barcode system used by USPS to automate mail sorting based on ZIP codes and delivery point information.
 
 2. **How do I generate a POSTNET barcode?**
-   - Simply enter the required information in the input fields on the USPS POSTNET Barcode Generator and click "Generate."
+   - Simply enter the required information in the input fields on the USPS POSTNET Barcode Generator; the barcode appears as you type.
 
 3. **Can I use this tool for international mail?**
    - No, the USPS POSTNET Barcode Generator is specifically designed for domestic mail within the United States.
@@ -58,4 +58,4 @@ POSTNET (Postal Numeric Encoding Technique) is a barcode system that encodes ZIP
 
 ### Start Using the Tool Now!
 
-Enhance your mailing efficiency today with the USPS POSTNET Barcode Generator. **Calculate your results instantly** and ensure your mail is delivered swiftly and accurately. Visit [USPS POSTNET Barcode Generator](https://www.inayam.co/barcode/postnet) to get started!
+Enhance your mailing efficiency today with the USPS POSTNET Barcode Generator. **Create your barcode now** and ensure your mail is delivered swiftly and accurately. Visit [USPS POSTNET Barcode Generator](https://www.inayam.co/barcode/postnet) to get started!

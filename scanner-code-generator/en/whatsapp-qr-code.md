@@ -25,7 +25,7 @@ The WhatsApp QR Code tool operates by converting a phone number into a QR code f
 ### Usage Guide
 
 1. **Enter Phone Number**: Input the phone number you wish to connect with in the designated field.
-2. **Generate QR Code**: Click on the generate button to create your WhatsApp QR code.
+2. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 3. **Download or Share**: Save the QR code image or share it directly with others.
 4. **Scan to Chat**: Users can scan the QR code using their smartphone camera to open a chat instantly.
 
@@ -46,7 +46,7 @@ The WhatsApp QR Code tool operates by converting a phone number into a QR code f
 ### FAQs
 
 1. **How do I use the WhatsApp QR Code tool?**
-   - Simply enter the desired phone number and click generate to create your QR code.
+   - Simply enter the desired phone number; the QR code appears as you type.
 
 2. **Can I use the QR code for any phone number?**
    - Yes, as long as the phone number is registered on WhatsApp.

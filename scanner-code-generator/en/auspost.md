@@ -17,8 +17,8 @@ This tool generates barcodes that consist of four distinct states, which represe
 ### Usage Guide
 1. **Access the Tool**: Go to the [AusPost 4 State Customer Code Generator](https://www.inayam.co/barcode/auspost).
 2. **Input Your Data**: Enter the required customer data in the provided text fields.
-3. **Generate Barcode**: Click the "Generate" button to create your barcode.
-4. **Download or Print**: Once generated, you can download or print the barcode for your mailing needs.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for your mailing needs.
 
 ### Best Practices for Optimal Usage
 - **Double-Check Your Inputs**: Ensure that the customer data entered is accurate to avoid delivery issues.
@@ -28,7 +28,7 @@ This tool generates barcodes that consist of four distinct states, which represe
 
 ### Technical Details of the AusPost 4 State Customer Code Tool
 - **Tool Type**: 1D Subtype
-- **Configuration Fields**: The tool requires two text inputs for customer data.
+- **Configuration Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The tool is designed specifically for generating AusPost 4 State barcodes and may not support other barcode formats.
 
 ### Frequently Asked Questions (FAQs)
@@ -37,7 +37,7 @@ This tool generates barcodes that consist of four distinct states, which represe
    - The AusPost 4 State Customer Code is a barcode format used by Australia Post to encode customer data for efficient mail processing.
 
 2. **How do I generate a barcode using this tool?**
-   - Simply enter your customer data in the text fields and click "Generate" to create your barcode.
+   - Simply enter your customer data in the text fields; the barcode appears as you type.
 
 3. **Can I use this tool for other barcode formats?**
    - No, this tool is specifically designed for AusPost 4 State barcodes only.
@@ -49,6 +49,6 @@ This tool generates barcodes that consist of four distinct states, which represe
    - The tool has a limit based on the barcode format specifications. It's best to keep the data concise and relevant.
 
 ### Start Using the Tool Now!
-Enhance your mailing efficiency with the **AusPost 4 State Customer Code Generator**. Generate your barcodes instantly and ensure your packages are delivered smoothly. [Calculate your results instantly!](https://www.inayam.co/barcode/auspost) 
+Enhance your mailing efficiency with the **AusPost 4 State Customer Code Generator**. Generate your barcodes instantly and ensure your packages are delivered smoothly. [Create your barcode now!](https://www.inayam.co/barcode/auspost) 
 
 By utilizing the AusPost 4 State Customer Code Tool, you can streamline your mailing processes and improve your overall operational efficiency. Don't miss out on the benefits this tool offers—start generating your barcodes today!

@@ -21,8 +21,8 @@ The GS1 Data Matrix Rectangular barcode is a two-dimensional barcode that encode
 
 1. **Access the Tool**: Visit [GS1 Data Matrix Rectangular Barcode Generator](https://www.inayam.co/barcode/gs1datamatrixrectangular).
 2. **Input Your Data**: Enter the text you wish to encode in the provided input fields.
-3. **Generate the Barcode**: Click the "Generate" button to create your barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use.
 
 ### Best Practices for Optimal Usage
 
@@ -45,7 +45,7 @@ The GS1 Data Matrix Rectangular barcode is a two-dimensional barcode that encode
    - A GS1 Data Matrix Rectangular barcode is a two-dimensional barcode that encodes data in a rectangular format, ideal for compact labeling.
 
 2. **How do I generate a GS1 Data Matrix Rectangular barcode?**
-   - Simply enter your desired text into the input fields on our tool page and click "Generate" to create your barcode.
+   - Simply enter your desired text into the input fields on our tool page; the barcode appears as you type.
 
 3. **Can I customize the size of the barcode?**
    - Yes, you can adjust the size of the barcode during the printing process to fit your specific requirements.

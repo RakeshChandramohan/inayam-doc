@@ -18,8 +18,8 @@ The Datalogic 2 of 5 Barcode Generator works by converting your input text into 
 ### Usage Guide
 1. **Access the Tool:** Visit our [Datalogic 2 of 5 Barcode Generator](https://www.inayam.co/barcode/datalogic2of5).
 2. **Input Your Text:** Enter the text you want to encode in the provided fields.
-3. **Generate Barcode:** Click the "Generate" button to create your barcode.
-4. **Download or Print:** Once generated, you can download the barcode image or print it directly for use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print:** Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use.
 
 ### Best Practices for Optimal Usage
 - **Use Clear Text:** Ensure the text you input is clear and concise to avoid scanning errors.
@@ -37,7 +37,7 @@ The Datalogic 2 of 5 Barcode Generator works by converting your input text into 
    - The Datalogic 2 of 5 barcode format is a numeric-only barcode used primarily for supply chain tracking.
 
 2. **How do I generate a Datalogic 2 of 5 barcode?**
-   - Simply enter your desired text in the input fields on our tool page and click "Generate."
+   - Simply enter your desired text in the input fields on our tool page; the barcode appears as you type.
 
 3. **Can I use the Datalogic 2 of 5 barcode for alphanumeric data?**
    - No, the Datalogic 2 of 5 format is limited to numeric data only.
@@ -49,4 +49,4 @@ The Datalogic 2 of 5 Barcode Generator works by converting your input text into 
    - Test your generated barcode with a scanner and ensure the text is clear and within the format's limitations.
 
 ### Start Using the Tool Now!
-Boost your supply chain tracking efficiency by generating your Datalogic 2 of 5 barcodes today. **Calculate your results instantly** and see how easy it is to manage your inventory with our Datalogic 2 of 5 Barcode Generator!
+Boost your supply chain tracking efficiency by generating your Datalogic 2 of 5 barcodes today. **Create your barcode now** and see how easy it is to manage your inventory with our Datalogic 2 of 5 Barcode Generator!

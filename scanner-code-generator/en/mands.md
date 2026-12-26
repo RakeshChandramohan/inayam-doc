@@ -21,8 +21,8 @@ This barcode generator operates by allowing users to input specific text, which 
 
 1. **Access the Tool**: Visit the [Mands / Marks & Spencer Barcode Generator](https://www.inayam.co/barcode/mands).
 2. **Input Text**: Enter the necessary information in the provided text fields. This could include product names, SKUs, or any other relevant identifiers.
-3. **Generate Barcode**: Click the "Generate" button to create your barcode instantly.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use on your products.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your products.
 
 ### Best Practices for Optimal Usage
 
@@ -34,7 +34,7 @@ This barcode generator operates by allowing users to input specific text, which 
 ### Technical Details of the Mands / Marks & Spencer Barcode Tool
 
 - **Tool Type**: 1D Barcode Generator
-- **Input Fields**: Two text fields for user input
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The tool is designed specifically for Marks & Spencer barcodes and may not support other barcode formats. Ensure that the generated barcodes meet the specific requirements of your retail environment.
 
 ### Frequently Asked Questions (FAQs)

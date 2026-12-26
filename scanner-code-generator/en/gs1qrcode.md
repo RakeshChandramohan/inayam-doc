@@ -22,7 +22,7 @@ The GS1 QR Code tool allows users to input product information and generate a QR
 
 1. **Access the Tool**: Visit the [GS1 QR Code Generator](https://www.inayam.co/barcode/gs1qrcode).
 2. **Input Product Information**: Enter the required text fields with the product data you wish to encode.
-3. **Generate QR Code**: Click on the 'Generate' button to create your GS1 QR Code.
+3. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 4. **Download or Share**: Once generated, you can download the QR Code image or share it directly for use in your marketing materials.
 
 ### Best Practices for Optimal Usage
@@ -35,7 +35,7 @@ The GS1 QR Code tool allows users to input product information and generate a QR
 
 ### Technical Details of GS1 QR Code Tool
 
-- **Input Fields**: The tool requires two text fields for inputting product information.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output Format**: The generated QR Code is available in a high-resolution image format suitable for printing.
 - **Limitations**: The tool may have limitations on the amount of data that can be encoded, so ensure your product information is concise.
 
@@ -45,7 +45,7 @@ The GS1 QR Code tool allows users to input product information and generate a QR
    A GS1 QR Code is a 2D barcode that encodes product information in compliance with GS1 standards, allowing for efficient data sharing.
 
 2. **How do I create a GS1 QR Code?**
-   Simply input your product information into the tool, click 'Generate', and download your QR Code.
+   Simply input your product information into the tool, check the preview, and download your QR Code.
 
 3. **Can I use the GS1 QR Code for any product?**
    Yes, as long as the information complies with GS1 standards, you can use it for any product.
@@ -58,4 +58,4 @@ The GS1 QR Code tool allows users to input product information and generate a QR
 
 ### Start Using the Tool Now!
 
-Enhance your product labeling and customer engagement by generating GS1 QR Codes today. **Calculate your results instantly** and streamline your product information sharing with our user-friendly tool. Visit [GS1 QR Code Generator](https://www.inayam.co/barcode/gs1qrcode) and unlock the potential of efficient product information encoding!
+Enhance your product labeling and customer engagement by generating GS1 QR Codes today. **Create your QR code now** and streamline your product information sharing with our user-friendly tool. Visit [GS1 QR Code Generator](https://www.inayam.co/barcode/gs1qrcode) and unlock the potential of efficient product information encoding!

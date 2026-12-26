@@ -26,7 +26,7 @@ The HIBC Code 39 Generator is designed to simplify the process of creating barco
 
 1. **Access the Tool**: Visit [HIBC Code 39 Generator](https://www.inayam.co/barcode/hibccode39).
 2. **Input Text**: Enter the required text in the provided fields. This text will be encoded into the barcode.
-3. **Generate Barcode**: Click on the "Generate" button to create your barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download**: Once generated, you can download the barcode image for printing or digital use.
 
 ### Best Practices for Optimal Usage of the HIBC Code 39 Tool
@@ -40,7 +40,7 @@ The HIBC Code 39 Generator is designed to simplify the process of creating barco
 
 - **Barcode Type**: Code 39
 - **Standard Compliance**: Health Industry Barcode (HIBC)
-- **Input Fields**: Two text fields for user-defined content.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output Format**: High-resolution image suitable for printing.
 
 ### Frequently Asked Questions (FAQs)
@@ -49,7 +49,7 @@ The HIBC Code 39 Generator is designed to simplify the process of creating barco
    - HIBC Code 39 is a barcode standard used in the healthcare industry for labeling products and supplies.
 
 2. **How do I generate a barcode?**
-   - Simply enter the required text in the input fields and click "Generate" to create your barcode.
+   - Simply enter the required text in the input fields; the barcode appears as you type.
 
 3. **Can I customize the text in the barcode?**
    - Yes, you can input any text you need in the provided fields.
@@ -62,6 +62,6 @@ The HIBC Code 39 Generator is designed to simplify the process of creating barco
 
 ### Start Using the Tool Now!
 
-Enhance your healthcare labeling processes by utilizing the HIBC Code 39 Generator. **Calculate your results instantly** and ensure compliance with industry standards. Visit [HIBC Code 39 Generator](https://www.inayam.co/barcode/hibccode39) to get started today! 
+Enhance your healthcare labeling processes by utilizing the HIBC Code 39 Generator. **Create your barcode now** and ensure compliance with industry standards. Visit [HIBC Code 39 Generator](https://www.inayam.co/barcode/hibccode39) to get started today! 
 
 By leveraging this tool, you can improve efficiency, accuracy, and compliance in your healthcare operations, ultimately benefiting both your organization and your patients.

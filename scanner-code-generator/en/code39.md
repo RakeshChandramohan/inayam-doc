@@ -19,7 +19,7 @@ The Code 39 Barcode Generator allows users to input text that will be converted 
 ### Usage Guide
 1. **Access the Tool**: Visit the [Code 39 Barcode Generator](https://www.inayam.co/barcode/code39).
 2. **Input Text**: Enter the text you wish to encode in the provided input field.
-3. **Generate Barcode**: Click the "Generate" button to create your barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download**: Once generated, download the barcode image for your use.
 5. **Print or Share**: Use the barcode in your labeling systems or share it digitally.
 
@@ -41,7 +41,7 @@ The Code 39 Barcode Generator allows users to input text that will be converted 
 Code 39 is a type of alphanumeric barcode that can encode letters, numbers, and a few special characters, widely used in various industries for labeling and inventory management.
 
 **2. How do I generate a Code 39 barcode?**
-Simply enter your desired text in the input field on the Code 39 Barcode Generator page, click "Generate," and download your barcode.
+Simply enter your desired text in the input field on the Code 39 Barcode Generator page, check the preview, and download your barcode.
 
 **3. Can I use Code 39 for lowercase letters?**
 No, Code 39 only supports uppercase letters and numbers. Lowercase letters cannot be encoded.

@@ -24,8 +24,8 @@ To use the EAN-8 Composite Barcode Generator, follow these simple steps:
 
 1. **Visit the Tool**: Go to [EAN-8 Composite Barcode Generator](https://www.inayam.co/barcode/ean8composite).
 2. **Input Data**: Enter the required text in the designated fields. You can input the EAN-8 code and any additional data you wish to encode.
-3. **Generate Barcode**: Click on the “Generate” button to create your composite barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for your products.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for your products.
 
 ### Best Practices for Optimal Usage
 
@@ -36,7 +36,7 @@ To use the EAN-8 Composite Barcode Generator, follow these simple steps:
 
 ### Technical Details
 
-- **Input Fields**: The tool requires two text inputs: one for the EAN-8 code and another for additional data.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The EAN-8 Composite Barcode Generator is limited to the EAN-8 format, which is suitable for small products. Ensure that your product's data fits within the constraints of the EAN-8 standard.
 
 ### FAQs
@@ -58,4 +58,4 @@ To use the EAN-8 Composite Barcode Generator, follow these simple steps:
 
 ### Start Using the Tool Now!
 
-Unlock the potential of efficient product tracking and data storage with the EAN-8 Composite Barcode Generator. **Calculate your results instantly** and enhance your inventory management today! Visit [EAN-8 Composite Barcode Generator](https://www.inayam.co/barcode/ean8composite) to get started.
+Unlock the potential of efficient product tracking and data storage with the EAN-8 Composite Barcode Generator. **Create your barcode now** and enhance your inventory management today! Visit [EAN-8 Composite Barcode Generator](https://www.inayam.co/barcode/ean8composite) to get started.

@@ -22,7 +22,7 @@ The COOP 2 of 5 barcode is a variation of the standard 2 of 5 barcode, specifica
 
 1. **Access the Tool**: Visit the [COOP 2 of 5 Barcode Generator](https://www.inayam.co/barcode/coop2of5).
 2. **Input Your Data**: Enter the text or numeric data you wish to encode in the provided fields.
-3. **Generate Barcode**: Click on the generate button to create your barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download or Print**: Save the generated barcode for printing or use it digitally in your inventory management system.
 
 ### Best Practices for Optimal Usage
@@ -35,7 +35,7 @@ The COOP 2 of 5 barcode is a variation of the standard 2 of 5 barcode, specifica
 
 ### Technical Details of COOP 2 of 5 Barcode Tool
 
-- **Input Fields**: The tool requires two text inputs for generating the barcode.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The COOP 2 of 5 barcode format is limited to numeric characters only and may not support special characters or letters. Ensure that your data is strictly numeric to avoid generation errors.
 
 ### Frequently Asked Questions (FAQs)
@@ -44,7 +44,7 @@ The COOP 2 of 5 barcode is a variation of the standard 2 of 5 barcode, specifica
    - A COOP 2 of 5 barcode is a numeric-only barcode format used primarily in warehousing and retail for inventory management.
 
 2. **How do I generate a COOP 2 of 5 barcode?**
-   - Simply enter your numeric data into the input fields on the COOP 2 of 5 Barcode Generator and click the generate button.
+   - Simply enter your numeric data into the input fields on the COOP 2 of 5 Barcode Generator; the barcode appears as you type.
 
 3. **Can I use COOP 2 of 5 barcodes for products with letters?**
    - No, COOP 2 of 5 barcodes are limited to numeric characters only.
@@ -57,4 +57,4 @@ The COOP 2 of 5 barcode is a variation of the standard 2 of 5 barcode, specifica
 
 ### Start Using the Tool Now!
 
-Enhance your inventory management processes by generating COOP 2 of 5 barcodes today. **Calculate your results instantly** and experience the benefits of streamlined operations. Visit the [COOP 2 of 5 Barcode Generator](https://www.inayam.co/barcode/coop2of5) to get started!
+Enhance your inventory management processes by generating COOP 2 of 5 barcodes today. **Create your barcode now** and experience the benefits of streamlined operations. Visit the [COOP 2 of 5 Barcode Generator](https://www.inayam.co/barcode/coop2of5) to get started!

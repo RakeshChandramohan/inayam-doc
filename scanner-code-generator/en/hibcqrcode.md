@@ -22,7 +22,7 @@ The HIBC QR Code tool simplifies the process of generating compliant QR Codes. I
 
 1. **Access the Tool**: Visit the [HIBC QR Code Generator](https://www.inayam.co/barcode/hibcqrcode).
 2. **Input Information**: Fill in the required text fields with the necessary product information.
-3. **Generate QR Code**: Click the "Generate" button to create your HIBC-compliant QR Code.
+3. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 4. **Download**: Save the generated QR Code for use on product labels or packaging.
 5. **Test the Code**: Use a QR Code scanner to ensure the code works correctly and directs to the intended information.
 
@@ -37,7 +37,7 @@ The HIBC QR Code tool simplifies the process of generating compliant QR Codes. I
 ### Technical Details of the HIBC QR Code Tool
 
 - **Tool Type**: PHARMA
-- **Input Fields**: Two text fields for entering product-specific information.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The tool is designed specifically for generating HIBC-compliant QR Codes and may not support other QR Code standards.
 
 ### Frequently Asked Questions (FAQs)
@@ -46,7 +46,7 @@ The HIBC QR Code tool simplifies the process of generating compliant QR Codes. I
    - An HIBC QR Code is a QR Code that complies with the Health Industry Bar Code standard, used for labeling and tracking healthcare products.
 
 2. **How do I generate an HIBC QR Code?**
-   - You can generate an HIBC QR Code by visiting our [HIBC QR Code Generator](https://www.inayam.co/barcode/hibcqrcode), filling in the required fields, and clicking "Generate."
+   - You can generate an HIBC QR Code by visiting our [HIBC QR Code Generator](https://www.inayam.co/barcode/hibcqrcode) and filling in the required fields; the QR code appears as you type.
 
 3. **Can I customize the information in the QR Code?**
    - Yes, you can input specific text related to your healthcare product in the provided fields.
@@ -59,4 +59,4 @@ The HIBC QR Code tool simplifies the process of generating compliant QR Codes. I
 
 ### Start Using the Tool Now!
 
-Enhance your healthcare product labeling and tracking with the HIBC QR Code generator. **Calculate your results instantly** and ensure compliance with industry standards. Visit our [HIBC QR Code Generator](https://www.inayam.co/barcode/hibcqrcode) to get started today!
+Enhance your healthcare product labeling and tracking with the HIBC QR Code generator. **Create your QR code now** and ensure compliance with industry standards. Visit our [HIBC QR Code Generator](https://www.inayam.co/barcode/hibcqrcode) to get started today!

@@ -21,8 +21,8 @@ PosiCode works by converting textual information into a scannable barcode format
 
 1. **Access the Tool**: Visit the [PosiCode Barcode Generator](https://www.inayam.co/barcode/posicode).
 2. **Input Text**: Enter the necessary information in the provided text fields. This could include postal codes, tracking numbers, or any other relevant data.
-3. **Generate Barcode**: Click the "Generate" button to create your PosiCode barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use on your mail items.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your mail items.
 
 ## Best Practices for Optimal Usage of PosiCode
 

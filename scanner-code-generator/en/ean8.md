@@ -22,8 +22,8 @@ The EAN-8 barcode consists of 8 digits, which include a country code, manufactur
 
 1. **Access the Tool**: Visit the [EAN-8 Barcode Generator](https://www.inayam.co/barcode/ean8).
 2. **Input Your Data**: Enter the required text in the configuration fields provided.
-3. **Generate the Barcode**: Click on the "Generate" button to create your EAN-8 barcode.
-4. **Download or Print**: Save the barcode image to your device or print it directly for use on your products.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Save the barcode as PNG, JPG, SVG or PDF, then print it.
 
 ### Best Practices for Optimal Usage of the EAN-8 Barcode Generator
 
@@ -46,7 +46,7 @@ The EAN-8 barcode consists of 8 digits, which include a country code, manufactur
    - An EAN-8 barcode is a compact 8-digit barcode format used for small products, allowing for easy scanning and identification.
 
 2. **How do I generate an EAN-8 barcode?**
-   - Simply enter the required text in the configuration fields on the EAN-8 Barcode Generator page and click "Generate."
+   - Simply enter the required text in the configuration fields on the EAN-8 Barcode Generator page; the barcode appears as you type.
 
 3. **Can I customize my EAN-8 barcode?**
    - Yes, you can input your product details to customize the barcode as needed.
@@ -59,4 +59,4 @@ The EAN-8 barcode consists of 8 digits, which include a country code, manufactur
 
 ### Start Using the EAN-8 Barcode Generator Now!
 
-Enhance your product identification process with our EAN-8 Barcode Generator. **Calculate your results instantly** and ensure your small products are easily identifiable in the retail space. Visit [EAN-8 Barcode Generator](https://www.inayam.co/barcode/ean8) today to get started!
+Enhance your product identification process with our EAN-8 Barcode Generator. **Create your barcode now** and ensure your small products are easily identifiable in the retail space. Visit [EAN-8 Barcode Generator](https://www.inayam.co/barcode/ean8) today to get started!

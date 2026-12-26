@@ -22,7 +22,7 @@ The GS1 DataMatrix barcode is a two-dimensional matrix barcode that can store a 
 
 1. **Access the Tool**: Go to the [GS1 DataMatrix Tool](https://www.inayam.co/barcode/gs1datamatrix).
 2. **Input Data**: Fill in the required fields with the data you want to encode. This typically includes product information, serial numbers, or other relevant data.
-3. **Generate Barcode**: Click on the "Generate" button to create your barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download**: Once generated, you can download the barcode in your preferred format for use.
 
 ### Best Practices for Optimal Usage of the GS1 DataMatrix Tool
@@ -44,7 +44,7 @@ The GS1 DataMatrix barcode is a two-dimensional matrix barcode that can store a 
    - A GS1 DataMatrix barcode is a two-dimensional barcode that encodes data in a compact format, compliant with GS1 standards.
 
 2. **How do I generate a GS1 DataMatrix barcode?**
-   - Simply input your data into the tool, click "Generate," and download your barcode in the desired format.
+   - Simply input your data into the tool, check the preview, and download your barcode in the desired format.
 
 3. **What are the limitations of the GS1 DataMatrix tool?**
    - The tool may have restrictions on the length and type of data that can be encoded, so ensure your input meets GS1 standards.
@@ -57,4 +57,4 @@ The GS1 DataMatrix barcode is a two-dimensional matrix barcode that can store a 
 
 ### Start Using the Tool Now!
 
-Unlock the potential of high-density data encoding with the **GS1 DataMatrix** tool. Create your GS1 Data Matrix barcodes instantly and enhance your business operations today! [Calculate your results instantly.](https://www.inayam.co/barcode/gs1datamatrix)
+Unlock the potential of high-density data encoding with the **GS1 DataMatrix** tool. Create your GS1 Data Matrix barcodes instantly and enhance your business operations today! [Create your barcode now.](https://www.inayam.co/barcode/gs1datamatrix)

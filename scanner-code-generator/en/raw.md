@@ -22,8 +22,8 @@ This tool operates by allowing users to input specific text that will be encoded
 
 1. **Access the Tool**: Visit the [Raw Custom Barcode Generator](https://www.inayam.co/barcode/raw) page.
 2. **Input Your Data**: Enter the text you want to encode in the provided fields.
-3. **Generate the Barcode**: Click on the 'Generate' button to create your custom barcode.
-4. **Download or Print**: Once generated, you can download the barcode in your preferred format or print it directly.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it.
 
 ## Best Practices for Optimal Usage of the Raw Custom Barcode Tool
 
@@ -36,7 +36,7 @@ This tool operates by allowing users to input specific text that will be encoded
 ## Technical Details of the Raw Custom Barcode Tool
 
 - **Tool Type**: RS (Raw Symbology)
-- **Configuration Fields**: Two text input fields for customization.
+- **Configuration Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The tool may have restrictions on the length and characters used in the barcode text. Ensure you refer to the guidelines provided within the tool for optimal results.
 
 ## FAQs

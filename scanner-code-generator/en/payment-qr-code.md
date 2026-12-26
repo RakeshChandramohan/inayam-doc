@@ -22,7 +22,7 @@ This tool works by generating a unique QR code that encodes a specific payment U
 
 1. **Access the Tool**: Visit [Payment QR Code Tool](https://www.inayam.co/barcode/payment-qr-code).
 2. **Enter Payment URL**: Input the URL of your payment portal (e.g., PayPal, Venmo).
-3. **Generate QR Code**: Click the button to create your QR code.
+3. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 4. **Download or Share**: Save the QR code image or share it directly with your customers.
 5. **Test the QR Code**: Scan the QR code with a mobile device to ensure it directs to the correct payment page.
 
@@ -59,4 +59,4 @@ This tool works by generating a unique QR code that encodes a specific payment U
 
 ### Start Using the Payment QR Code Tool Now!
 
-Enhance your payment collection process today by utilizing the Payment QR Code tool. Generate your QR code instantly and provide your customers with a seamless payment experience. Don’t miss out on the opportunity to simplify transactions—[calculate your results instantly](https://www.inayam.co/barcode/payment-qr-code)!
+Enhance your payment collection process today by utilizing the Payment QR Code tool. Generate your QR code instantly and provide your customers with a seamless payment experience. Don’t miss out on the opportunity to simplify transactions—[create your QR code now](https://www.inayam.co/barcode/payment-qr-code)!

@@ -22,8 +22,8 @@ UPC-E barcodes are 6-digit codes that represent a product's unique identificatio
 
 1. **Access the Tool**: Visit [UPC-E Barcode Generator](https://www.inayam.co/barcode/upce).
 2. **Input Your Data**: Enter the required text in the configuration fields provided.
-3. **Generate the Barcode**: Click on the 'Generate' button to create your UPC-E barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use on your product packaging.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your product packaging.
 
 ### Best Practices for Optimal Usage of the UPC-E Barcode Generator
 
@@ -34,7 +34,7 @@ UPC-E barcodes are 6-digit codes that represent a product's unique identificatio
 
 ### Technical Details of the UPC-E Barcode Tool
 
-- **Input Fields**: The tool requires two text fields for input.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The UPC-E barcode generator has limitations on the number of digits and format. Ensure your input adheres to the UPC-E specifications.
 - **Output Format**: The generated barcode can be downloaded in various formats suitable for both digital and print use.
 
@@ -44,7 +44,7 @@ UPC-E barcodes are 6-digit codes that represent a product's unique identificatio
    - A UPC-E barcode is a 6-digit barcode used for retail product identification, primarily in the USA and Canada.
 
 2. **How do I generate a UPC-E barcode?**
-   - Simply enter the required text into the UPC-E barcode generator and click 'Generate' to create your barcode instantly.
+   - Simply enter the required text into the UPC-E barcode generator; the barcode appears as you type.
 
 3. **Can I use the UPC-E barcode for any product?**
    - Yes, as long as the barcode complies with UPC standards, it can be used for any retail product.
@@ -57,4 +57,4 @@ UPC-E barcodes are 6-digit codes that represent a product's unique identificatio
 
 ### Start Using the Tool Now!
 
-Unlock the potential of your retail products with the UPC-E barcode generator. Create high-quality, compliant barcodes that enhance your product's marketability and streamline your sales process. **Calculate your results instantly and ensure your products are ready for retail!**
+Unlock the potential of your retail products with the UPC-E barcode generator. Create high-quality, compliant barcodes that enhance your product's marketability and streamline your sales process. **Create your barcode now and ensure your products are ready for retail!**

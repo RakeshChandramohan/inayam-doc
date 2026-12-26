@@ -23,7 +23,7 @@ The SMS QR Code tool operates by encoding a specific format that mobile devices 
 1. **Visit the Tool**: Go to [SMS QR Code Tool](https://www.inayam.co/barcode/qr-code-sms).
 2. **Input Phone Number**: Enter the recipient's phone number in the designated field.
 3. **Enter Your Message**: Type the message you want to be sent when the QR code is scanned.
-4. **Generate QR Code**: Click the button to create your QR code.
+4. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 5. **Download or Share**: Save the QR code image or share it directly with your audience.
 
 ### Best Practices for Optimal Usage
@@ -63,4 +63,4 @@ The SMS QR Code tool operates by encoding a specific format that mobile devices 
 
 ### Start Using the SMS QR Code Tool Now!
 
-Enhance your communication strategy today by utilizing the SMS QR Code tool. Generate your QR code and make it easier for your audience to connect with you instantly. **Calculate your results instantly and see the difference!**
+Enhance your communication strategy today by utilizing the SMS QR Code tool. Generate your QR code and make it easier for your audience to connect with you instantly. **Create your QR code now and see the difference!**

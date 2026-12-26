@@ -21,7 +21,7 @@ The Aztec Runes Generator operates by converting your input text into a unique A
 
 1. **Access the Tool**: Visit the [Aztec Runes Generator](https://www.inayam.co/barcode/aztecrune).
 2. **Input Your Text**: Enter the text you want to convert into an Aztec Rune in the provided fields.
-3. **Generate the Barcode**: Click on the "Generate" button to create your unique Aztec-style barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download or Print**: Once generated, you can download the barcode for digital use or print it for physical applications.
 
 ### Best Practices for Optimal Usage
@@ -52,8 +52,8 @@ The Aztec Runes Generator operates by converting your input text into a unique A
    - Test your generated barcode with a scanner to confirm it works correctly and is easily readable.
 
 5. **Can I customize the colors of my Aztec Runes?**
-   - While the tool focuses on generating the barcode, you can edit the colors in graphic design software after downloading.
+   - Yes. Open "Customise" to change the size, rotation, text and background colour.
 
 ### Start Using the Tool Now!
 
-Unlock your creative potential with the Aztec Runes Generator. Create stunning barcodes that are both functional and visually appealing. **Calculate your results instantly** and make your projects stand out! Visit [Aztec Runes Generator](https://www.inayam.co/barcode/aztecrune) to get started today!
+Unlock your creative potential with the Aztec Runes Generator. Create stunning barcodes that are both functional and visually appealing. **Create your barcode now** and make your projects stand out! Visit [Aztec Runes Generator](https://www.inayam.co/barcode/aztecrune) to get started today!

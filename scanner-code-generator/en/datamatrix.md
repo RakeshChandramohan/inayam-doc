@@ -22,7 +22,7 @@ Data Matrix barcodes are composed of black and white squares arranged in a grid 
 
 1. **Access the Tool**: Visit the [Data Matrix Barcode Generator](https://www.inayam.co/barcode/datamatrix).
 2. **Input Data**: Enter the text or information you want to encode in the provided fields.
-3. **Generate Barcode**: Click the "Generate" button to create your Data Matrix barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download**: Once generated, you can download the barcode image for use in your projects.
 
 ### Best Practices for Optimal Usage
@@ -45,7 +45,7 @@ Data Matrix barcodes are composed of black and white squares arranged in a grid 
    - A Data Matrix barcode is a two-dimensional barcode that can store large amounts of data in a compact format, making it ideal for various applications.
 
 2. **How do I generate a Data Matrix barcode?**
-   - Simply input your desired text into the tool, click "Generate," and download your barcode instantly.
+   - Simply input your desired text into the tool, check the preview, and download your barcode instantly.
 
 3. **What industries benefit from using Data Matrix barcodes?**
    - Industries such as logistics, healthcare, retail, and manufacturing benefit significantly from the use of Data Matrix barcodes.
@@ -58,4 +58,4 @@ Data Matrix barcodes are composed of black and white squares arranged in a grid 
 
 ### Start Using the Tool Now!
 
-Unlock the potential of efficient data storage with our **Data Matrix Barcode Generator**. Create your own barcodes today and enhance your operational efficiency. [Calculate your results instantly!](https://www.inayam.co/barcode/datamatrix)
+Unlock the potential of efficient data storage with our **Data Matrix Barcode Generator**. Create your own barcodes today and enhance your operational efficiency. [Create your barcode now!](https://www.inayam.co/barcode/datamatrix)

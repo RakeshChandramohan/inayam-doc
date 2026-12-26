@@ -22,7 +22,7 @@ The Aztec Code is a two-dimensional barcode that encodes data in a matrix format
 
 1. **Access the Tool**: Visit the [Aztec Code Generator](https://www.inayam.co/barcode/azteccode).
 2. **Input Data**: Enter the text or data you wish to encode in the provided fields.
-3. **Generate Code**: Click the "Generate" button to create your Aztec Code.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download or Share**: Once generated, you can download the barcode image or share it directly as needed.
 
 ## Best Practices for Optimal Usage of the Aztec Code Tool
@@ -50,7 +50,7 @@ The Aztec Code is a two-dimensional barcode that encodes data in a matrix format
    - An Aztec Code can hold up to 3,000 characters, depending on the type of data being encoded.
 
 3. **Can I customize the appearance of the Aztec Code?**
-   - The tool primarily focuses on generating the code itself; however, you can customize its appearance using graphic design software after downloading.
+   - Yes. Open "Customise" to change the size, rotation, text and background colour.
 
 4. **Is there a limit to the amount of text I can input?**
    - While there is no strict limit, it's advisable to keep the text concise for optimal scanning performance.

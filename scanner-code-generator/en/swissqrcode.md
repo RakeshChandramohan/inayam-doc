@@ -21,7 +21,7 @@ This tool is designed to create QR codes that comply with Swiss payment standard
 
 1. **Access the Tool**: Visit the [Swiss QR Code Generator](https://www.inayam.co/barcode/swissqrcode).
 2. **Input Your Details**: Fill in the required fields with the relevant text and payment information.
-3. **Generate the QR Code**: Click on the 'Generate' button to create your Swiss QR Code.
+3. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 4. **Download or Share**: Save the QR code to your device or share it directly with your customers.
 
 ### Best Practices for Optimal Usage of the Swiss QR Code Tool
@@ -34,7 +34,7 @@ This tool is designed to create QR codes that comply with Swiss payment standard
 ### Technical Details of the Swiss QR Code Tool
 
 - **Tool Type**: 2D QR Code
-- **Input Fields**: Two text fields for entering payment information.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The Swiss QR Code format is specifically designed for Swiss transactions and may not be compatible with other QR code standards. Ensure that you are using the correct format for your specific needs.
 
 ### Frequently Asked Questions (FAQs)
@@ -43,7 +43,7 @@ This tool is designed to create QR codes that comply with Swiss payment standard
    - A Swiss QR Code is a specific QR code format used for payment transactions and invoicing in Switzerland.
 
 2. **How do I generate a Swiss QR Code?**
-   - Simply visit the Swiss QR Code Generator, enter your payment details, and click 'Generate'.
+   - Simply visit the Swiss QR Code Generator and enter your payment details; the QR code appears as you type.
 
 3. **Can I use the Swiss QR Code for international payments?**
    - No, the Swiss QR Code is specifically designed for transactions within Switzerland.
@@ -56,4 +56,4 @@ This tool is designed to create QR codes that comply with Swiss payment standard
 
 ### Start Using the Tool Now!
 
-Enhance your payment processes and simplify invoicing with the Swiss QR Code Generator. **Calculate your results instantly** and experience the convenience of secure transactions today!
+Enhance your payment processes and simplify invoicing with the Swiss QR Code Generator. **Create your QR code now** and experience the convenience of secure transactions today!

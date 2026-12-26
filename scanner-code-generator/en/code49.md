@@ -22,7 +22,7 @@ Code 49 barcodes are unique in their ability to encode more data than traditiona
 
 1. **Access the Tool**: Visit the [Code 49 Barcode Generator](https://www.inayam.co/barcode/code49).
 2. **Input Your Data**: Enter the text you wish to encode in the provided fields. You can input multiple lines of text if necessary.
-3. **Generate the Barcode**: Click the "Generate" button to create your Code 49 barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download or Print**: Once generated, you can download the barcode image for printing or use it digitally.
 
 ### Best Practices for Optimal Usage

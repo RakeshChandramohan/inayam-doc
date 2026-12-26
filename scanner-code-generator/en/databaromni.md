@@ -22,8 +22,8 @@ The GS1 DataBar is a type of barcode that encodes product information in a compa
 
 1. **Access the Tool**: Visit the [GS1 DataBar Omnidirectional Tool](https://www.inayam.co/barcode/databaromni).
 2. **Input Fields**: Enter the required information in the configuration fields. You will typically need to provide text that represents the product data.
-3. **Generate Barcode**: Click on the "Generate" button to create your GS1 DataBar.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use on your products.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your products.
 
 ### Best Practices for Optimal Usage of the GS1 DataBar Omnidirectional Tool
 
@@ -56,8 +56,8 @@ The GS1 DataBar is a type of barcode that encodes product information in a compa
    - Most modern barcode scanners are compatible with GS1 DataBar, but it's always best to check your scanner's specifications.
 
 5. **How can I generate a GS1 DataBar?**
-   - You can easily generate a GS1 DataBar using our online tool by entering the required product information and clicking the generate button.
+   - You can easily generate a GS1 DataBar using our online tool by entering the required product information; the barcode appears as you type.
 
 ### Start Using the Tool Now!
 
-Enhance your product identification process with the GS1 DataBar Omnidirectional tool. **Calculate your results instantly** and experience the benefits of efficient scanning today! Visit [GS1 DataBar Omnidirectional Tool](https://www.inayam.co/barcode/databaromni) to get started.
+Enhance your product identification process with the GS1 DataBar Omnidirectional tool. **Create your barcode now** and experience the benefits of efficient scanning today! Visit [GS1 DataBar Omnidirectional Tool](https://www.inayam.co/barcode/databaromni) to get started.

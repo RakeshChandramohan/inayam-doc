@@ -23,7 +23,7 @@ The WiFi QR Code tool works by encoding your WiFi network information into a QR 
 1. **Access the Tool**: Visit the [WiFi QR Code tool](https://www.inayam.co/barcode/qr-code-wifi).
 2. **Input Your SSID**: Enter the name of your WiFi network (SSID) in the designated field.
 3. **Enter Your Password**: Type in the password for your WiFi network.
-4. **Generate the QR Code**: Click on the button to create your QR code.
+4. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 5. **Download or Print**: Save the QR code image or print it for display in your desired location.
 6. **Scan to Connect**: Users can now scan the QR code with their devices to connect to your WiFi network instantly.
 
@@ -63,7 +63,7 @@ The WiFi QR Code tool works by encoding your WiFi network information into a QR 
    - You will need to generate a new QR code with the updated password to ensure users can connect.
 
 5. **Can I customize the appearance of the QR code?**
-   - Currently, the tool generates a standard QR code. For customization options, consider using additional graphic design tools after generating the code.
+   - Yes. Open "Customise" to change the colours, margin and size, or to add a logo.
 
 ## Conclusion
 

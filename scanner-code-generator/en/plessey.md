@@ -22,8 +22,8 @@ Plessey barcodes are a linear barcode format that is particularly popular in the
 1. **Access the Tool**: Visit the [Plessey Barcode Generator](https://www.inayam.co/barcode/plessey) page.
 2. **Input Text**: Enter the text you wish to encode in the first field.
 3. **Additional Parameters**: If necessary, input any additional parameters in the second field.
-4. **Generate Barcode**: Click the "Generate" button to create your Plessey barcode.
-5. **Download or Print**: Once generated, you can download the barcode image or print it directly for use.
+4. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+5. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use.
 
 ### Best Practices for Optimal Usage of the Plessey Barcode Generator
 
@@ -45,7 +45,7 @@ Plessey barcodes are a linear barcode format that is particularly popular in the
 A Plessey barcode is a linear barcode format used primarily in the UK for retail and product identification.
 
 **2. How do I generate a Plessey barcode?**  
-Simply enter the desired text into the Plessey Barcode Generator and click "Generate" to create your barcode.
+Simply enter the desired text into the Plessey Barcode Generator; the barcode appears as you type.
 
 **3. Can I use the Plessey barcode for international products?**  
 While Plessey barcodes are mainly used in the UK, they can be used internationally if the scanning equipment supports them.
@@ -58,4 +58,4 @@ No, the Plessey Barcode Generator is free to use, allowing you to generate barco
 
 ### Start Using the Tool Now!
 
-Enhance your retail operations by generating Plessey barcodes effortlessly. **Calculate your results instantly** and streamline your product identification process today! Visit the [Plessey Barcode Generator](https://www.inayam.co/barcode/plessey) to get started.
+Enhance your retail operations by generating Plessey barcodes effortlessly. **Create your barcode now** and streamline your product identification process today! Visit the [Plessey Barcode Generator](https://www.inayam.co/barcode/plessey) to get started.

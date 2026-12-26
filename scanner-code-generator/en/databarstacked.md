@@ -21,8 +21,8 @@ The **GS1 DataBar Stacked** is primarily used for encoding product information i
 
 1. **Access the Tool**: Visit the [GS1 DataBar Stacked Generator](https://www.inayam.co/barcode/databarstacked) page.
 2. **Input Data**: Enter the required text in the provided fields. You may need to input product identifiers or other relevant information.
-3. **Generate Barcode**: Click the "Generate" button to create your GS1 DataBar Stacked barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use on your products.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your products.
 
 ### Best Practices for Optimal Usage
 
@@ -44,7 +44,7 @@ The **GS1 DataBar Stacked** is primarily used for encoding product information i
    - A GS1 DataBar Stacked is a compact barcode that encodes data in a stacked format, ideal for small product labels.
 
 2. **How do I generate a GS1 DataBar Stacked barcode?**
-   - Simply enter the required information in the input fields on our tool page and click "Generate."
+   - Simply enter the required information in the input fields on our tool page; the barcode appears as you type.
 
 3. **What types of data can I encode?**
    - You can encode GTINs, expiration dates, batch numbers, and other relevant product information.
@@ -57,4 +57,4 @@ The **GS1 DataBar Stacked** is primarily used for encoding product information i
 
 ### Start Using the Tool Now!
 
-Unlock the potential of efficient data encoding with the **GS1 DataBar Stacked Generator**. **Calculate your results instantly** and streamline your inventory management today! Visit [GS1 DataBar Stacked Generator](https://www.inayam.co/barcode/databarstacked) to get started.
+Unlock the potential of efficient data encoding with the **GS1 DataBar Stacked Generator**. **Create your barcode now** and streamline your inventory management today! Visit [GS1 DataBar Stacked Generator](https://www.inayam.co/barcode/databarstacked) to get started.

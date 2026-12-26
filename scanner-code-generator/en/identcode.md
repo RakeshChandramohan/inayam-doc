@@ -22,7 +22,7 @@ The Identcode is a unique barcode standard utilized by Deutsche Post for trackin
 
 1. **Access the Tool**: Visit the [Identcode Barcode Generator](https://www.inayam.co/barcode/identcode).
 2. **Input Your Data**: Enter the required text in the designated fields. This text usually includes the Identcode number and any additional information you wish to encode.
-3. **Generate the Barcode**: Click on the 'Generate' button to create your Identcode barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download Your Barcode**: Once generated, download the barcode image for printing or digital use.
 5. **Print and Use**: Affix the barcode to your parcels or mail items for tracking.
 
@@ -36,7 +36,7 @@ The Identcode is a unique barcode standard utilized by Deutsche Post for trackin
 
 ### Technical Details of the Identcode Tool
 
-- **Input Fields**: The tool requires two text fields for input.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output Format**: The generated barcode can be downloaded in various formats suitable for printing.
 - **Limitations**: The tool is specifically designed for Identcode barcodes and may not support other barcode formats. Ensure you are using the correct format for your needs.
 
@@ -46,7 +46,7 @@ The Identcode is a unique barcode standard utilized by Deutsche Post for trackin
    - An Identcode is a barcode standard used by Deutsche Post for tracking mail and parcels in Germany.
 
 2. **How do I generate an Identcode barcode?**
-   - Simply enter the required text in the tool and click 'Generate' to create your barcode.
+   - Simply enter the required text in the tool; the barcode appears as you type.
 
 3. **Can I use the Identcode barcode for international shipping?**
    - The Identcode is primarily for domestic shipments within Germany. For international shipping, check with your carrier for the appropriate barcode standard.
@@ -59,4 +59,4 @@ The Identcode is a unique barcode standard utilized by Deutsche Post for trackin
 
 ### Start Using the Tool Now!
 
-Don’t miss out on the efficiency and convenience that the Identcode Barcode Generator offers. **Calculate your results instantly** and enhance your shipping processes today! Visit [Identcode Barcode Generator](https://www.inayam.co/barcode/identcode) to get started.
+Don’t miss out on the efficiency and convenience that the Identcode Barcode Generator offers. **Create your barcode now** and enhance your shipping processes today! Visit [Identcode Barcode Generator](https://www.inayam.co/barcode/identcode) to get started.

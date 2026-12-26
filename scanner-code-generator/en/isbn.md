@@ -23,8 +23,8 @@ The ISBN Barcode Generator works by converting a given ISBN number into a scanna
 1. **Visit the Tool**: Go to the [ISBN Barcode Generator](https://www.inayam.co/barcode/isbn).
 2. **Input Your ISBN**: Enter your ISBN number in the designated text field.
 3. **Select Options**: Choose any customization options available, such as size or format.
-4. **Generate Barcode**: Click on the "Generate" button to create your barcode.
-5. **Download or Print**: Once generated, you can download the barcode image or print it directly.
+4. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+5. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it.
 
 ### Best Practices for Optimal Usage
 
@@ -36,7 +36,7 @@ The ISBN Barcode Generator works by converting a given ISBN number into a scanna
 
 ### Technical Details of the ISBN Barcode Tool
 
-- **Input Fields**: The tool requires two text inputs: the ISBN number and any additional customization options.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output Format**: The generated barcode can be downloaded in various formats suitable for different applications.
 - **Limitations**: The tool is designed for ISBNs only; it does not support other barcode formats. Ensure that the ISBN is a 10 or 13-digit number for proper generation.
 
@@ -59,4 +59,4 @@ The ISBN Barcode Generator works by converting a given ISBN number into a scanna
 
 ### Start Using the Tool Now!
 
-Unlock the potential of your publications with the ISBN Barcode Generator. Create your ISBN barcodes instantly and ensure your books are easily identifiable in the global market. [Calculate your results instantly!](https://www.inayam.co/barcode/isbn)
+Unlock the potential of your publications with the ISBN Barcode Generator. Create your ISBN barcodes instantly and ensure your books are easily identifiable in the global market. [Create your barcode now!](https://www.inayam.co/barcode/isbn)

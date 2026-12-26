@@ -23,8 +23,8 @@ To use the GS1 DataBar Limited generator, follow these simple steps:
 
 1. **Access the Tool**: Visit [GS1 DataBar Limited Generator](https://www.inayam.co/barcode/databarlimited).
 2. **Input Data**: Enter the required text in the designated fields. Ensure that the data is concise and relevant to the product.
-3. **Generate Barcode**: Click on the "Generate" button to create your barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for labeling your products.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for labeling your products.
 
 ### Best Practices for Optimal Usage
 
@@ -45,17 +45,17 @@ To use the GS1 DataBar Limited generator, follow these simple steps:
    - The GS1 DataBar Limited is a barcode specifically designed for encoding data on small items, allowing for efficient labeling and tracking.
 
 2. **How do I generate a GS1 DataBar Limited barcode?**
-   - Simply visit our generator tool, input the required text, and click "Generate" to create your barcode.
+   - Simply visit our generator tool and input the required text; the barcode appears as you type.
 
 3. **What types of data can I encode?**
    - You can encode numeric and alphanumeric data, making it versatile for various products.
 
 4. **Can I print the generated barcode?**
-   - Yes, you can download the barcode image or print it directly from the tool.
+   - Yes, you can download the barcode as PNG, JPG, SVG or PDF and print it.
 
 5. **Is the GS1 DataBar Limited compatible with all scanners?**
    - Yes, as it follows the GS1 standard, it is compatible with most barcode scanners used in retail and logistics.
 
 ### Start Using the Tool Now!
 
-Unlock the potential of efficient product labeling with the GS1 DataBar Limited. **Calculate your results instantly** and streamline your inventory management today! Visit our [GS1 DataBar Limited Generator](https://www.inayam.co/barcode/databarlimited) to get started.
+Unlock the potential of efficient product labeling with the GS1 DataBar Limited. **Create your barcode now** and streamline your inventory management today! Visit our [GS1 DataBar Limited Generator](https://www.inayam.co/barcode/databarlimited) to get started.

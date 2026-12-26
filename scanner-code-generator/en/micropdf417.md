@@ -21,8 +21,8 @@ MicroPDF417 is a variant of the PDF417 barcode format, optimized for smaller dat
 
 1. **Access the Tool**: Visit the [MicroPDF417 Barcode Generator](https://www.inayam.co/barcode/micropdf417).
 2. **Input Data**: Enter the text you want to encode in the provided input fields.
-3. **Generate Barcode**: Click on the "Generate" button to create your MicroPDF417 barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for your labeling needs.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for your labeling needs.
 
 ### Best Practices for Optimal Usage
 

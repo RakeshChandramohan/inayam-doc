@@ -21,8 +21,8 @@ The GS1 DataBar Expanded is part of the GS1 family of standards, which are widel
 
 1. **Access the Tool**: Visit our [GS1 DataBar Expanded Barcode Generator](https://www.inayam.co/barcode/databarexpanded).
 2. **Input Data**: Enter the required information in the provided fields, including the product details you wish to encode.
-3. **Generate Barcode**: Click on the 'Generate' button to create your GS1 DataBar Expanded barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use on your products.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your products.
 
 ### Best Practices for Optimal Usage
 
@@ -43,17 +43,17 @@ The GS1 DataBar Expanded is part of the GS1 family of standards, which are widel
    - The GS1 DataBar Expanded is a barcode format that encodes additional product information, such as weight and expiration dates.
 
 2. **How do I generate a GS1 DataBar Expanded barcode?**
-   - Simply visit our tool, input the required data, and click 'Generate' to create your barcode.
+   - Simply visit our tool and input the required data; the barcode appears as you type.
 
 3. **What industries can benefit from using GS1 DataBar Expanded?**
    - Retail, healthcare, and logistics are just a few industries that can benefit from the enhanced data capacity of this barcode.
 
 4. **Can I print the generated barcode?**
-   - Yes, you can download or print the barcode directly after generating it.
+   - Yes, you can download the barcode as PNG, JPG, SVG or PDF and print it.
 
 5. **Is the GS1 DataBar Expanded compatible with all barcode scanners?**
    - Most modern barcode scanners are compatible with the GS1 DataBar Expanded, ensuring seamless integration.
 
 ### Start Using the Tool Now!
 
-Unlock the full potential of your product labeling with the **GS1 DataBar Expanded**. Generate your barcodes today and enhance your inventory management and compliance. [Calculate your results instantly!](https://www.inayam.co/barcode/databarexpanded)
+Unlock the full potential of your product labeling with the **GS1 DataBar Expanded**. Generate your barcodes today and enhance your inventory management and compliance. [Create your barcode now!](https://www.inayam.co/barcode/databarexpanded)

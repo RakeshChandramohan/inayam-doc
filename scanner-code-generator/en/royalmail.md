@@ -19,7 +19,7 @@ The Royal Mail 4 State Customer Code is designed to meet the needs of users who 
 To use the Royal Mail 4 State Customer Code tool, follow these simple steps:
 1. Visit the tool’s page at [Royal Mail Barcode Generator](https://www.inayam.co/barcode/royalmail).
 2. Enter the required information in the provided text fields.
-3. Click on the “Generate Barcode” button.
+3. Check the preview: the barcode appears as you type.
 4. Download or print the generated barcode for use on your mail items.
 
 ### Best Practices for Optimal Usage
@@ -31,7 +31,7 @@ To use the Royal Mail 4 State Customer Code tool, follow these simple steps:
 
 ### Technical Details
 - **Tool Type**: POST
-- **Configuration Fields**: The tool requires two text inputs for generating the barcode.
+- **Configuration Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The tool is limited to generating barcodes for Royal Mail’s 4 State Customer Code only. Ensure that the input data adheres to the specifications set by Royal Mail.
 
 ### FAQs
@@ -39,7 +39,7 @@ To use the Royal Mail 4 State Customer Code tool, follow these simple steps:
    - It is a barcode used by Royal Mail to identify customers and their mail items for efficient tracking.
 
 2. **How do I generate a barcode using this tool?**
-   - Simply enter the required customer codes in the text fields and click on the “Generate Barcode” button.
+   - Simply enter the required customer codes in the text fields; the barcode appears as you type.
 
 3. **Can I use this tool for other types of barcodes?**
    - No, this tool is specifically designed for generating Royal Mail 4 State Customer Codes.

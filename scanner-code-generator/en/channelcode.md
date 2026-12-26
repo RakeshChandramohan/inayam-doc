@@ -17,7 +17,7 @@ The Channel Code Generator operates by taking user-defined text inputs and conve
 ### Usage Guide: How to Use the Channel Code Generator
 1. **Access the Tool**: Visit the [Channel Code Generator](https://www.inayam.co/barcode/channelcode) page.
 2. **Input Text**: Enter the desired text in the provided fields. This text will be encoded into the barcode.
-3. **Generate Barcode**: Click on the "Generate" button to create your barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download**: Once generated, you can download the barcode for immediate use in your applications.
 
 ### Best Practices for Optimal Usage

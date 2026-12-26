@@ -22,8 +22,8 @@ The Planet Barcode system operates by encoding specific information about the ma
 
 1. **Access the Tool**: Visit the [Planet Barcode Generator](https://www.inayam.co/barcode/planet).
 2. **Input Parameters**: Enter the required text fields as specified in the configuration. This typically includes information such as tracking numbers or destination details.
-3. **Generate Barcode**: Click on the "Generate" button to create your USPS Planet barcode.
-4. **Download or Print**: Once generated, you can download or print the barcode for use on your mail items.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your mail items.
 
 ## Best Practices for Optimal Usage
 
@@ -36,7 +36,7 @@ The Planet Barcode system operates by encoding specific information about the ma
 ## Technical Details of Planet Barcode Tool
 
 - **Tool Type**: POST
-- **Configuration Fields**: Two text input fields required for generating the barcode.
+- **Configuration Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The tool may have limitations on the length and format of the input text. Ensure that the data entered adheres to USPS standards for Planet Barcodes.
 
 ## FAQs
@@ -45,7 +45,7 @@ The Planet Barcode system operates by encoding specific information about the ma
    - A Planet Barcode is a specific type of barcode used by USPS for tracking and sorting mail.
 
 2. **How do I generate a Planet Barcode?**
-   - Simply input the required information into the tool and click "Generate" to create your barcode.
+   - Simply input the required information into the tool; the barcode appears as you type.
 
 3. **Can I use the Planet Barcode for international shipping?**
    - The Planet Barcode is primarily designed for domestic USPS mail tracking.
@@ -58,4 +58,4 @@ The Planet Barcode system operates by encoding specific information about the ma
 
 ## Conclusion
 
-The **Planet Barcode Generator** is a vital tool for anyone involved in mailing and shipping through USPS. By utilizing this tool, you can enhance your mail tracking capabilities and ensure efficient sorting of your packages. Start using the tool now to streamline your mailing process and improve your operational efficiency. **Calculate your results instantly!**
+The **Planet Barcode Generator** is a vital tool for anyone involved in mailing and shipping through USPS. By utilizing this tool, you can enhance your mail tracking capabilities and ensure efficient sorting of your packages. Start using the tool now to streamline your mailing process and improve your operational efficiency. **Create your barcode now!**

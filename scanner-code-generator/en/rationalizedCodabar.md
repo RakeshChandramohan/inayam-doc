@@ -21,8 +21,8 @@ The Codabar (Rationalized) Barcode Generator allows users to input specific text
 
 1. **Access the Tool**: Visit the [Codabar Barcode Generator](https://www.inayam.co/barcode/rationalizedCodabar).
 2. **Input Text**: Enter the text you want to encode in the designated fields. This could be an ISBN for a book or a patient ID.
-3. **Generate Barcode**: Click on the "Generate" button to create your barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for immediate use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for immediate use.
 
 ## Best Practices for Optimal Usage
 

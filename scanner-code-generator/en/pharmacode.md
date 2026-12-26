@@ -21,7 +21,7 @@ The Pharmacode barcode is a binary code that represents product information in a
 
 1. **Access the Tool**: Visit the [Pharmacode Barcode Generator](https://www.inayam.co/barcode/pharmacode).
 2. **Input Product Information**: Enter the required text in the designated fields. This typically includes the product name and any additional identifiers.
-3. **Generate Barcode**: Click the "Generate" button to create your unique Pharmacode barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download or Print**: Save or print the generated barcode for use on product packaging.
 
 ### Best Practices for Optimal Usage of the Pharmaceutical Binary Code Tool
@@ -35,7 +35,7 @@ The Pharmacode barcode is a binary code that represents product information in a
 ### Technical Details of the Pharmaceutical Binary Code Tool
 
 - **Tool Type**: PHARMA
-- **Configuration Fields**: Two text input fields for product name and additional identifiers.
+- **Configuration Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The tool may have restrictions on the length and format of input data, so users should refer to the guidelines provided on the tool's page.
 
 ### Frequently Asked Questions (FAQs)
@@ -44,7 +44,7 @@ The Pharmacode barcode is a binary code that represents product information in a
    - A Pharmacode is a type of barcode specifically used in the pharmaceutical industry for identifying drug products.
 
 2. **How do I generate a Pharmacode?**
-   - Simply enter the required product information in the input fields and click the "Generate" button.
+   - Simply enter the required product information in the input fields; the barcode appears as you type.
 
 3. **Can I customize the Pharmacode?**
    - Yes, you can tailor the barcode to fit your specific product requirements.
@@ -57,4 +57,4 @@ The Pharmacode barcode is a binary code that represents product information in a
 
 ### Start Using the Tool Now!
 
-Enhance your pharmaceutical product identification process with our **Pharmaceutical Binary Code** tool. Generate your unique Pharmacode barcodes instantly and ensure compliance with industry standards. [Calculate your results instantly!](https://www.inayam.co/barcode/pharmacode)
+Enhance your pharmaceutical product identification process with our **Pharmaceutical Binary Code** tool. Generate your unique Pharmacode barcodes instantly and ensure compliance with industry standards. [Create your barcode now!](https://www.inayam.co/barcode/pharmacode)

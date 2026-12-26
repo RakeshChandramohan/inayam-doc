@@ -22,8 +22,8 @@ The IATA 2 of 5 Barcode Generator allows users to input specific text parameters
 
 1. **Access the Tool**: Visit the [IATA 2 of 5 Barcode Generator](https://www.inayam.co/barcode/iata2of5).
 2. **Input Text**: Enter the required text in the designated fields. This text will be encoded into the barcode.
-3. **Generate Barcode**: Click on the "Generate" button to create your barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use in your logistics operations.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use in your logistics operations.
 
 ### Best Practices for Optimal Usage
 
@@ -36,7 +36,7 @@ The IATA 2 of 5 Barcode Generator allows users to input specific text parameters
 ### Technical Details of the IATA 2 of 5 Barcode Tool
 
 - **Barcode Type**: IATA 2 of 5
-- **Input Fields**: Two text fields for custom data entry
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output Format**: High-resolution image suitable for printing
 - **Limitations**: The tool is designed specifically for IATA 2 of 5 barcodes; it may not support other barcode formats.
 
@@ -46,7 +46,7 @@ The IATA 2 of 5 Barcode Generator allows users to input specific text parameters
    - The IATA 2 of 5 barcode is a standard used for air cargo tracking, developed by the International Air Transport Association.
 
 2. **How do I generate an IATA 2 of 5 barcode?**
-   - Simply enter the required text in the input fields on our tool and click "Generate" to create your barcode.
+   - Simply enter the required text in the input fields on our tool; the barcode appears as you type.
 
 3. **Can I print the generated barcode?**
    - Yes, you can download the barcode image and print it for use in your logistics operations.
@@ -59,4 +59,4 @@ The IATA 2 of 5 Barcode Generator allows users to input specific text parameters
 
 ### Conclusion
 
-The **IATA 2 of 5 Barcode Generator** is an invaluable tool for businesses in the air cargo and logistics sectors. By utilizing this tool, you can enhance your tracking capabilities, reduce errors, and improve overall efficiency. **Start using the tool now** to streamline your air cargo tracking processes and ensure your shipments are always accounted for. **Calculate your results instantly** and experience the benefits of accurate logistics management today!
+The **IATA 2 of 5 Barcode Generator** is an invaluable tool for businesses in the air cargo and logistics sectors. By utilizing this tool, you can enhance your tracking capabilities, reduce errors, and improve overall efficiency. **Start using the tool now** to streamline your air cargo tracking processes and ensure your shipments are always accounted for. **Create your barcode now** and experience the benefits of accurate logistics management today!

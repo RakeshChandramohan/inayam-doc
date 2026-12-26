@@ -22,7 +22,7 @@ The PDF QR Code tool allows users to input a URL that links directly to a PDF fi
 
 1. **Visit the Tool**: Go to [PDF QR Code Tool](https://www.inayam.co/barcode/pdf-qr-code).
 2. **Input PDF URL**: Enter the direct link to your PDF file in the provided field.
-3. **Generate QR Code**: Click on the button to create your QR code.
+3. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 4. **Download or Share**: Save the QR code image or share it directly through your preferred channels.
 5. **Test the QR Code**: Always scan the QR code yourself to ensure it links to the correct PDF.
 
@@ -59,4 +59,4 @@ The PDF QR Code tool allows users to input a URL that links directly to a PDF fi
 
 ### Start Using the Tool Now!
 
-Unlock the potential of your PDF documents by generating a PDF QR Code today. **Calculate your results instantly** and enhance your document-sharing experience! Visit [PDF QR Code Tool](https://www.inayam.co/barcode/pdf-qr-code) to get started!
+Unlock the potential of your PDF documents by generating a PDF QR Code today. **Create your QR code now** and enhance your document-sharing experience! Visit [PDF QR Code Tool](https://www.inayam.co/barcode/pdf-qr-code) to get started!

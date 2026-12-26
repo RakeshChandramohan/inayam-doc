@@ -20,7 +20,7 @@ This tool operates by allowing users to input specific text, which is then conve
 ### Usage Guide
 
 1. **Input Text**: Begin by entering the desired text in the provided fields. This could be a URL, contact information, or any other relevant data.
-2. **Generate Code**: Click on the "Generate" button to create your rectangular Micro QR Code.
+2. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 3. **Download**: Once generated, you can download the QR code image for immediate use.
 4. **Print or Share**: Use the QR code on labels, flyers, or any other materials as needed.
 
@@ -34,7 +34,7 @@ This tool operates by allowing users to input specific text, which is then conve
 ### Technical Details
 
 - **Tool Type**: 2D Barcode Generator
-- **Input Fields**: Two text fields for custom input
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The rectangular Micro QR Code may not support extensive data due to its compact size. Ensure the input text is concise to maintain scannability.
 
 ### FAQs
@@ -43,7 +43,7 @@ This tool operates by allowing users to input specific text, which is then conve
    - A Rectangular Micro QR Code is a compact version of a traditional QR code designed for small labels and tight spaces.
 
 2. **How do I generate a Rectangular Micro QR Code?**
-   - Simply enter your desired text in the input fields and click the "Generate" button to create your QR code.
+   - Simply enter your desired text in the input fields; the QR code appears as you type.
 
 3. **Can I customize the text in the QR code?**
    - Yes, you can input any text you want, such as URLs or contact information.

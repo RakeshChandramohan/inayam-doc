@@ -21,8 +21,8 @@ The Telepen Numeric Barcode Generator operates on a simple premise: it converts 
 ### Usage Guide
 
 1. **Input Your Data**: Enter the numeric characters you wish to encode in the provided text field.
-2. **Generate Barcode**: Click on the "Generate" button to create your barcode.
-3. **Download or Print**: Once generated, you can download the barcode image or print it directly for your use.
+2. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+3. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for your use.
 
 ### Best Practices for Optimal Usage
 
@@ -34,7 +34,7 @@ The Telepen Numeric Barcode Generator operates on a simple premise: it converts 
 ### Technical Details
 
 - **Encoding Type**: Telepen Numeric
-- **Input Fields**: Two text fields for numeric input.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output Format**: High-resolution barcode image suitable for various applications.
 
 ### FAQs
@@ -56,4 +56,4 @@ The Telepen Numeric Barcode Generator operates on a simple premise: it converts 
 
 ### Start Using the Tool Now!
 
-Unlock the potential of efficient data management with the Telepen Numeric Barcode Generator. **Calculate your results instantly** and streamline your operations today! Visit us at [Telepen Numeric Barcode Generator](https://www.inayam.co/barcode/telepennumeric) to get started.
+Unlock the potential of efficient data management with the Telepen Numeric Barcode Generator. **Create your barcode now** and streamline your operations today! Visit us at [Telepen Numeric Barcode Generator](https://www.inayam.co/barcode/telepennumeric) to get started.

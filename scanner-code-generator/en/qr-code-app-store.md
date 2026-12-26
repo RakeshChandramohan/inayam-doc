@@ -22,7 +22,7 @@ This tool generates a QR code that acts as a bridge between offline and online m
 
 1. **Visit the Tool**: Go to [App Store QR Code Tool](https://www.inayam.co/barcode/qr-code-app-store).
 2. **Input Your App URL**: Enter the URL of your app from the App Store or Google Play in the designated field.
-3. **Generate the QR Code**: Click the button to create your QR code.
+3. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 4. **Download and Share**: Save the QR code image and use it in your marketing materials.
 
 ### Best Practices for Optimal Usage
@@ -58,4 +58,4 @@ No, you can generate as many QR codes as you need for different apps or campaign
 
 ### Start Using the Tool Now!
 
-Enhance your app's visibility and drive downloads by creating your App Store QR Code today. **Calculate your results instantly** and see how easy it is to connect with your audience!
+Enhance your app's visibility and drive downloads by creating your App Store QR Code today. **Create your QR code now** and see how easy it is to connect with your audience!

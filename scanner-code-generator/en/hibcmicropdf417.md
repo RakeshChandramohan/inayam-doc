@@ -22,7 +22,7 @@ The HIBC MicroPDF417 tool is designed to simplify the process of creating compli
 
 1. **Access the Tool**: Visit [HIBC MicroPDF417 Generator](https://www.inayam.co/barcode/hibcmicropdf417).
 2. **Input Text**: Enter the required text in the designated fields. This text will be encoded into the barcode.
-3. **Generate Barcode**: Click on the 'Generate' button to create your MicroPDF417 barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download**: Once generated, you can download the barcode for printing or digital use.
 
 ### Best Practices for Optimal Usage
@@ -35,7 +35,7 @@ The HIBC MicroPDF417 tool is designed to simplify the process of creating compli
 ### Technical Details of HIBC MicroPDF417
 
 - **Tool Type**: 2D Barcode Generator
-- **Input Fields**: Two text fields for user input
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The tool may have limitations regarding the maximum length of the text input. Ensure that your input adheres to the HIBC standards for optimal results.
 
 ### Frequently Asked Questions (FAQs)
@@ -44,7 +44,7 @@ The HIBC MicroPDF417 tool is designed to simplify the process of creating compli
    - HIBC MicroPDF417 is a barcode format used for labeling healthcare products, ensuring compliance with industry standards.
 
 2. **How do I use the HIBC MicroPDF417 tool?**
-   - Simply enter your text in the input fields, click 'Generate', and download your barcode.
+   - Simply enter your text in the input fields, check the preview, and download your barcode.
 
 3. **What are the benefits of using HIBC MicroPDF417?**
    - It ensures compliance, enhances traceability, and improves inventory management in healthcare settings.
@@ -57,6 +57,6 @@ The HIBC MicroPDF417 tool is designed to simplify the process of creating compli
 
 ### Start Using the Tool Now!
 
-Don’t miss out on the opportunity to enhance your healthcare labeling process. **Generate HIBC-compliant MicroPDF417 barcodes** today and ensure your products are accurately labeled and easily traceable. [Calculate your results instantly!](https://www.inayam.co/barcode/hibcmicropdf417) 
+Don’t miss out on the opportunity to enhance your healthcare labeling process. **Generate HIBC-compliant MicroPDF417 barcodes** today and ensure your products are accurately labeled and easily traceable. [Create your barcode now!](https://www.inayam.co/barcode/hibcmicropdf417) 
 
 By utilizing the HIBC MicroPDF417 tool, you can streamline your labeling process and maintain compliance with industry standards, ultimately improving your operational efficiency.

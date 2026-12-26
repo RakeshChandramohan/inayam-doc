@@ -22,8 +22,8 @@ The Miscellaneous Symbols Barcode Generator allows you to input specific text th
 
 1. **Access the Tool**: Visit the [Miscellaneous Symbols Barcode Generator](https://www.inayam.co/barcode/symbol).
 2. **Input Your Text**: In the provided fields, enter the text you wish to encode, including any symbols or special characters.
-3. **Generate the Barcode**: Click on the "Generate" button to create your barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use.
 
 ### Best Practices for Optimal Usage
 
@@ -34,7 +34,7 @@ The Miscellaneous Symbols Barcode Generator allows you to input specific text th
 
 ### Technical Details of the Miscellaneous Symbols Barcode Tool
 
-- **Input Fields**: The tool requires two text input fields for encoding.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output Format**: The generated barcodes can be saved in various formats for flexibility in usage.
 - **Limitations**: While the tool supports a wide range of symbols, there may be limitations on certain complex characters. Always check compatibility with your scanning equipment.
 

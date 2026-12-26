@@ -22,7 +22,7 @@ The Code 11 Barcode Generator is designed to simplify the process of creating ba
 1. **Access the Tool**: Visit the [Code 11 Barcode Generator](https://www.inayam.co/barcode/code11) page.
 2. **Input Your Text**: Enter the text you wish to encode in the provided field.
 3. **Customize Settings**: Adjust any additional settings if necessary (e.g., size, format).
-4. **Generate Barcode**: Click the "Generate" button to create your Code 11 barcode.
+4. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 5. **Download or Print**: Save or print your generated barcode for immediate use.
 
 ### Best Practices for Optimal Usage
@@ -34,7 +34,7 @@ The Code 11 Barcode Generator is designed to simplify the process of creating ba
 
 ### Technical Details of Code 11 Barcode Tool
 
-- **Input Fields**: The tool requires two text input fields for generating the barcode.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output Formats**: Generated barcodes can be downloaded in multiple formats suitable for various applications.
 - **Limitations**: The Code 11 format is limited to a specific set of characters and may not support all alphanumeric combinations.
 
@@ -59,4 +59,4 @@ The Code 11 Barcode Generator is designed to simplify the process of creating ba
 
 The **Code 11 Barcode Generator** is a powerful tool that simplifies the process of creating barcodes for telecommunications and identification systems. With its user-friendly interface and customizable options, you can generate high-quality barcodes in no time. 
 
-**Start using the tool now** and streamline your data encoding processes! **Calculate your results instantly** and enhance your operational efficiency with our Code 11 Barcode Generator.
+**Start using the tool now** and streamline your data encoding processes! **Create your barcode now** and enhance your operational efficiency with our Code 11 Barcode Generator.

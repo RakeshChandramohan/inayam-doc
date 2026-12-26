@@ -22,8 +22,8 @@ This tool operates by allowing users to input specific text parameters that will
 
 1. **Access the Tool**: Visit [HIBC Data Matrix Rectangular Generator](https://www.inayam.co/barcode/hibcdatamatrixrectangular).
 2. **Input Text**: Enter the required text in the designated fields. This text will be encoded into the barcode.
-3. **Generate Barcode**: Click on the "Generate" button to create your HIBC-compliant rectangular Data Matrix barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use.
 
 ### Best Practices for Optimal Usage
 
@@ -35,7 +35,7 @@ This tool operates by allowing users to input specific text parameters that will
 ### Technical Details
 
 - **Tool Type**: PHARMA
-- **Configuration Fields**: Two text input fields for user-defined parameters.
+- **Configuration Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The tool is designed specifically for generating rectangular Data Matrix barcodes compliant with HIBC standards. It may not support other barcode formats or standards.
 
 ### Frequently Asked Questions (FAQs)

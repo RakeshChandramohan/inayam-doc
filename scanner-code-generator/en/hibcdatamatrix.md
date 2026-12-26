@@ -18,7 +18,7 @@ The HIBC DataMatrix tool is built to cater specifically to the needs of the heal
 ### Usage Guide for HIBC DataMatrix Tool
 1. **Access the Tool**: Visit [HIBC DataMatrix Generator](https://www.inayam.co/barcode/hibcdatamatrix).
 2. **Input Your Data**: Enter the required text in the configuration fields provided. Ensure that the information complies with HIBC standards.
-3. **Generate the Barcode**: Click on the "Generate" button to create your HIBC-compliant Data Matrix barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download the Barcode**: Once generated, you can download the barcode for use in your healthcare applications.
 
 ### Best Practices for Optimal Usage
@@ -30,7 +30,7 @@ The HIBC DataMatrix tool is built to cater specifically to the needs of the heal
 ### Technical Details of HIBC DataMatrix Tool
 - **Format**: Data Matrix
 - **Standard**: Health Industry Barcode (HIBC)
-- **Input Fields**: Two text fields for entering relevant data.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Output**: Downloadable barcode image in various formats.
 
 ### Frequently Asked Questions (FAQs)
@@ -51,4 +51,4 @@ The HIBC DataMatrix tool is built to cater specifically to the needs of the heal
    - By using our HIBC DataMatrix tool, you can generate barcodes that automatically comply with HIBC standards.
 
 ### Start Using the HIBC DataMatrix Tool Now!
-Don't compromise on compliance. Generate your HIBC-compliant Data Matrix barcodes today and streamline your healthcare operations. **Calculate your results instantly** and enhance your product tracking with our user-friendly tool!
+Don't compromise on compliance. Generate your HIBC-compliant Data Matrix barcodes today and streamline your healthcare operations. **Create your barcode now** and enhance your product tracking with our user-friendly tool!

@@ -17,8 +17,8 @@ The ITF-14 barcode is a 2 of 5 barcode that encodes data in a way that is easily
 ### Usage Guide for the ITF-14 Barcode Generator
 1. **Access the Tool**: Visit the [ITF-14 Barcode Generator](https://www.inayam.co/barcode/itf14).
 2. **Input Text**: Enter the text you wish to encode in the barcode. This could be a product number or any identifier relevant to your shipping needs.
-3. **Generate Barcode**: Click on the "Generate" button to create your ITF-14 barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use on your packaging.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use on your packaging.
 
 ### Best Practices for Optimal Usage
 - **Check Input Accuracy**: Ensure that the text you input is correct to avoid errors in tracking.
@@ -37,7 +37,7 @@ The ITF-14 barcode is a 2 of 5 barcode that encodes data in a way that is easily
    - An ITF-14 barcode is a type of 2 of 5 barcode used primarily for identifying shipping containers, cartons, and pallets.
 
 2. **How do I generate an ITF-14 barcode?**
-   - You can generate an ITF-14 barcode by entering the desired text into the ITF-14 Barcode Generator and clicking on the "Generate" button.
+   - You can generate an ITF-14 barcode by entering the desired text into the ITF-14 Barcode Generator; the barcode appears as you type.
 
 3. **Can I customize the barcode?**
    - Yes, you can input specific text to create a unique barcode tailored to your shipping needs.
@@ -49,4 +49,4 @@ The ITF-14 barcode is a 2 of 5 barcode that encodes data in a way that is easily
    - To ensure your barcode is scannable, use a high-quality printer and test the barcode with a scanner before using it in your shipping process.
 
 ### Start Using the Tool Now!
-Enhance your shipping and inventory management processes by generating your ITF-14 barcodes today. [Calculate your results instantly!](https://www.inayam.co/barcode/itf14)
+Enhance your shipping and inventory management processes by generating your ITF-14 barcodes today. [Create your barcode now!](https://www.inayam.co/barcode/itf14)

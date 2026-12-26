@@ -23,8 +23,8 @@ Using the Code One Generator is simple and straightforward. Follow these steps t
 
 1. **Access the Tool**: Visit the [Code One Generator](https://www.inayam.co/barcode/codeone) page.
 2. **Input Your Data**: Enter the text or data you wish to encode in the provided fields.
-3. **Generate the Barcode**: Click the "Generate" button to create your Code One barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use.
 
 ## Best Practices for Optimal Usage of Code One
 
@@ -50,7 +50,7 @@ While Code One is a powerful tool for generating barcodes, it does have some lim
    Code One is a 2D matrix barcode generator that allows users to encode data compactly and efficiently.
 
 2. **How do I generate a Code One barcode?**
-   Simply enter your text in the provided fields on the Code One Generator page and click "Generate."
+   Simply enter your text in the provided fields on the Code One Generator page; the barcode appears as you type.
 
 3. **What types of data can I encode with Code One?**
    You can encode numeric, alphanumeric, and binary data using Code One.
@@ -63,4 +63,4 @@ While Code One is a powerful tool for generating barcodes, it does have some lim
 
 ## Conclusion
 
-Start using the **Code One Generator** now to create efficient 2D barcodes that enhance your data representation capabilities. Whether for business or personal use, this tool is designed to meet your encoding needs effortlessly. **Calculate your results instantly** and experience the benefits of compact data storage today!
+Start using the **Code One Generator** now to create efficient 2D barcodes that enhance your data representation capabilities. Whether for business or personal use, this tool is designed to meet your encoding needs effortlessly. **Create your barcode now** and experience the benefits of compact data storage today!

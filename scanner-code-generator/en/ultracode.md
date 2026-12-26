@@ -19,8 +19,8 @@ Ultracode is a barcode symbology that encodes data in a way that is both compact
 ### Usage Guide for Ultracode
 
 1. **Input Your Data**: Start by entering the text you want to encode in the provided input fields.
-2. **Generate Barcode**: Click the "Generate" button to create your Ultracode barcode.
-3. **Download or Print**: Once generated, you can download the barcode image or print it directly for immediate use.
+2. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+3. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for immediate use.
 
 ### Best Practices for Optimal Usage of Ultracode
 
@@ -30,7 +30,7 @@ Ultracode is a barcode symbology that encodes data in a way that is both compact
 
 ### Technical Details of Ultracode
 
-- **Input Fields**: The Ultracode generator requires two text input fields where you can enter the data you want to encode.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: While Ultracode is versatile, it may not support certain complex data types or very large datasets. Always check the compatibility of your data before generating the barcode.
 
 ### Frequently Asked Questions (FAQs)

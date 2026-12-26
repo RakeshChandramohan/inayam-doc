@@ -21,8 +21,8 @@ The Interleaved 2 of 5 barcode encodes pairs of digits together, which allows it
 
 1. **Access the Tool**: Visit the [Interleaved 2 of 5 Barcode Generator](https://www.inayam.co/barcode/interleaved2of5).
 2. **Input Text**: Enter the numeric data you wish to encode in the provided text fields.
-3. **Generate Barcode**: Click the "Generate" button to create your ITF barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use.
 
 ### Best Practices for Optimal Usage of the Interleaved 2 of 5 Barcode Generator
 
@@ -34,7 +34,7 @@ The Interleaved 2 of 5 barcode encodes pairs of digits together, which allows it
 ### Technical Details of the Interleaved 2 of 5 Barcode Tool
 
 - **Type**: 1D Barcode
-- **Input Fields**: Two text fields for numeric input
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The Interleaved 2 of 5 barcode can only encode numeric data (0-9) and is not suitable for alphanumeric characters. Ensure that the input is limited to pairs of digits for optimal results.
 
 ### FAQs

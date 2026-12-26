@@ -35,7 +35,7 @@ While the Event QR Code tool is highly effective, it does have some limitations:
 
 1. **Access the Tool**: Visit [Event QR Code](https://www.inayam.co/barcode/event-qr-code).
 2. **Input Event Details**: Fill in the required fields, including the event name and event date.
-3. **Generate QR Code**: Click on the 'Generate' button to create your unique QR code.
+3. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 4. **Share the QR Code**: Download or print the QR code for distribution. You can also share it digitally via email or social media.
 5. **Scan and Save**: Encourage users to scan the QR code with their smartphones to save the event directly to their calendars.
 

@@ -22,7 +22,7 @@ The GS1 Digital Link Data Matrix tool leverages the capabilities of Data Matrix 
 
 1. **Access the Tool**: Visit [GS1 Digital Link Data Matrix Generator](https://www.inayam.co/barcode/gs1dldatamatrix).
 2. **Input Parameters**: Enter the required text fields as specified in the configuration. This typically includes the product identifier and any additional information you wish to encode.
-3. **Generate Barcode**: Click on the "Generate" button to create your Data Matrix barcode.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 4. **Download**: Once generated, you can download the barcode for printing or digital use.
 
 ### Best Practices for Optimal Usage
@@ -36,7 +36,7 @@ The GS1 Digital Link Data Matrix tool leverages the capabilities of Data Matrix 
 ### Technical Details of the GS1 Digital Link Data Matrix Tool
 
 - **Tool Type**: SPCH (Specialized Product Code Helper)
-- **Configuration Fields**: Two text fields for inputting product identifiers and additional information.
+- **Configuration Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Limitations**: The tool is designed for GS1 Digital Link encoding only; ensure you are familiar with GS1 standards before use.
 
 ### Frequently Asked Questions (FAQs)
@@ -58,4 +58,4 @@ The GS1 Digital Link Data Matrix tool leverages the capabilities of Data Matrix 
 
 ### Start Using the Tool Now!
 
-Enhance your product data linking capabilities with the **GS1 Digital Link Data Matrix** tool. **Calculate your results instantly** and take your product information to the next level. Visit [GS1 Digital Link Data Matrix Generator](https://www.inayam.co/barcode/gs1dldatamatrix) to get started today!
+Enhance your product data linking capabilities with the **GS1 Digital Link Data Matrix** tool. **Create your barcode now** and take your product information to the next level. Visit [GS1 Digital Link Data Matrix Generator](https://www.inayam.co/barcode/gs1dldatamatrix) to get started today!

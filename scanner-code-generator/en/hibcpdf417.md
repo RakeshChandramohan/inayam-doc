@@ -20,7 +20,7 @@ This tool operates on the PDF417 barcode standard, which is a two-dimensional ba
 ### Usage Guide for HIBC PDF417
 
 1. **Input Fields**: Begin by entering the required text in the designated fields. This could include product information, identifiers, or any other relevant data.
-2. **Generate Barcode**: Click on the "Generate" button to create your HIBC PDF417 barcode.
+2. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
 3. **Download**: Once generated, you can instantly download the barcode in your preferred format for printing or digital use.
 
 ### Best Practices for Optimal Usage
@@ -49,7 +49,7 @@ While the HIBC PDF417 tool is powerful, it is important to note some limitations
 HIBC PDF417 is a barcode format used in healthcare for labeling products, ensuring compliance with industry standards.
 
 **2. How do I generate a barcode using this tool?**  
-Simply enter the required text in the input fields and click "Generate" to create your barcode.
+Simply enter the required text in the input fields; the barcode appears as you type.
 
 **3. Can I download the generated barcode?**  
 Yes, you can instantly download the generated barcode in various formats.

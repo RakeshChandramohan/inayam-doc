@@ -22,8 +22,8 @@ The Flattermarken Barcode Generator operates by allowing users to input specific
 
 1. **Access the Tool**: Visit the [Flattermarken Barcode Generator](https://www.inayam.co/barcode/flattermarken) page.
 2. **Input Parameters**: Enter the required text in the designated fields. This text will be encoded into the barcode.
-3. **Generate Barcode**: Click on the "Generate" button to create your Flattermarken barcode.
-4. **Download or Print**: Once generated, you can download the barcode image or print it directly for use in your bookbinding process.
+3. **Check the Preview**: The barcode appears as you type. If something is wrong, a message tells you what to change.
+4. **Download or Print**: Once generated, you can download the barcode as PNG, JPG, SVG or PDF and print it for use in your bookbinding process.
 
 ### Best Practices for Optimal Usage
 
@@ -35,7 +35,7 @@ The Flattermarken Barcode Generator operates by allowing users to input specific
 
 ### Technical Details
 
-- **Input Fields**: The tool requires two text inputs for generating the barcode.
+- **Input Fields**: One field for the data, plus optional settings for size in mm, rotation, text and background colour.
 - **Format**: The generated barcode is compatible with standard barcode scanners used in the printing and bookbinding industries.
 - **Limitations**: The Flattermarken Barcode Generator is designed specifically for bookbinding applications and may not be suitable for other types of barcode requirements.
 
@@ -45,7 +45,7 @@ The Flattermarken Barcode Generator operates by allowing users to input specific
    - Flattermarken is a specialized barcode used in automated bookbinding to ensure the correct collation of printed signatures.
 
 2. **How do I generate a Flattermarken barcode?**
-   - Simply enter the required text in the input fields on the Flattermarken Barcode Generator page and click "Generate."
+   - Simply enter the required text in the input fields on the Flattermarken Barcode Generator page; the barcode appears as you type.
 
 3. **Can I use the generated barcode for other purposes?**
    - Flattermarken barcodes are specifically designed for bookbinding applications and may not be suitable for other uses.
@@ -58,4 +58,4 @@ The Flattermarken Barcode Generator operates by allowing users to input specific
 
 ### Start Using the Tool Now!
 
-Enhance your bookbinding process with the Flattermarken Barcode Generator. **Calculate your results instantly** and experience the benefits of automated collation today! Visit [Flattermarken Barcode Generator](https://www.inayam.co/barcode/flattermarken) to get started.
+Enhance your bookbinding process with the Flattermarken Barcode Generator. **Create your barcode now** and experience the benefits of automated collation today! Visit [Flattermarken Barcode Generator](https://www.inayam.co/barcode/flattermarken) to get started.

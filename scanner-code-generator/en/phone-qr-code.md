@@ -18,7 +18,7 @@ The Phone QR Code tool operates by converting a phone number into a scannable QR
 ### Usage Guide: How to Use the Phone QR Code Tool
 1. **Visit the Tool**: Go to [Phone QR Code Tool](https://www.inayam.co/barcode/phone-qr-code).
 2. **Input Phone Number**: Enter the phone number you wish to encode in the designated field.
-3. **Generate QR Code**: Click on the 'Generate' button to create your QR code.
+3. **Check the Preview**: The QR code appears as you type. If something is wrong, a message tells you what to change.
 4. **Download or Share**: Save the QR code image or share it directly to your marketing materials.
 5. **Scan to Call**: Users can now scan the QR code with their smartphones to dial the number instantly.
 
@@ -52,4 +52,4 @@ The Phone QR Code tool operates by converting a phone number into a scannable QR
    - Ensure that the phone number is entered correctly and that your device has a functioning camera and internet connection.
 
 ### Start Using the Tool Now!
-Enhance your communication strategy with the Phone QR Code tool. Generate your QR code today and make calling easier for your customers. **Calculate your results instantly** by visiting [Phone QR Code Tool](https://www.inayam.co/barcode/phone-qr-code).
+Enhance your communication strategy with the Phone QR Code tool. Generate your QR code today and make calling easier for your customers. **Create your QR code now** by visiting [Phone QR Code Tool](https://www.inayam.co/barcode/phone-qr-code).

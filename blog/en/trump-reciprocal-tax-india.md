@@ -1,61 +1,110 @@
-## Trump Reciprocal Tax and Its Impact on Global Trade: Focus on India
+## US Tariffs on India: What Applies Now, and How We Got Here
 
-On April 2, 2026, former U.S. President Donald Trump introduced a reciprocal tariff policy aimed at addressing perceived unfair trade practices by imposing tariffs on imports equivalent to those that American exports face in foreign markets. While the policy is viewed as a strategic move to level the playing field, it raises significant concerns, especially for countries like India that are heavily dependent on exports to the U.S.
+*Last updated: 26 December 2026*
 
-### **Trump's 26% Reciprocal Tariff on India**
+> **Update log**
+> 26 Dec 2026: Rewritten. An earlier version gave the wrong year for the announcement, said that medicines and IT services were hit, and described the 26% tariff as if it still applied.
+>
+> 3 Apr 2025: First published.
 
-India, one of the world’s largest emerging markets, has been directly affected by Trump’s new policy. The U.S. has slapped a 26% tariff on all Indian goods entering the country. This move is part of a broader strategy by Trump to resolve trade imbalances, with the U.S. accusing India of charging disproportionately high tariffs on American goods, including automobiles, dairy products, and steel.
+> ☕ **Chai-break version:** The 26% "reciprocal" tariff that President Trump announced for India on 2 April 2025 no longer applies. The US Supreme Court ruled in February 2026 that the law behind it doesn't allow tariffs. Since 24 July 2026, most Indian goods pay an extra **10%** on top of the normal US duty. Generic medicines and smartphones are exempt from it. A rate of 17% is being discussed as part of a trade deal, but it isn't in force.
 
-In response to the new tariffs, Indian businesses are scrambling to understand the full impact on their exports. Several key sectors, including pharmaceuticals, IT, and automotive, are likely to be severely affected. India’s $46 billion trade deficit with the U.S. has fueled this move, and the tariffs will remain in place until India revises its tariff policies.
+***
 
-### **Sector-Wise Impact**
+## What Indian goods pay today
 
-The 26% tariff will impact India’s key export sectors, including:
+| Goods | Extra US duty, December 2026 |
+|---|---|
+| Most goods | 10% on top of the normal duty |
+| Generic medicines | exempt from the 10% |
+| Smartphones | exempt from the 10% |
+| Steel and aluminium | separate duty: 50% on main products, 25% on many products made from them |
+| Auto parts | about 55% of exports pay a separate 25%, the rest pay the 10% |
 
-- **Automobiles**: Indian automobile exports, particularly from companies like Tata Motors and Sona Comstar, are expected to face a significant decline in demand due to increased costs for American consumers.
-- **Pharmaceuticals**: The U.S. is one of the largest importers of Indian pharmaceutical products. An increase in tariffs could lead to a decrease in the export revenue for this sector, affecting both small and large pharmaceutical companies in India.
-- **Information Technology (IT)**: India’s massive IT outsourcing industry could face challenges as the U.S. may impose tariffs on IT services. This would increase operational costs for U.S. companies outsourcing services to India.
+India's commerce ministry estimates that about 45% of India's exports to the US fall outside the 10% duty.
 
-### **Reciprocal Tax by Country**
+**What about IT services?** These tariffs are charged on goods that cross the border. Software and IT services aren't goods, so they don't pay them. IT companies can still feel it indirectly, if their American clients spend less.
 
-Below is a table listing the reciprocal tariffs that Trump’s policy would impose on different countries:
+***
 
-| Country           | Reciprocal Tax Rate (%) |
-|-------------------|-------------------------|
-| China             | 34%                     |
-| European Union    | 20%                     |
-| South Korea       | 25%                     |
-| India             | 26%                     |
-| Vietnam           | 46%                     |
-| Taiwan            | 32%                     |
-| Japan             | 24%                     |
-| Thailand          | 36%                     |
-| Switzerland       | 31%                     |
-| Indonesia         | 32%                     |
-| Malaysia          | 24%                     |
-| Cambodia          | 49%                     |
-| United Kingdom    | 10%                     |
-| South Africa      | 30%                     |
-| Brazil            | 10%                     |
-| Bangladesh        | 37%                     |
-| Singapore         | 10%                     |
-| Israel            | 17%                     |
-| Philippines       | 17%                     |
-| Chile             | 10%                     |
-| Australia         | 10%                     |
-| Pakistan          | 29%                     |
-| Turkey            | 10%                     |
-| Sri Lanka         | 44%                     |
-| Colombia          | 10%                     |
+## How we got here
 
-### **India’s Response and Strategy**
+| Date | What happened |
+|---|---|
+| 2 Apr 2025 | President Trump announces "reciprocal" tariffs. India's rate is 26%. |
+| 9 Apr 2025 | The higher rates are paused for 90 days. A 10% base rate stays. |
+| 7 Aug 2025 | A 25% tariff on India starts. |
+| 27 Aug 2025 | Another 25% is added because India buys Russian oil. The total is 50%. |
+| 7 Feb 2026 | The extra 25% for Russian oil is removed. |
+| 20 Feb 2026 | The US Supreme Court rules that the law used for these tariffs doesn't allow them. |
+| 24 Feb 2026 | A temporary 10% tariff starts under a different law. |
+| 24 Jul 2026 | The temporary tariff ends. A 10% duty on India starts under a third law, Section 301. |
+| 14 Dec 2026 | India and the US say the talks on a first trade deal are largely finished. |
 
-In the wake of the 26% tariff, India is exploring ways to mitigate the impact. This could include reducing tariffs on U.S. goods, such as pharmaceuticals, auto parts, and jewelry, in hopes of softening the trade blow. However, no formal deal has been finalized, and India remains in negotiations with the U.S. to address the situation.
+***
 
-India’s strategic sectors like IT services, pharmaceuticals, and automobiles face immediate consequences, but the broader impact on the Indian economy depends on the duration of these tariffs and the overall economic relations between the two countries.
+## Why the US did this
 
-### **Conclusion**
+The US buys more goods from India than it sells to India. In 2024 the gap was **$45.7 billion**, and in 2025 it grew to **$58.4 billion**, according to the US trade office. The Trump administration also says that India's own import duties are too high.
 
-The imposition of the Reciprocal Tax by Trump is a bold move to address trade imbalances, but it could have far-reaching effects on global trade dynamics, particularly for countries like India. While India continues to negotiate its position, the coming weeks will be crucial in determining how the global trade landscape evolves under these new conditions.
+***
 
-As the situation develops, businesses and policymakers worldwide must adapt to the new realities of international trade, ensuring that the broader objectives of fair trade and economic growth are maintained despite the challenges posed by reciprocal tariffs.
+## What comes next
+
+There are two possible paths.
+
+**With a deal.** India and the US have said that they will prepare the agreement for signing. Their joint statement names no tariff rate and no start date. Press reports mention 17%, which would replace the 10%, not come on top of it.
+
+**Without a deal.** The US has proposed a duty of up to 25% for India in a second case. A public hearing on it begins on 25 January 2027.
+
+So both paths could end higher than today's 10%. Until something is signed or decided, 10% is the number that counts.
+
+***
+
+## The rates announced on 2 April 2025
+
+This table is history. These rates no longer apply.
+
+| Country | Announced rate |
+|---|---|
+| China | 34% |
+| European Union | 20% |
+| Vietnam | 46% |
+| Taiwan | 32% |
+| Japan | 24% |
+| India | 26% |
+| South Korea | 25% |
+| Thailand | 36% |
+| Indonesia | 32% |
+| Bangladesh | 37% |
+| Pakistan | 29% |
+| Sri Lanka | 44% |
+| United Kingdom | 10% |
+
+***
+
+## FAQ
+
+**Does the 26% US tariff on India still apply?**
+No. It was announced in April 2025, and the US Supreme Court ruled in February 2026 that the law behind it doesn't allow tariffs.
+
+**What is the US tariff on Indian goods now?**
+Most goods pay an extra 10% on top of the normal duty. Some goods are exempt, and steel, aluminium and many auto parts have their own rates.
+
+**Do Indian medicines pay the tariff?**
+Generic medicines are exempt from the 10%. Patented medicines have separate US rules.
+
+***
+
+### Sources
+
+*   The White House, [Executive order of 2 April 2025](https://www.whitehouse.gov/presidential-actions/2025/04/regulating-imports-with-a-reciprocal-tariff-to-rectify-trade-practices-that-contribute-to-large-and-persistent-annual-united-states-goods-trade-deficits/) and [metal duties, April 2026](https://whitehouse.gov/presidential-actions/2026/04/strengthening-actions-taken-to-adjust-imports-of-aluminum-steel-and-copper-into-the-united-states/)
+*   Office of the US Trade Representative, [India trade figures](https://ustr.gov/countries-regions/south-central-asia/india) and [joint statement of 14 December 2026](https://ustr.gov/sites/default/files/files/Press/Releases/2026/JS%20on%20Interim%20BTA%2012.14.2026.pdf)
+*   DD News, [US cuts proposed tariff on India to 10%](https://ddnews.gov.in/en/us-cuts-proposed-section-301-tariff-on-india-to-10-nearly-half-of-exports-remain-exempt/)
+*   Business Today, [Timeline of India-US trade tensions](https://www.businesstoday.in/latest/economy/story/from-50-tariffs-to-proposed-17-duty-a-timeline-of-india-us-trade-tensions-and-negotiations-573354-2026-12-15)
+*   Council on Foreign Relations, [The Supreme Court ruling on tariffs](https://www.cfr.org/articles/the-supreme-court-clipped-trumps-tariff-powers-and-opened-new-trade-battle-fronts)
+*   KPMG, [Extra tariff on India removed](https://kpmg.com/us/en/taxnewsflash/news/2026/02/united-states-removes-tariffs-imports-india.html)
+*   Kelley Drye, [Proposed tariffs and the January hearing](https://www.kelleydrye.com/viewpoints/blogs/trade-and-manufacturing-monitor/ustr-proposes-section-301-overcapacity-tariffs-on-14-of-16-economies-investigated-public-comment-period-and-public-hearing-will-precede-any-final-action)
+*   Autocar Professional, [Auto parts and the US tariffs](https://autocarpro.in/news/indian-auto-components-could-face-another-10-percent-us-tariff-acmas-vinnie-mehta-136605)
+
+*This is for information only, not trade or legal advice.*

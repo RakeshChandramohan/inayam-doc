@@ -2,7 +2,9 @@
 
 ---
 
-The electric vehicle (EV) landscape has witnessed something quite extraordinary recently. BYD, the Chinese automotive giant, has overtaken Tesla as the world's leading EV seller. This isn’t just a fleeting headline or a quarter’s win—it’s a landmark moment signaling a potential shift in the global EV race.
+The electric vehicle (EV) landscape has witnessed something quite extraordinary recently. BYD, the Chinese car maker, sold more battery-electric cars than Tesla in the full year 2025. That makes it the world's leading seller of fully electric cars.
+
+*Updated on 26 December 2026. An earlier version said that BYD had already passed Tesla in 2024. That was wrong, because it counted BYD's hybrids as electric cars.*
 
 Let’s unpack what happened, why it matters, and where this competition might lead the future of electric mobility.
 
@@ -10,9 +12,18 @@ Let’s unpack what happened, why it matters, and where this competition might l
 
 ## The Numbers That Got Everyone Talking
 
-In 2024, BYD sold an eye-popping **4.27 million vehicles** worldwide. Contrast that with Tesla’s **1.79 million deliveries** in the same year, and you can see the scale of BYD’s leap. Not just volumes, BYD reported revenues of **$107 billion**, showcasing how deep and broad its market presence has become.
+| Fully electric cars sold | BYD | Tesla |
+|---|---|---|
+| 2024 | 1.76 million | **1.79 million** |
+| 2025 | **about 2.25 million** | 1.64 million |
 
-To put it plainly: BYD more than doubled Tesla’s sales volume last year. That’s no small feat, especially given Tesla’s position and prestige in the EV space for over a decade.
+In 2024, Tesla was still just ahead. In 2025, BYD led by about 600,000 cars.
+
+You will often read a much bigger number for BYD: **4.27 million vehicles** in 2024. That is correct, but it includes about 2.5 million plug-in hybrids, which also have a petrol engine. Tesla sells only fully electric cars, so the two totals can't be compared directly.
+
+BYD is also bigger in money. Its revenue in 2024 was about **$107 billion**, against $97.7 billion for Tesla.
+
+*Sources: [The Driven](https://thedriven.io/2025/01/03/tesla-annual-deliveries-fall-in-2024-for-first-time-but-maintains-lead-over-byd/) for 2024, [Electrek](https://electrek.co/2026/01/02/byd-crushes-tesla-all-electric-sales-for-2025-secures-global-bev-crown/) for 2025, [Argus](https://www.argusmedia.com/metals-platform/newsandanalysis/article/2643209-China-s-BYD-posts-record-high-EV-output--sales-in-2024) for the hybrids, [NBC News](https://www.nbcnews.com/business/autos/chinese-ev-giant-byd-outpaces-tesla-annual-sales-100-billion-rcna198027) for revenue.*
 
 ---
 

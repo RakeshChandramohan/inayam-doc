@@ -5,12 +5,12 @@ Investing your hard-earned money wisely is both an art and a science. You want s
 Today, let’s take a stroll through what **FDs and Bonds** really mean, dissect their pros and cons, and maybe, just maybe, help you pick the one that fits your style and goals.
 
 ---
-![Fixed Deposits (FDs) and Bonds](https://i.ibb.co/m5hW746c/Chat-GPT-Image-Jun-8-2026-07-35-16-PM.png)
+![Fixed Deposits (FDs) and Bonds](https://i.ibb.co/m5hW746c/Chat-GPT-Image-Jun-8-2025-07-35-16-PM.png)
 
 
 ## What Exactly Is a Fixed Deposit (FD)?
 
-Imagine you have some spare cash, say $10,000, and you decide to lock it away in a bank for a fixed tenure, say 1, 2, or 5 years. In return, the bank promises to pay you interest at a fixed rate. That's a Fixed Deposit for you in a nutshell.
+Imagine you have some spare cash, say ₹10,000, and you decide to lock it away in a bank for a fixed tenure, say 1, 2, or 5 years. In return, the bank promises to pay you interest at a fixed rate. That's a Fixed Deposit for you in a nutshell.
 
 To put it simply:
 
@@ -18,13 +18,13 @@ To put it simply:
 - The bank promises to return your principal + interest after the term ends.
 - Interest rates are fixed for the entire tenure.
 - Generally seen as *very low risk* because the principal is safe.
-- Usually insured up to a certain limit (like $100,000 in many countries).
+- Usually insured up to a certain limit. In India it is [₹5 lakh per person per bank](https://www.dicgc.org.in/node/120), including the interest.
 
 FDs are kind of like lending money to your bank, and they thank you by paying interest. The catch? You're locked in, meaning you can’t just withdraw without penalties or loss of interest.
 
 ### Example
 
-Say you put 10,000  in an  FD at 6.5 % annual interest for 2 years. By the end of 2 years, you’ll get around $11,345 (principal + interest compounded annually). Pretty straightforward and predictable.
+Say you put ₹10,000 in an FD at 6.5% annual interest for 2 years. By the end of 2 years, you’ll get around ₹11,342 (principal + interest compounded annually). Pretty straightforward and predictable.
 
 ---
 
@@ -44,7 +44,7 @@ If FDs are lending to the bank, bonds are lending to governments or companies. Y
 
 ### Example
 
-You buy a 5-year government bond with a face value of 10,000 and an annual coupon of 5%. Every year, you get 500 as interest. At maturity, you get back your $10,000. But if you need cash early, you can sell the bond on the market (maybe at a premium or discount depending on rates).
+You buy a 5-year government bond with a face value of ₹10,000 and an annual coupon of 5%. Every year, you get ₹500 as interest. At maturity, you get back your ₹10,000. But if you need cash early, you can sell the bond on the market (maybe at a premium or discount depending on rates).
 
 ---
 
@@ -66,9 +66,7 @@ You buy a 5-year government bond with a face value of 10,000 and an annual coupo
 
 People love FDs because they’re simple. You put your money in, and the bank pays you fixed interest. No surprises, no market volatility. It’s like having a slow but steady horse in a race. If your priority is capital protection and predictable returns, FDs are your friend.
 
-Here’s a story to bring it to life:
-
-> *I remember when my mother wanted to save money for my wedding. She wasn't keen on risks. She put money in a 1-year FD at 7% interest. When the time came, she knew exactly how much she had, no stress, and it covered a part of the expenses.* 
+For example, if you need the money for a wedding next year, a 1-year FD tells you today exactly how much you will have on that day.
 
 But here’s the catch... FDs usually offer lower returns compared to other instruments, and inflation can slowly eat away the value of your earnings if rates are too low.
 
@@ -78,9 +76,7 @@ But here’s the catch... FDs usually offer lower returns compared to other inst
 
 Bonds fit nicely if you want something safer than stocks but potentially more rewarding than FDs. They add more flexibility — you can choose government bonds for safety or corporate bonds for better returns if you're willing to shoulder some risk.
 
-Another personal nugget:
-
-> *A friend of mine invested in government bonds to save for his child's education. He liked the steady interest income and the ability to sell if an emergency popped up. He was happy to accept a little extra risk for higher interest compared to his prior FD investments.*
+For example, someone saving for a child’s education can earn regular interest from government bonds, and can sell them if an emergency comes up. The price on that day may be higher or lower than what they paid.
 
 But yeah, bonds can get tricky:
 
@@ -160,7 +156,7 @@ If you’re new to investing, willing to keep things simple, and want peace of m
 
 If you don’t mind learning a bit, want better returns, and can tolerate some ups and downs, bonds are definitely worth a look.
 
-Personally, I use a mix of both. FDs for my emergency fund and short-term goals, bonds for medium to long-term goals where I want some income and growth. That way, I get the best of both worlds.
+You can also use both: FDs for your emergency fund and short-term goals, and bonds for goals that are further away.
 
 ---
 

@@ -1,11 +1,26 @@
 ## US Inflation and GDP Data Explained: October CPI, Q3 GDP and the December Fed Rate Hike
 
-*Last updated: 24 November 2026*
+*Last updated: 26 December 2026*
 
 > **Update log**
-> 24 Nov 2026: First published. Q3 GDP second estimate and October PCE are due 25 Nov at 7:00 PM IST, and this post will be updated within a few hours of the release.
+> 26 Dec 2026: Added the revised GDP figure, October PCE, the November jobs report and the Fed decision of 9 December. The FAQ is updated too. The main article is as written on 24 November.
+>
+> 24 Nov 2026: First published.
 
-> ☕ **Chai-break version:** US prices rose 0.4% in October, and core inflation beat forecasts. The US economy grew at a strong 3.4% annual rate in July to September. A hot economy plus sticky inflation means the Federal Reserve is now widely expected to raise interest rates on 9 December. For India, watch the US 10-year bond yield and the dollar. That's how this reaches your portfolio and, eventually, your EMI.
+> ☕ **Chai-break version:** US prices rose 0.4% in October, and core inflation beat forecasts. The US economy grew at a strong 3.4% annual rate in July to September. The Federal Reserve raised interest rates by 0.25% on 9 December, as expected. For India, watch the US 10-year bond yield and the dollar. That's how this reaches your portfolio and, eventually, your EMI.
+
+***
+
+## What happened next (added 26 December)
+
+| What | Then (24 Nov) | Result | Source |
+|---|---|---|---|
+| US GDP, Q3 2026 (annualized) | 3.4% | **4.3%** | [Official] BEA, second estimate |
+| Core PCE inflation, October | not out yet | 0.3% in the month, 3.3% in the year | [Official] BEA |
+| US jobs, November | not out yet | **6,000 fewer** (a gain of 90,000 was forecast) | [Reported] Fox Business |
+| Fed rate, 9 December | 3.75% to 4.00% | **4.00% to 4.25%**, vote 12 to 0 | [Official] Federal Reserve |
+
+**How my view held up:** I expected a December hike, and it came. I also wrote that a pause was possible only if core PCE came in at 0.2% or lower *and* the jobs report was weak. The jobs report was weak, but core PCE was 0.3%, and the Fed raised rates with no votes against.
 
 ***
 
@@ -127,10 +142,10 @@ If I had to pick one number to watch, it's tomorrow's PCE. Most people know CPI,
 Consumer prices rose 0.4% in October on a monthly basis, and core prices rose 0.3%. The BLS didn't publish an official 12-month rate for October because October 2025 data was never collected during the 2025 government shutdown. The last annual figure was 3.7% for September.
 
 **How fast did the US economy grow in Q3 2026?**
-Real GDP grew at a 3.4% annualized rate in July to September, up from 2.2% in Q2, according to the BEA's advance estimate. That's about 0.8% growth within the quarter itself. The second estimate is due on 25 November 2026.
+Real GDP grew at a 3.4% annualized rate in July to September, according to the BEA's advance estimate. The second estimate raised that to 4.3%. Q2 growth was 2.2%.
 
-**Will the Fed raise interest rates in December 2026?**
-Markets think it's very likely. Reports based on CME FedWatch put the odds of a 0.25% hike on 9 December at roughly 85% to 96% in mid-November. October PCE inflation (25 November) and the November jobs report (4 December) are the last big data points before the decision.
+**Did the Fed raise interest rates in December 2026?**
+Yes. On 9 December it raised its rate by 0.25% to a range of 4.00% to 4.25%, with a vote of 12 to 0.
 
 **What is the difference between CPI and PCE?**
 Both measure inflation. CPI tracks prices paid by urban consumers and comes from the BLS. PCE is broader, comes from the BEA, and is the measure the Fed uses for its official 2% inflation target.
@@ -149,6 +164,7 @@ Not directly. Indian loan rates follow the RBI. But higher US rates can pull for
 *   U.S. Bureau of Labor Statistics, [Consumer Price Index News Release, October 2026](https://www.bls.gov/news.release/archives/cpi_11102026.htm)
 *   U.S. Bureau of Economic Analysis, [GDP (Advance Estimate), 3rd Quarter 2026](https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026)
 *   Federal Reserve, [FOMC Statement, 28 October 2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm) and [FOMC Minutes, 27–28 October 2026](https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm)
+*   Added 26 December: BEA, [GDP (Second Estimate), 3rd Quarter 2026](https://bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026) and [Personal Income and Outlays, October 2026](https://bea.gov/news/2026/personal-income-and-outlays-october-2026); Federal Reserve, [FOMC Statement, 9 December 2026](https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm); Fox Business, [November 2026 jobs report](https://www.foxbusiness.com/economy/us-jobs-report-november-2026)
 *   CNBC, [CPI inflation report: October 2026](https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html) and [Treasury yields, 24 November 2026](https://cnbc.com/2026/11/24/treasury-yields-bonds-inflation.html)
 *   The Motley Fool, [Fed rate hike odds for December](https://www.fool.com/investing/2026/11/16/theres-now-100-chance-fed-rate-hike-in-december-thats-not-worst-news-for-wall-street/)
 *   Stocktwits, [The Weekly Spread: Treasury yields and the dollar](https://stocktwits.com/news-articles/markets/equity/the-weekly-spread-what-shaped-us-treasury-yields-and-the-dollar-this-week-1/cNbmPyOR91X)

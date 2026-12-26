@@ -1,6 +1,14 @@
 ## SEBI vs. Jane Street: Unpacking the ₹4,843 Crore Market Manipulation Allegations
 
-The stock market world has been buzzing lately, and for once, it’s not about a soaring stock or a crashing index. The news is about a stunning move by India's market regulator, SEBI. They’ve issued an interim order against Jane Street Group, a massive global trading firm, effectively barring them from the Indian securities market.
+> **Update, 26 December 2026**
+>
+> - **21 July 2025:** SEBI let Jane Street [trade again](https://www.tribuneindia.com/news/business/sebi-allows-jane-street-to-resume-trading-in-indian-markets-with-certain-restrictions), after the firm had put the ₹4,843 crore into an escrow account. It must avoid the trading patterns named in the order.
+> - **9 December 2026:** The appeals tribunal (SAT) [told SEBI to hand over missing trade data](https://indiankanoon.org/doc/157602626/) to the Jane Street companies. This was about documents. It didn't decide whether the market was manipulated.
+> - We found no final ruling on the allegations.
+>
+> The article below describes SEBI's order of 3 July 2025, as published that week.
+
+The stock market world has been buzzing lately, and for once, it’s not about a soaring stock or a crashing index. The news is about a stunning move by India's market regulator, SEBI. They’ve issued an interim order against Jane Street Group, a massive global trading firm, barring them from the Indian securities market for the time being.
 
 When you hear about a ban like this, you might think it's for a simple violation. But this is different. This story, detailed in a 105-page order from SEBI, outlines allegations of a complex, large-scale market manipulation scheme. It’s a fascinating, if troubling, look into the intricate workings of modern financial markets.
 
@@ -63,7 +71,7 @@ The numbers presented in the SEBI order are staggering and paint a picture of th
 *   **Total Alleged Illegal Gains:** Across 21 days identified by SEBI, the order calculates the total illegal gains at **₹48,43,57,70,168** (over ₹4,843 Crore). This is the amount SEBI has ordered to be impounded.
 *   **Disproportionate Positions:** In the first 8 minutes on Jan 17, JS Group bought ₹572 crores of underlying assets while building an effective short options position of **₹8,751 crores**—over 15 times larger.
 *   **Unusual Volume:** On the days of the alleged manipulation, JS Group's trading volume was approximately 4 to 5 times higher than on the preceding and subsequent days, suggesting targeted, non-routine activity.
-*   **Ignoring a Warning:** SEBI noted that the NSE had issued a cautionary letter to Jane Street in February 2026, advising them to refrain from these patterns. The order alleges this warning was disregarded, with similar activity observed as recently as May 2026.
+*   **Ignoring a Warning:** SEBI noted that the NSE had issued a cautionary letter to Jane Street in February 2025, advising them to refrain from these patterns. The order alleges this warning was disregarded, with similar activity observed as recently as May 2025.
 
 ***
 
@@ -82,6 +90,6 @@ The interim order is not a final conviction, but its directives are severe and i
 3.  **Freeze Assets:** Banks are directed not to allow debits from their accounts, and depositories are to freeze their demat accounts.
 4.  **No Alienation:** The entities cannot dispose of or alienate any of their assets in India.
 
-Jane Street Group has been given 21 days from the receipt of the order to file their reply and objections.
+In the order, Jane Street Group was given 21 days from the receipt of the order to file their reply and objections.
 
 This is undoubtedly a landmark case. It shines a light on the complexities of modern markets and the challenges regulators face. While Jane Street will have its opportunity to respond, SEBI's detailed order sends a clear message: market integrity is paramount, and no player is too big to be held accountable.

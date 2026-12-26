@@ -1,11 +1,27 @@
 ## How US Inflation and GDP Data Move Sensex and Nifty: What November 2026 Means for Indian Investors
 
-*Last updated: 24 November 2026*
+*Last updated: 26 December 2026*
 
 > **Update log**
-> 24 Nov 2026: First published. US GDP and PCE inflation data are due 25 Nov at 7:00 PM IST, and this post will be updated within a few hours of the release.
+> 26 Dec 2026: Added the US results, the Fed decision of 9 December and how Indian markets reacted. The FAQ is updated too. The main article is as written on 24 November.
+>
+> 24 Nov 2026: First published.
 
-> ☕ **Chai-break version:** US data in November pointed to a December Fed rate hike, which usually scares foreign money away from India. Instead, foreign investors bought a reported ₹1.12 lakh crore of Indian shares, Sensex and Nifty rallied, and the rupee hit a seven-month high. US data reaches India through four "pipes": foreign money, the rupee, specific sectors, and the RBI's room to move. This month the foreign buying won. The next test is 25 November and 9 December.
+> ☕ **Chai-break version:** US data in November pointed to a December Fed rate hike, which usually scares foreign money away from India. Instead, foreign investors bought a reported ₹1.12 lakh crore of Indian shares, Sensex and Nifty rallied, and the rupee hit a seven-month high. US data reaches India through four "pipes": foreign money, the rupee, specific sectors, and the RBI's room to move. In November the foreign buying won. On 9 December the Fed raised rates, and Sensex and Nifty fell by a little under 1% the next day.
+
+***
+
+## What happened next (added 26 December)
+
+| What | Then (24 Nov) | Result | Source |
+|---|---|---|---|
+| US GDP, Q3 2026 (annualized) | 3.4% | **4.3%** | [Official] BEA, second estimate |
+| Core PCE inflation, October | not out yet | 0.3% in the month, 3.3% in the year | [Official] BEA |
+| US jobs, November | not out yet | **6,000 fewer** (a gain of 90,000 was forecast) | [Reported] Fox Business |
+| Fed rate, 9 December | 3.75% to 4.00% | **4.00% to 4.25%**, vote 12 to 0 | [Official] Federal Reserve |
+| Nifty 50, 10 December | 25,349.65 (23 Nov) | 25,719.45, down 0.94% on the day | [Reported] HDFC Sky |
+
+The hike was no surprise, yet the market still fell the day after. One day proves nothing, so keep watching the foreign flows described below.
 
 ***
 
@@ -150,8 +166,8 @@ IT stocks are the most directly linked, because companies like TCS and Infosys e
 **How does a Fed rate hike affect the rupee?**
 A Fed hike usually strengthens the dollar and can pull foreign money out of India, both of which tend to weaken the rupee. In November 2026 the opposite happened for a while: strong foreign buying pushed the rupee to 92.71, a seven-month high.
 
-**When is the next US data that could move Indian markets?**
-The US releases Q3 GDP (second estimate) and October PCE inflation on 25 November 2026 at 7:00 PM IST. Then the November jobs report on 4 December, and the Fed's rate decision on 9 December.
+**How did Indian markets react to the December Fed hike?**
+The Fed raised rates by 0.25% on 9 December 2026. The next day Nifty 50 fell 0.94% to close at a reported 25,719.45.
 
 ***
 
@@ -165,6 +181,7 @@ The US releases Q3 GDP (second estimate) and October PCE inflation on 25 Novembe
 *   Business Standard, [Stock Market Close: Sensex tanks 1,484 pts, Nifty ends at 25,350](https://www.business-standard.com/markets/news/stock-market-live-november-23-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126112300084_1.html)
 *   Free Press Journal, [Stock market outlook: FII buying, US inflation and crude oil](https://www.freepressjournal.in/business/stock-market-outlook-next-week-fii-buying-us-inflation-crude-oil-to-decide-niftys-26000-breakout)
 *   Outlook Money, [Stock market cues this week: US inflation, AI sell-off, FPI flows](https://www.outlookmoney.com/invest/stock-market-cues-this-week-us-inflation-ai-sell-off-fpi-buying)
+*   Added 26 December: BEA, [GDP (Second Estimate), 3rd Quarter 2026](https://bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026); Federal Reserve, [FOMC Statement, 9 December 2026](https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm); Fox Business, [November 2026 jobs report](https://www.foxbusiness.com/economy/us-jobs-report-november-2026); HDFC Sky, [Market close report, 10 December 2026](https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets)
 *   U.S. Bureau of Labor Statistics, [CPI News Release, October 2026](https://www.bls.gov/news.release/archives/cpi_11102026.htm)
 *   U.S. Bureau of Economic Analysis, [GDP (Advance Estimate), 3rd Quarter 2026](https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026)
 *   Federal Reserve, [FOMC Statement, 28 October 2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm)

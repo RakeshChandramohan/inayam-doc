@@ -1,12 +1,20 @@
 ## The Silent Purge: Why the TCS Job Cuts Are More Than Just Layoffs
 
-I remember the day my cousin got his offer letter from Tata Consultancy Services (TCS). It was over a decade ago. It wasn't just a job offer; it was a golden ticket. In our middle-class neighborhood, that blue envelope was a symbol. It meant stability. It meant a home loan, a new car, a secure future. It meant his parents could finally stop worrying.
+> **Update, 26 December 2026**
+>
+> - **July 2025:** TCS confirmed job cuts of about 2% of its staff. [PTI reported 12,261 people](https://theprint.in/economy/tcs-to-lay-off-over-12000-employees-this-year-mid-senior-level-staff-to-be-impacted/2704324/), mostly in middle and senior grades, out of 613,069.
+> - **March 2026:** Headcount was down to [584,519](https://www.peoplematters.in/news/business/tcs-workforce-shrinks-by-24000-in-fy26-says-layoffs-over-hiring-remains-on-track-49257). TCS said the restructuring was complete.
+> - **September 2026:** Headcount had grown again to [598,056](https://www.businesstoday.in/markets/stocks/story/tcs-adds-4258-employees-in-q2-marks-third-quarter-of-headcount-addition-560460-2026-10-08), the third rise in a row.
+>
+> The article below is an opinion piece from July 2025.
+
+For many Indian middle-class families, an offer letter from Tata Consultancy Services (TCS) was more than a job offer. It was a golden ticket. It meant stability, a home loan, a new car and a secure future. It meant that parents could finally stop worrying.
 
 For generations of Indian engineering graduates, TCS wasn't just a company. It was a promise. A promise that if you worked hard, kept your head down, and did your job, you would have a career for life. It was the digital-age equivalent of a government job—safe, secure, and respected.
 
 Today, that promise feels broken. Shattered into a million pieces.
 
-You’ve seen the news, the whispers on LinkedIn, the panicked messages in WhatsApp groups. TCS is letting people go. But the company is very clear: "We are not doing layoffs." They say these are performance-related exits.
+You’ve seen the news, the whispers on LinkedIn, the panicked messages in WhatsApp groups. TCS is letting people go, about 2% of its staff. Many employees say it started earlier, with exits that were called performance-related.
 
 But if you talk to anyone inside the Indian IT world, they'll tell you it feels different. It feels like a purge. A silent, slow-motion purge that is shaking the very foundation of the industry. This isn't just about a few thousand employees losing their jobs. It's about millions of people realizing the ground beneath their feet is no longer solid.
 
@@ -16,9 +24,9 @@ Let’s talk about what’s *really* happening at TCS, and why it’s a warning 
 
 ## Deconstructing the "Performance-Related Exit"
 
-When a company like TCS, with over 600,000 employees, says they aren't having layoffs, they are technically correct in the traditional sense. They aren't announcing a 10% workforce reduction overnight. They are doing something much more subtle, and for the employees, much more demoralizing.
+An announced job cut is only the visible part. In a company with over 600,000 employees, people can also leave in a quieter way that is, for them, much more demoralizing.
 
-It’s a process often called **"quiet firing"** or a **"silent purge."** Here's how it works:
+It’s often called **"quiet firing"** or a **"silent purge."** Here's how it works:
 
 1.  **The Bar is Raised:** Suddenly, performance expectations change. The metrics that were once "good enough" are now "needs improvement." The rating system, which determines your bonus and promotion, becomes much more stringent.
 2.  **The Unwinnable Project:** You might be assigned to a difficult project with tight deadlines and insufficient resources, or worse, a project using a technology you have no experience with, setting you up for failure.
@@ -61,9 +69,9 @@ This requires a fundamental shift in the kind of talent TCS needs. They need few
 
 This isn't just a business strategy story. This is a human tragedy playing out in thousands of homes.
 
-I think of a friend's brother, a project manager at TCS for 12 years. He has two kids, a home loan, and his entire professional identity is tied to the company. For the last six months, he's lived in constant fear. His project ended, and he's been on the bench. Every email from HR makes his heart pound. He's in his late 30s. He's worried about ageism. He's frantically trying to learn new skills at night after putting his kids to bed.
+Picture an experienced project manager with two kids and a home loan. The project ends, and the months on the bench begin. Every email from HR brings fear, and new skills have to be learned at night, after the kids are in bed.
 
-His story is not unique. The "silent purge" creates a culture of intense fear and anxiety. It damages mental health. It breaks the spirit of loyal, hardworking people who feel betrayed by the company they gave their best years to.
+This is an example, not a real person, but it shows what is at stake. The "silent purge" creates a culture of intense fear and anxiety. It damages mental health. It breaks the spirit of loyal, hardworking people who feel betrayed by the company they gave their best years to.
 
 ## Your Survival Guide: How to Navigate the New Reality
 

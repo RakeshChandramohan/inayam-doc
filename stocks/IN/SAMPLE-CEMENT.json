@@ -1,5 +1,6 @@
 {
-  "id": "sample-cement",
+  "ticker": "SAMPLE-CEMENT",
+  "oldTickers": [],
   "name": "Sample Cement",
   "country": "IN",
   "industry": "Cement and concrete",

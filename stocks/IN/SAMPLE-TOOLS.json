@@ -1,5 +1,6 @@
 {
-  "id": "sample-tools",
+  "ticker": "SAMPLE-TOOLS",
+  "oldTickers": [],
   "name": "Sample Tools",
   "country": "IN",
   "industry": "Hand and power tools",

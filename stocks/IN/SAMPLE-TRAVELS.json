@@ -1,5 +1,6 @@
 {
-  "id": "sample-travels",
+  "ticker": "SAMPLE-TRAVELS",
+  "oldTickers": [],
   "name": "Sample Travels",
   "country": "IN",
   "industry": "Buses and tours",

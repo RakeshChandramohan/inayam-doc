@@ -1,5 +1,6 @@
 {
-  "id": "sample-paints",
+  "ticker": "SAMPLE-PAINTS",
+  "oldTickers": [],
   "name": "Sample Paints",
   "country": "IN",
   "industry": "Paint and wall care",

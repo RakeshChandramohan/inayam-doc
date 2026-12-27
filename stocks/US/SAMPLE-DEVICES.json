@@ -1,5 +1,6 @@
 {
-  "id": "sample-devices",
+  "ticker": "SAMPLE-DEVICES",
+  "oldTickers": [],
   "name": "Sample Devices",
   "country": "US",
   "industry": "Home electronics",

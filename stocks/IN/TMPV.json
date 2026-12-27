@@ -1,5 +1,8 @@
 {
- "id": "tata-motors-pv",
+ "ticker": "TMPV",
+ "oldTickers": [
+  "TATAMOTORS"
+ ],
  "name": "Tata Motors Passenger Vehicles",
  "country": "IN",
  "industry": "Cars",
@@ -185,6 +188,36 @@
    137857.0
   ]
  },
+ "details": {
+  "codes": {
+   "NSE": "TMPV",
+   "BSE": "500570"
+  },
+  "sector": "Automobile and Auto Components",
+  "started": 1945,
+  "headOffice": "Mumbai",
+  "website": "https://cars.tatamotors.com",
+  "businesses": [
+   "Tata cars",
+   "Jaguar Land Rover"
+  ],
+  "employees": {
+   "count": 6447,
+   "year": 2026,
+   "note": "permanent, the company alone"
+  },
+  "size": {
+   "class": null,
+   "asOf": null,
+   "source": null
+  }
+ },
+ "perShare": {
+  "year": 2026,
+  "eps": -0.61,
+  "dividend": 3,
+  "shares": 368.238
+ },
  "events": [
   {
    "year": 2022,
@@ -215,6 +248,18 @@
    "text": "A cyber incident stopped Jaguar Land Rover production for five weeks.",
    "page": 8,
    "row": "sales"
+  }
+ ],
+ "breaks": [
+  {
+   "year": 2026,
+   "text": "Trucks and buses left the company in FY 2026, so its profit can’t be compared with earlier years."
+  }
+ ],
+ "unusual": [
+  {
+   "year": 2026,
+   "text": "Profit of FY 2026 holds a gain of ₹82,616 crore from separating trucks and buses. It is not cash."
   }
  ]
 }

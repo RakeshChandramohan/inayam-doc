@@ -1,5 +1,6 @@
 {
-  "id": "sample-foods",
+  "ticker": "SAMPLE-FOODS",
+  "oldTickers": [],
   "name": "Sample Foods",
   "country": "IN",
   "industry": "Snacks and packed food",

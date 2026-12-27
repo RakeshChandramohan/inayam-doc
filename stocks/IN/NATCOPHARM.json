@@ -1,5 +1,6 @@
 {
- "id": "natco-pharma",
+ "ticker": "NATCOPHARM",
+ "oldTickers": [],
  "name": "Natco Pharma",
  "country": "IN",
  "industry": "Medicines",
@@ -184,6 +185,35 @@
    5270.0,
    5052.3
   ]
+ },
+ "details": {
+  "codes": {
+   "NSE": "NATCOPHARM",
+   "BSE": "524816"
+  },
+  "sector": "Healthcare",
+  "started": 1981,
+  "headOffice": "Hyderabad",
+  "website": "https://www.natcopharma.co.in",
+  "businesses": [
+   "Medicines"
+  ],
+  "employees": {
+   "count": 5060,
+   "year": 2026,
+   "note": "permanent, the company alone"
+  },
+  "size": {
+   "class": null,
+   "asOf": null,
+   "source": null
+  }
+ },
+ "perShare": {
+  "year": 2026,
+  "eps": 79.2,
+  "dividend": 5,
+  "shares": 17.911
  },
  "events": [
   {

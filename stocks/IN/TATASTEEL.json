@@ -1,5 +1,6 @@
 {
- "id": "tata-steel",
+ "ticker": "TATASTEEL",
+ "oldTickers": [],
  "name": "Tata Steel",
  "country": "IN",
  "industry": "Steel",
@@ -184,6 +185,35 @@
    68391.54,
    72265.11
   ]
+ },
+ "details": {
+  "codes": {
+   "NSE": "TATASTEEL",
+   "BSE": "500470"
+  },
+  "sector": "Metals & Mining",
+  "started": 1907,
+  "headOffice": "Mumbai",
+  "website": "https://www.tatasteel.com",
+  "businesses": [
+   "Steel"
+  ],
+  "employees": {
+   "count": 41307,
+   "year": 2026,
+   "note": "permanent, the company alone"
+  },
+  "size": {
+   "class": null,
+   "asOf": null,
+   "source": null
+  }
+ },
+ "perShare": {
+  "year": 2026,
+  "eps": 8.65,
+  "dividend": 4,
+  "shares": 1248.353
  },
  "events": [
   {

@@ -80,6 +80,11 @@
                 "key": "electric-vehicles",
                 "name": "Electric Vehicles",
                 "description": "Content related to electric vehicle technologies and industry developments"
+            },
+            {
+                "key": "car-sales",
+                "name": "Car Sales",
+                "description": "Car sales in India by month, year, manufacturer and model"
             }
         ]
     }

@@ -1,0 +1,181 @@
+{
+ "month": "2026-04",
+ "asOf": "2026-05-03",
+ "source": {
+  "name": "FADA",
+  "url": "https://fada.in/images/press-release/169f9644078df6FADA%20Releases%20April%202026%20Vehicle%20Retail%20Data.pdf"
+ },
+ "total": {
+  "now": 407355,
+  "monthBefore": 440144,
+  "yearBefore": 363028
+ },
+ "financialYear": {
+  "now": 407355,
+  "yearBefore": 363028
+ },
+ "makers": [
+  {
+   "name": "Maruti Suzuki",
+   "now": 158509,
+   "share": 38.91,
+   "yearBefore": 140971,
+   "shareBefore": 38.83
+  },
+  {
+   "name": "Tata Motors",
+   "now": 57688,
+   "share": 14.16,
+   "yearBefore": 45130,
+   "shareBefore": 12.43
+  },
+  {
+   "name": "Mahindra",
+   "now": 55236,
+   "share": 13.56,
+   "yearBefore": 51574,
+   "shareBefore": 14.21
+  },
+  {
+   "name": "Hyundai",
+   "now": 47449,
+   "share": 11.65,
+   "yearBefore": 45203,
+   "shareBefore": 12.45
+  },
+  {
+   "name": "Toyota",
+   "now": 27006,
+   "share": 6.63,
+   "yearBefore": 25609,
+   "shareBefore": 7.05
+  },
+  {
+   "name": "Kia",
+   "now": 25226,
+   "share": 6.19,
+   "yearBefore": 22368,
+   "shareBefore": 6.16
+  },
+  {
+   "name": "Skoda Auto Volkswagen",
+   "now": 8913,
+   "share": 2.19,
+   "yearBefore": 10070,
+   "shareBefore": 2.77
+  },
+  {
+   "name": "JSW MG Motor",
+   "now": 6064,
+   "share": 1.49,
+   "yearBefore": 5284,
+   "shareBefore": 1.46
+  },
+  {
+   "name": "Honda",
+   "now": 5346,
+   "share": 1.31,
+   "yearBefore": 5057,
+   "shareBefore": 1.39
+  },
+  {
+   "name": "Renault",
+   "now": 4087,
+   "share": 1.0,
+   "yearBefore": 2870,
+   "shareBefore": 0.79
+  },
+  {
+   "name": "Nissan",
+   "now": 3047,
+   "share": 0.75,
+   "yearBefore": 1914,
+   "shareBefore": 0.53
+  },
+  {
+   "name": "BMW",
+   "now": 1448,
+   "share": 0.36,
+   "yearBefore": 1333,
+   "shareBefore": 0.37
+  },
+  {
+   "name": "Mercedes-Benz",
+   "now": 1330,
+   "share": 0.33,
+   "yearBefore": 1416,
+   "shareBefore": 0.39
+  },
+  {
+   "name": "VinFast",
+   "now": 1232,
+   "share": 0.3,
+   "yearBefore": 0,
+   "shareBefore": 0.0
+  },
+  {
+   "name": "Force Motors",
+   "now": 1166,
+   "share": 0.29,
+   "yearBefore": 541,
+   "shareBefore": 0.15
+  },
+  {
+   "name": "Stellantis (Citroën, Jeep)",
+   "now": 970,
+   "share": 0.24,
+   "yearBefore": 714,
+   "shareBefore": 0.2
+  },
+  {
+   "name": "BYD",
+   "now": 469,
+   "share": 0.12,
+   "yearBefore": 398,
+   "shareBefore": 0.11
+  },
+  {
+   "name": "Jaguar Land Rover",
+   "now": 450,
+   "share": 0.11,
+   "yearBefore": 458,
+   "shareBefore": 0.13
+  },
+  {
+   "name": "Others",
+   "now": 1719,
+   "share": 0.42,
+   "yearBefore": 2118,
+   "shareBefore": 0.58
+  }
+ ],
+ "fuel": [
+  {
+   "name": "Petrol",
+   "now": 45.95,
+   "yearBefore": 49.03
+  },
+  {
+   "name": "CNG or LPG",
+   "now": 22.62,
+   "yearBefore": 19.84
+  },
+  {
+   "name": "Diesel",
+   "now": 17.39,
+   "yearBefore": 18.85
+  },
+  {
+   "name": "Hybrid",
+   "now": 8.27,
+   "yearBefore": 8.58
+  },
+  {
+   "name": "Electric",
+   "now": 5.77,
+   "yearBefore": 3.7
+  }
+ ],
+ "models": null,
+ "corrections": []
+}

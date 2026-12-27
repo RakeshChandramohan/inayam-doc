@@ -1,0 +1,144 @@
+{
+ "month": "2026-06",
+ "asOf": "2026-07-07",
+ "source": {
+  "name": "FADA",
+  "url": "https://fada.in/press-release-list.php",
+  "via": {
+   "name": "RushLane",
+   "url": "https://www.rushlane.com/car-retail-sales-june-2026-maruti-tata-mahindra-hyundai-toyota-12550565.html"
+  }
+ },
+ "total": {
+  "now": 410853,
+  "monthBefore": 402591,
+  "yearBefore": 319412
+ },
+ "financialYear": null,
+ "makers": [
+  {
+   "name": "Maruti Suzuki",
+   "now": 167834,
+   "yearBefore": 122775
+  },
+  {
+   "name": "Tata Motors",
+   "now": 57009,
+   "yearBefore": 37731
+  },
+  {
+   "name": "Mahindra",
+   "now": 54099,
+   "yearBefore": 44249
+  },
+  {
+   "name": "Hyundai",
+   "now": 44163,
+   "yearBefore": 40743
+  },
+  {
+   "name": "Toyota",
+   "now": 28818,
+   "yearBefore": 25031
+  },
+  {
+   "name": "Kia",
+   "now": 23166,
+   "yearBefore": 19485
+  },
+  {
+   "name": "Skoda Auto Volkswagen",
+   "now": 8098,
+   "yearBefore": 8564
+  },
+  {
+   "name": "JSW MG Motor",
+   "now": 6997,
+   "yearBefore": 5768
+  },
+  {
+   "name": "Honda",
+   "now": 4833,
+   "yearBefore": 4230
+  },
+  {
+   "name": "Renault",
+   "now": 3858,
+   "yearBefore": 2578
+  },
+  {
+   "name": "Nissan",
+   "now": 2749,
+   "yearBefore": 1398
+  },
+  {
+   "name": "BMW",
+   "now": 1699,
+   "yearBefore": 1327
+  },
+  {
+   "name": "Mercedes-Benz",
+   "now": 1608,
+   "yearBefore": 1513
+  },
+  {
+   "name": "VinFast",
+   "now": 1404,
+   "yearBefore": 0
+  },
+  {
+   "name": "BYD",
+   "now": 873,
+   "yearBefore": 508
+  },
+  {
+   "name": "Force Motors",
+   "now": 870,
+   "yearBefore": 410
+  },
+  {
+   "name": "Stellantis (Citroën, Jeep)",
+   "now": 999,
+   "yearBefore": 769
+  },
+  {
+   "name": "Jaguar Land Rover",
+   "now": 587,
+   "yearBefore": 540
+  },
+  {
+   "name": "Others",
+   "now": 1189,
+   "yearBefore": 1793
+  }
+ ],
+ "fuel": [
+  {
+   "name": "Petrol",
+   "now": 43.63,
+   "yearBefore": 47.68
+  },
+  {
+   "name": "CNG or LPG",
+   "now": 24.33,
+   "yearBefore": 20.82
+  },
+  {
+   "name": "Diesel",
+   "now": 16.02,
+   "yearBefore": 18.74
+  },
+  {
+   "name": "Hybrid",
+   "now": 8.27,
+   "yearBefore": 7.97
+  },
+  {
+   "name": "Electric",
+   "now": 7.75,
+   "yearBefore": 4.8
+  }
+ ],
+ "models": null,
+ "corrections": []
+}

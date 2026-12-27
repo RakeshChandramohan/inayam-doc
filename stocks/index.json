@@ -1,21 +1,12 @@
 {
   "version": 2,
   "companies": [
-    {"country":"IN","ticker":"DRREDDY","oldTickers":[]},
-    {"country":"IN","ticker":"ITC","oldTickers":[]},
-    {"country":"IN","ticker":"ITCHOTELS","oldTickers":[]},
-    {"country":"IN","ticker":"NATCOPHARM","oldTickers":[]},
     {"country":"IN","ticker":"SAMPLE-CEMENT","oldTickers":[]},
     {"country":"IN","ticker":"SAMPLE-FOODS","oldTickers":[]},
     {"country":"IN","ticker":"SAMPLE-PAINTS","oldTickers":[]},
     {"country":"IN","ticker":"SAMPLE-TEXTILES","oldTickers":[]},
     {"country":"IN","ticker":"SAMPLE-TOOLS","oldTickers":[]},
     {"country":"IN","ticker":"SAMPLE-TRAVELS","oldTickers":[]},
-    {"country":"IN","ticker":"TATAPOWER","oldTickers":[]},
-    {"country":"IN","ticker":"TATASTEEL","oldTickers":[]},
-    {"country":"IN","ticker":"TMCV","oldTickers":[]},
-    {"country":"IN","ticker":"TMPV","oldTickers":["TATAMOTORS"]},
-    {"country":"IN","ticker":"WIPRO","oldTickers":[]},
     {"country":"US","ticker":"SAMPLE-DEVICES","oldTickers":[]},
     {"country":"US","ticker":"SAMPLE-STORES","oldTickers":[]}
   ]

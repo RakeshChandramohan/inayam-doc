@@ -51,7 +51,7 @@ function faults(c, country, ticker) {
     if (c.details !== undefined) { const wrong = wrongDetails(c.details); if (wrong.length) found.push(`details: wrong value for ${wrong.join(', ')}.`); }
     if (c.perShare !== undefined && !(isPart(c.perShare) && Number.isInteger(c.perShare.year) && ![c.perShare.eps, c.perShare.dividend, c.perShare.shares].some(noNumber) && (c.perShare.shares === null || c.perShare.shares > 0))) found.push('perShare needs a year, and a number or null for eps, dividend and shares.');
     if (c.breaks !== undefined && !(Array.isArray(c.breaks) && c.breaks.every(b => mark(b) && (b.rows === undefined || (Array.isArray(b.rows) && b.rows.length && b.rows.every(r => ROWS.includes(r))))))) found.push('breaks need one of the years, a text, and known rows if they are given.');
-    if (c.unusual !== undefined && !(Array.isArray(c.unusual) && c.unusual.every(mark))) found.push('unusual needs one of the years and a text.');
+    if (c.unusual !== undefined && !(Array.isArray(c.unusual) && c.unusual.every(u => mark(u) && (u.gain === undefined || (Number.isFinite(u.gain) && u.gain > 0))))) found.push('unusual needs one of the years and a text. A gain is a number above zero.');
     const page = p => p === undefined || Number.isInteger(p), newest = c.years[c.years.length - 1];
     if (c.stakes !== undefined && !(Array.isArray(c.stakes) && c.stakes.length === c.years.length && c.stakes.every((v, i) => v === null || (Number.isFinite(v) && v >= 0 && v <= (c.figures.investments?.[i] ?? 0) + 1e-9)))) found.push('stakes need a number or null for each year, not above the investments.');
     if (c.notes !== undefined && !(Array.isArray(c.notes) && c.notes.every(n => mark(n) && page(n.page) && Array.isArray(n.checks) && n.checks.length && n.checks.every(id => CHECKS.includes(id))))) found.push(`notes need one of the years, a text and known checks: ${CHECKS.join(', ')}.`);
@@ -64,6 +64,10 @@ function faults(c, country, ticker) {
     return found;
 }
 
+/** Real companies stay out of the list, and so out of the website, until the owner has the SEBI question answered. Their files are still checked. */
+const LIST_REAL_COMPANIES = false;
+
+let left = 0;
 const companies = [], wrong = [], seen = new Set();
 for (const folder of readdirSync(here, { withFileTypes: true }).filter(d => d.isDirectory() && !d.name.startsWith('.')).map(d => d.name).sort()) {
     if (!/^[A-Z]{2}$/.test(folder)) { wrong.push(`${folder}: a folder is a country with two capital letters, such as IN.`); continue; }
@@ -77,7 +81,8 @@ for (const folder of readdirSync(here, { withFileTypes: true }).filter(d => d.is
             if (seen.has(`${folder}/${name}`)) wrong.push(`${folder}/${file}: the ticker ${name} is used twice in this country.`);
             seen.add(`${folder}/${name}`);
         }
-        companies.push({ country: folder, ticker, oldTickers });
+        if (company?.invented || LIST_REAL_COMPANIES) companies.push({ country: folder, ticker, oldTickers });
+        else left++;
     }
 }
 if (wrong.length) {
@@ -85,4 +90,4 @@ if (wrong.length) {
     process.exit(1);
 }
 writeFileSync(join(here, 'index.json'), `{\n  "version": 2,\n  "companies": [\n${companies.map(c => `    ${JSON.stringify(c)}`).join(',\n')}\n  ]\n}\n`);
-console.log(`${companies.length} companies are fine. index.json is up to date.`);
+console.log(`${companies.length + left} companies are fine. index.json is up to date with ${companies.length} of them.${left ? ` ${left} real ones are not listed.` : ''}`);

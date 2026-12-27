@@ -153,5 +153,15 @@
    "year": 2026,
    "text": "New labour laws added a one-time staff cost of ₹54.19 crore."
   }
+ ],
+ "notes": [
+  {
+   "year": 2025,
+   "checks": [
+    "who-pays"
+   ],
+   "text": "In FY 2025, ₹1,436.61 crore of this money came through the separation from ITC, which is a one-time event.",
+   "page": 209
+  }
  ]
 }

@@ -7,7 +7,7 @@ One JSON file per company, in a folder per country: `IN/`, `US/`. The website re
 1. Copy a file, for example `IN/SAMPLE-FOODS.json`. The file name is the `ticker`, the code of the share: capital letters, digits and `-` (`M&M` becomes `M-M`). A company on both NSE and BSE has one file. When a ticker changes, rename the file and put the old one into `oldTickers`, so old links still work.
 2. Fill in the figures from the annual reports, always consolidated and in one unit. Oldest year first, five years. Use `null` when a figure is not known, and never guess.
 3. Real companies need a `source` (which reports) and no `invented`. `checked` is the day you compared the figures with the reports.
-4. Run `node stocks/check.mjs`. It names every fault, and writes `index.json` when all is fine.
+4. Run `node stocks/check.mjs`. It names every fault, and writes `index.json` when all is fine. Real companies are left out of it while `LIST_REAL_COMPANIES` in that file is `false`.
 5. Commit the file together with `index.json`.
 
 Banks and insurers do not belong here, because the checks do not fit them.

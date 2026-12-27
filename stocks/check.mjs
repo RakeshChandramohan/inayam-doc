@@ -64,6 +64,10 @@ function faults(c, country, ticker) {
     return found;
 }
 
+/** Real companies stay out of the list, and so out of the website, until the owner has the SEBI question answered. Their files are still checked. */
+const LIST_REAL_COMPANIES = false;
+
+let left = 0;
 const companies = [], wrong = [], seen = new Set();
 for (const folder of readdirSync(here, { withFileTypes: true }).filter(d => d.isDirectory() && !d.name.startsWith('.')).map(d => d.name).sort()) {
     if (!/^[A-Z]{2}$/.test(folder)) { wrong.push(`${folder}: a folder is a country with two capital letters, such as IN.`); continue; }
@@ -77,7 +81,8 @@ for (const folder of readdirSync(here, { withFileTypes: true }).filter(d => d.is
             if (seen.has(`${folder}/${name}`)) wrong.push(`${folder}/${file}: the ticker ${name} is used twice in this country.`);
             seen.add(`${folder}/${name}`);
         }
-        companies.push({ country: folder, ticker, oldTickers });
+        if (company?.invented || LIST_REAL_COMPANIES) companies.push({ country: folder, ticker, oldTickers });
+        else left++;
     }
 }
 if (wrong.length) {
@@ -85,4 +90,4 @@ if (wrong.length) {
     process.exit(1);
 }
 writeFileSync(join(here, 'index.json'), `{\n  "version": 2,\n  "companies": [\n${companies.map(c => `    ${JSON.stringify(c)}`).join(',\n')}\n  ]\n}\n`);
-console.log(`${companies.length} companies are fine. index.json is up to date.`);
+console.log(`${companies.length + left} companies are fine. index.json is up to date with ${companies.length} of them.${left ? ` ${left} real ones are not listed.` : ''}`);

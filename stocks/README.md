@@ -23,7 +23,7 @@ Banks and insurers do not belong here, because the checks do not fit them.
 Leave these two out when nothing applies. The text is shown on the page.
 
 - `"breaks": [{ "year": 2024, "rows": ["sales"], "text": "Sales leave out hotels from FY 2024." }]`: from this year on, figures can't be compared with earlier years. Without `rows` it counts for all figures.
-- `"unusual": [{ "year": 2025, "text": "Profit holds a one-time gain." }]`: the profit of this year holds a large one-time amount. It is not judged, and there is no PE.
+- `"unusual": [{ "year": 2025, "text": "Profit holds a one-time gain.", "gain": 15128.81 }]`: the profit of this year holds a large one-time amount. It is not judged, and there is no PE. `gain` may be left out: the gain before tax, only when it did not come in as cash. The page then tells how much of the profit arrived as cash without it.
 
 ## Company details and share figures
 
@@ -36,5 +36,5 @@ Leave these two out when nothing applies. The text is shown on the page.
 The rules are the same for every company. What is special about one company stands in its file, never in the code of the website. All three parts may be left out.
 
 - `"stakes": [0, 0, 0, 0, 2275.7]`: the part of `investments` in associates and joint ventures ("accounted for using the equity method"), one value for each year. It is shown apart from cash. `null` when it is not known.
-- `"notes": [{ "year": 2026, "checks": ["growth"], "text": "…", "page": 298 }]`: the company itself says that figures are not strictly comparable. The text stands beside the named checks, which are then never "Good".
+- `"notes": [{ "year": 2026, "checks": ["growth"], "text": "…", "page": 298 }]`: something in the annual report that changes how a check must be read, for example that figures are not strictly comparable. The text stands beside the named checks, which are then never "Good".
 - `"after": [{ "date": "2026-07", "text": "…", "page": 7 }]`: what happened after the newest year end. It changes no check. Move it to `events` when the figures of that year are added.

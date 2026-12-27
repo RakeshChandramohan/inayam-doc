@@ -266,7 +266,8 @@
  "unusual": [
   {
    "year": 2026,
-   "text": "Profit of FY 2026 holds a gain of ₹82,616 crore from separating trucks and buses. It is not cash."
+   "text": "Profit of FY 2026 holds a gain of ₹82,616 crore from separating trucks and buses. It is not cash.",
+   "gain": 82616
   }
  ]
 }

@@ -1,0 +1,241 @@
+{
+ "id": "wipro",
+ "name": "Wipro",
+ "country": "IN",
+ "industry": "IT services",
+ "about": "It sells technology services and consulting to companies around the world.",
+ "currency": "₹",
+ "unit": "₹ crore",
+ "checked": "2026-12-27",
+ "source": "Consolidated IFRS figures from Form 20-F of FY 2023 to FY 2026. Loans include leases. Event pages are the printed pages of that year's Form 20-F.",
+ "years": [
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "figures": {
+  "sales": [
+   79093.4,
+   90487.6,
+   89760.3,
+   89088.4,
+   92624
+  ],
+  "profit": [
+   12219.1,
+   11350,
+   11045.2,
+   13135.4,
+   13197.4
+  ],
+  "oneTime": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "pbt": [
+   15127.5,
+   14765.7,
+   14721,
+   17495.7,
+   17342.2
+  ],
+  "interest": [
+   532.5,
+   1007.7,
+   1255.2,
+   1477,
+   1457.7
+  ],
+  "depreciation": [
+   3091.1,
+   3340.2,
+   3407.1,
+   2957.9,
+   2910.7
+  ],
+  "operatingCash": [
+   11079.7,
+   13060.1,
+   17621.6,
+   16942.6,
+   14931.6
+  ],
+  "capex": [
+   2015.3,
+   1483.4,
+   1051,
+   1473.7,
+   1560.3
+  ],
+  "financingCash": [
+   4658.6,
+   -6088.1,
+   -18256.7,
+   -6396.3,
+   -14126
+  ],
+  "dividends": [
+   546.7,
+   3281.4,
+   521.8,
+   6275,
+   11520.6
+  ],
+  "totalAssets": [
+   107918.2,
+   117582.2,
+   115245.9,
+   128652,
+   141926.2
+  ],
+  "shareCapital": [
+   1096.4,
+   1097.6,
+   1045,
+   2094.4,
+   2097.7
+  ],
+  "reserves": [
+   64719.4,
+   77018.8,
+   73943.3,
+   80736.5,
+   86439.1
+  ],
+  "borrowings": [
+   17592.9,
+   17466.6,
+   16464.9,
+   19203.5,
+   20291
+  ],
+  "payables": [
+   2868.3,
+   2172.8,
+   2327.5,
+   2198.5,
+   2225.8
+  ],
+  "currentLiabilities": [
+   30832.9,
+   26775.3,
+   25245.8,
+   28625.3,
+   40323.2
+  ],
+  "fixedAssets": [
+   13703.5,
+   14408.3,
+   12483.1,
+   13152.1,
+   13468.7
+  ],
+  "workInProgress": [
+   1628.8,
+   632.3,
+   748,
+   221.1,
+   456.3
+  ],
+  "goodwill": [
+   24698.9,
+   30797,
+   31600.2,
+   32501.4,
+   38739.9
+  ],
+  "receivables": [
+   11998.4,
+   12721.3,
+   11952.2,
+   11804.4,
+   13625
+  ],
+  "inventory": [
+   133.4,
+   118.8,
+   90.7,
+   69.4,
+   51.7
+  ],
+  "investments": [
+   26153.8,
+   33073.2,
+   33384.4,
+   43925.9,
+   46785.9
+  ],
+  "cash": [
+   10383.6,
+   9188,
+   9695.3,
+   12197.4,
+   10555.5
+  ],
+  "currentAssets": [
+   62075.2,
+   66109.6,
+   65066.2,
+   77777.5,
+   82635.4
+  ]
+ },
+ "events": [
+  {
+   "year": 2022,
+   "text": "Wipro bought Capco, a consulting company, for ₹10,953 crore in cash.",
+   "page": 138,
+   "row": "goodwill"
+  },
+  {
+   "year": 2022,
+   "text": "A Wipro subsidiary issued notes of US$750 million, due in June 2026.",
+   "page": 143,
+   "row": "borrowings"
+  },
+  {
+   "year": 2023,
+   "text": "Wipro bought Rizing, an SAP consulting company, for ₹4,384.5 crore in cash.",
+   "page": 145,
+   "row": "goodwill"
+  },
+  {
+   "year": 2024,
+   "text": "Wipro bought back its own shares, with a cash outflow of ₹14,517.3 crore.",
+   "page": 45,
+   "row": "financingCash"
+  },
+  {
+   "year": 2024,
+   "text": "Wipro recorded restructuring costs of ₹681.4 crore for employee severance.",
+   "page": 53
+  },
+  {
+   "year": 2025,
+   "text": "Srinivas Pallia became chief executive on 7 April 2024 after Thierry Delaporte resigned.",
+   "page": 63
+  },
+  {
+   "year": 2025,
+   "text": "Wipro gave one bonus share for every share held, in December 2024.",
+   "page": 78,
+   "row": "shareCapital"
+  },
+  {
+   "year": 2026,
+   "text": "Wipro bought Harman's Digital Transformation Solutions unit for ₹3,404.4 crore in cash.",
+   "page": 145,
+   "row": "goodwill"
+  },
+  {
+   "year": 2026,
+   "text": "Wipro recorded restructuring costs of ₹513.9 crore.",
+   "page": 56
+  }
+ ]
+}

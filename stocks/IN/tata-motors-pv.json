@@ -1,0 +1,220 @@
+{
+ "id": "tata-motors-pv",
+ "name": "Tata Motors Passenger Vehicles",
+ "country": "IN",
+ "industry": "Cars",
+ "about": "It makes Tata cars and owns Jaguar Land Rover.",
+ "currency": "₹",
+ "unit": "₹ crore",
+ "checked": "2026-12-27",
+ "source": "Consolidated figures from the annual reports of FY 2023 to FY 2026. Until FY 2025 they include trucks and buses, as first reported. In FY 2026 sales, profit before tax, interest and depreciation leave them out, while cash flow includes them until the separation. Loans include leases; supplier dues include acceptances.",
+ "years": [
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "figures": {
+  "sales": [
+   278453.62,
+   345966.97,
+   437927.77,
+   439695.0,
+   335582.0
+  ],
+  "profit": [
+   -11441.47,
+   2414.29,
+   31399.09,
+   27830.0,
+   82390.0
+  ],
+  "oneTime": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "pbt": [
+   -7003.41,
+   3393.93,
+   27955.11,
+   33780.0,
+   -1623.0
+  ],
+  "interest": [
+   9311.86,
+   10225.48,
+   9985.76,
+   5083.0,
+   2827.0
+  ],
+  "depreciation": [
+   24835.69,
+   24860.36,
+   27270.13,
+   23256.0,
+   19784.0
+  ],
+  "operatingCash": [
+   14282.83,
+   35388.01,
+   67915.36,
+   63102.0,
+   13041.0
+  ],
+  "capex": [
+   15168.42,
+   18095.68,
+   31413.63,
+   38042.0,
+   36282.0
+  ],
+  "financingCash": [
+   -3380.17,
+   -26242.9,
+   -37005.99,
+   -18786.0,
+   -1344.0
+  ],
+  "dividends": [
+   1.53,
+   0.0,
+   769.27,
+   2303.0,
+   2203.0
+  ],
+  "totalAssets": [
+   330619.93,
+   336081.38,
+   370663.96,
+   378642.0,
+   381922.0
+  ],
+  "shareCapital": [
+   765.88,
+   766.02,
+   766.5,
+   736.0,
+   737.0
+  ],
+  "reserves": [
+   43795.36,
+   44555.77,
+   84151.52,
+   115408.0,
+   111331.0
+  ],
+  "borrowings": [
+   146449.03,
+   134113.44,
+   107262.5,
+   71540.0,
+   79109.0
+  ],
+  "payables": [
+   69750.33,
+   79251.76,
+   93978.52,
+   97368.0,
+   92780.0
+  ],
+  "currentLiabilities": [
+   150682.81,
+   155027.33,
+   173617.0,
+   166684.0,
+   164305.0
+  ],
+  "fixedAssets": [
+   138048.28,
+   131239.16,
+   120425.2,
+   114802.0,
+   103228.0
+  ],
+  "workInProgress": [
+   10251.09,
+   14274.5,
+   35698.43,
+   65806.0,
+   102654.0
+  ],
+  "goodwill": [
+   807.17,
+   840.6,
+   860.26,
+   895.0,
+   1428.0
+  ],
+  "receivables": [
+   12442.12,
+   15737.97,
+   16951.81,
+   13248.0,
+   12619.0
+  ],
+  "inventory": [
+   35240.34,
+   40755.39,
+   47788.29,
+   47269.0,
+   50126.0
+  ],
+  "investments": [
+   29379.53,
+   26379.16,
+   22971.07,
+   35656.0,
+   26313.0
+  ],
+  "cash": [
+   40669.19,
+   37015.56,
+   45806.69,
+   40834.0,
+   29684.0
+  ],
+  "currentAssets": [
+   146977.54,
+   150700.69,
+   167718.24,
+   159811.0,
+   137857.0
+  ]
+ },
+ "events": [
+  {
+   "year": 2022,
+   "text": "TPG Rise Climate agreed to invest ₹7,500 crore in the electric car business."
+  },
+  {
+   "year": 2023,
+   "text": "The company bought Ford India's car factory at Sanand.",
+   "row": "fixedAssets"
+  },
+  {
+   "year": 2024,
+   "text": "Tata Technologies was listed; the holding fell from 64.79% to 53.39%."
+  },
+  {
+   "year": 2025,
+   "text": "Tata Motors Finance left the group through a merger with Tata Capital.",
+   "row": "borrowings"
+  },
+  {
+   "year": 2026,
+   "text": "Trucks and buses became a separate company; gain ₹82,616 crore, not in cash.",
+   "page": 327,
+   "row": "profit"
+  },
+  {
+   "year": 2026,
+   "text": "A cyber incident stopped Jaguar Land Rover production for five weeks.",
+   "page": 8,
+   "row": "sales"
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "id": "tata-power",
+ "name": "Tata Power",
+ "country": "IN",
+ "industry": "Electricity",
+ "about": "It makes electricity, delivers it to homes and builds solar power plants.",
+ "currency": "₹",
+ "unit": "₹ crore",
+ "checked": "2026-12-27",
+ "source": "Consolidated figures from the annual reports of FY 2023 to FY 2026. Total assets include amounts to be recovered through future power prices. Loans include leases.",
+ "years": [
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "figures": {
+  "sales": [
+   42815.67,
+   55109.08,
+   61448.9,
+   65478.24,
+   62428.59
+  ],
+  "profit": [
+   1741.46,
+   3336.44,
+   3696.25,
+   3971.0,
+   3747.19
+  ],
+  "oneTime": [
+   null,
+   0.0,
+   null,
+   null,
+   null
+  ],
+  "pbt": [
+   3003.0,
+   5457.0,
+   5732.02,
+   6319.62,
+   6635.99
+  ],
+  "interest": [
+   3859.02,
+   4371.65,
+   4633.22,
+   4702.44,
+   5256.79
+  ],
+  "depreciation": [
+   3122.2,
+   3439.2,
+   3786.37,
+   4116.86,
+   4811.09
+  ],
+  "operatingCash": [
+   6692.73,
+   7165.59,
+   12504.37,
+   12680.19,
+   5993.33
+  ],
+  "capex": [
+   7267.86,
+   7656.01,
+   13241.03,
+   17272.84,
+   13694.83
+  ],
+  "financingCash": [
+   -1183.2,
+   1340.77,
+   -4497.43,
+   4292.39,
+   7782.63
+  ],
+  "dividends": [
+   495.28,
+   559.18,
+   639.07,
+   639.07,
+   718.58
+  ],
+  "totalAssets": [
+   112884.59,
+   128349.04,
+   139553.49,
+   156711.29,
+   175171.78
+  ],
+  "shareCapital": [
+   319.56,
+   319.56,
+   319.56,
+   319.56,
+   319.56
+  ],
+  "reserves": [
+   22122.0,
+   28467.87,
+   32035.73,
+   35521.11,
+   39147.65
+  ],
+  "borrowings": [
+   51195.12,
+   52923.0,
+   53689.45,
+   62865.8,
+   76141.27
+  ],
+  "payables": [
+   10459.6,
+   7407.2,
+   8776.22,
+   8854.55,
+   7138.23
+  ],
+  "currentLiabilities": [
+   38620.09,
+   43979.22,
+   42098.67,
+   45269.52,
+   39223.57
+  ],
+  "fixedAssets": [
+   55531.13,
+   59888.35,
+   65452.1,
+   76722.97,
+   85641.23
+  ],
+  "workInProgress": [
+   4635.1,
+   5376.36,
+   11561.31,
+   12678.87,
+   14595.13
+  ],
+  "goodwill": [
+   1858.31,
+   1858.31,
+   1757.46,
+   1651.46,
+   1651.46
+  ],
+  "receivables": [
+   6665.52,
+   7311.78,
+   7674.98,
+   6932.8,
+   6023.31
+  ],
+  "inventory": [
+   4231.52,
+   3942.88,
+   4419.63,
+   4571.82,
+   5107.64
+  ],
+  "investments": [
+   14160.33,
+   16669.69,
+   16315.99,
+   16316.39,
+   16574.54
+  ],
+  "cash": [
+   6640.7,
+   11206.53,
+   9151.91,
+   11750.98,
+   13644.0
+  ],
+  "currentAssets": [
+   21585.43,
+   27791.63,
+   27264.39,
+   28756.65,
+   30571.05
+  ]
+ },
+ "events": [
+  {
+   "year": 2023,
+   "text": "BlackRock and Mubadala put ₹4,000 crore into the green energy business."
+  },
+  {
+   "year": 2024,
+   "text": "Its share in the Indonesian coal company Arutmin was sold; profit ₹140 crore."
+  },
+  {
+   "year": 2025,
+   "text": "A factory for solar cells and modules (4.3 GW) opened in Tirunelveli.",
+   "row": "fixedAssets"
+  },
+  {
+   "year": 2026,
+   "text": "The Mundra power plant was stopped from 3 July 2025 for repairs.",
+   "page": 586,
+   "row": "sales"
+  },
+  {
+   "year": 2026,
+   "text": "A new price agreement for Mundra power was signed with Gujarat.",
+   "page": 586
+  }
+ ]
+}

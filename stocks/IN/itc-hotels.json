@@ -1,0 +1,123 @@
+{
+ "id": "itc-hotels",
+ "name": "ITC Hotels",
+ "country": "IN",
+ "industry": "Hotels",
+ "about": "It owns and runs hotels in India and Sri Lanka.",
+ "currency": "₹",
+ "unit": "₹ crore",
+ "checked": "2026-12-27",
+ "source": "Consolidated figures from the annual report of FY 2026, which shows two years. Loans include leases.",
+ "years": [
+  2025,
+  2026
+ ],
+ "figures": {
+  "sales": [
+   3559.81,
+   4139.4
+  ],
+  "profit": [
+   634.57,
+   816.89
+  ],
+  "oneTime": [
+   0.0,
+   null
+  ],
+  "pbt": [
+   884.06,
+   1122.98
+  ],
+  "interest": [
+   6.64,
+   7.93
+  ],
+  "depreciation": [
+   402.35,
+   416.51
+  ],
+  "operatingCash": [
+   801.06,
+   1109.85
+  ],
+  "capex": [
+   385.93,
+   410.26
+  ],
+  "financingCash": [
+   1429.68,
+   18.57
+  ],
+  "dividends": [
+   0.0,
+   0.0
+  ],
+  "totalAssets": [
+   12476.26,
+   13484.59
+  ],
+  "shareCapital": [
+   208.12,
+   208.3
+  ],
+  "reserves": [
+   10484.05,
+   11449.52
+  ],
+  "borrowings": [
+   73.3,
+   74.19
+  ],
+  "payables": [
+   421.43,
+   425.53
+  ],
+  "currentLiabilities": [
+   1160.74,
+   1177.61
+  ],
+  "fixedAssets": [
+   8172.46,
+   8072.05
+  ],
+  "workInProgress": [
+   157.91,
+   206.81
+  ],
+  "goodwill": [
+   16.98,
+   16.98
+  ],
+  "receivables": [
+   201.77,
+   230.25
+  ],
+  "inventory": [
+   1241.16,
+   1239.68
+  ],
+  "investments": [
+   676.16,
+   1955.76
+  ],
+  "cash": [
+   1653.56,
+   765.36
+  ],
+  "currentAssets": [
+   3456.96,
+   3258.85
+  ]
+ },
+ "events": [
+  {
+   "year": 2025,
+   "text": "The hotels moved from ITC into this company on 1 January 2025."
+  },
+  {
+   "year": 2026,
+   "text": "New labour laws added a one-time staff cost of ₹54.19 crore."
+  }
+ ]
+}

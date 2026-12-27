@@ -1,5 +1,6 @@
 {
- "id": "itc",
+ "ticker": "ITC",
+ "oldTickers": [],
  "name": "ITC",
  "country": "IN",
  "industry": "Cigarettes, foods and paper",
@@ -185,6 +186,38 @@
    50708.41
   ]
  },
+ "details": {
+  "codes": {
+   "NSE": "ITC",
+   "BSE": "500875"
+  },
+  "sector": "Fast Moving Consumer Goods",
+  "started": 1910,
+  "headOffice": "Kolkata",
+  "website": "https://www.itcportal.com",
+  "businesses": [
+   "Cigarettes",
+   "Packaged foods and personal care",
+   "Farm products",
+   "Paper and packaging"
+  ],
+  "employees": {
+   "count": 22041,
+   "year": 2025,
+   "note": "permanent, the company alone"
+  },
+  "size": {
+   "class": null,
+   "asOf": null,
+   "source": null
+  }
+ },
+ "perShare": {
+  "year": 2026,
+  "eps": 16.52,
+  "dividend": 14.5,
+  "shares": 1252.95
+ },
  "events": [
   {
    "year": 2023,
@@ -193,7 +226,7 @@
   },
   {
    "year": 2024,
-   "text": "From this year, sales leave out hotels, so growth looks lower.",
+   "text": "From this year, sales leave out the hotels business.",
    "row": "sales"
   },
   {
@@ -211,6 +244,48 @@
    "year": 2026,
    "text": "ITC has agreed to buy Century Pulp and Paper for up to ₹3,500 crore.",
    "page": 279
+  }
+ ],
+ "breaks": [
+  {
+   "year": 2024,
+   "rows": [
+    "sales",
+    "pbt",
+    "interest",
+    "depreciation"
+   ],
+   "text": "Sales leave out hotels from FY 2024."
+  },
+  {
+   "year": 2025,
+   "rows": [
+    "profit",
+    "operatingCash",
+    "capex",
+    "financingCash",
+    "totalAssets",
+    "shareCapital",
+    "reserves",
+    "borrowings",
+    "payables",
+    "currentLiabilities",
+    "fixedAssets",
+    "workInProgress",
+    "goodwill",
+    "receivables",
+    "inventory",
+    "investments",
+    "cash",
+    "currentAssets"
+   ],
+   "text": "Hotels became a separate company in FY 2025, so profit can’t be compared with earlier years."
+  }
+ ],
+ "unusual": [
+  {
+   "year": 2025,
+   "text": "Profit of FY 2025 holds a one-time gain of ₹15,128.81 crore from separating the hotels."
   }
  ]
 }

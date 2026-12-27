@@ -1,5 +1,6 @@
 {
- "id": "wipro",
+ "ticker": "WIPRO",
+ "oldTickers": [],
  "name": "Wipro",
  "country": "IN",
  "industry": "IT services",
@@ -184,6 +185,35 @@
    77777.5,
    82635.4
   ]
+ },
+ "details": {
+  "codes": {
+   "NSE": "WIPRO",
+   "BSE": "507685"
+  },
+  "sector": "Information Technology",
+  "started": 1945,
+  "headOffice": "Bengaluru",
+  "website": "https://www.wipro.com",
+  "businesses": [
+   "IT services"
+  ],
+  "employees": {
+   "count": 240000,
+   "year": 2026,
+   "note": "whole group, more than"
+  },
+  "size": {
+   "class": null,
+   "asOf": null,
+   "source": null
+  }
+ },
+ "perShare": {
+  "year": 2026,
+  "eps": 12.6,
+  "dividend": 11,
+  "shares": 1048.841
  },
  "events": [
   {

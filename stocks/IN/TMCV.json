@@ -1,5 +1,6 @@
 {
- "id": "tata-motors-cv",
+ "ticker": "TMCV",
+ "oldTickers": [],
  "name": "Tata Motors (commercial vehicles)",
  "country": "IN",
  "industry": "Trucks and buses",
@@ -110,6 +111,37 @@
    23208.0
   ]
  },
+ "details": {
+  "codes": {
+   "NSE": "TMCV",
+   "BSE": "544569"
+  },
+  "sector": "Capital Goods",
+  "started": 2024,
+  "headOffice": "Mumbai",
+  "website": "https://www.cv.tatamotors.com",
+  "businesses": [
+   "Trucks",
+   "Buses",
+   "Small goods vehicles"
+  ],
+  "employees": {
+   "count": 20635,
+   "year": 2026,
+   "note": "permanent, the company alone"
+  },
+  "size": {
+   "class": null,
+   "asOf": null,
+   "source": null
+  }
+ },
+ "perShare": {
+  "year": 2026,
+  "eps": 8.23,
+  "dividend": 4,
+  "shares": 368.233
+ },
  "events": [
   {
    "year": 2025,
@@ -126,6 +158,12 @@
    "year": 2026,
    "text": "The company plans to buy the Italian truck maker Iveco.",
    "page": 9
+  }
+ ],
+ "breaks": [
+  {
+   "year": 2026,
+   "text": "FY 2025 covers only about nine months, so FY 2026 can’t be compared with it."
   }
  ]
 }

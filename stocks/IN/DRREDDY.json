@@ -1,5 +1,6 @@
 {
- "id": "dr-reddys",
+ "ticker": "DRREDDY",
+ "oldTickers": [],
  "name": "Dr. Reddy's Laboratories",
  "country": "IN",
  "industry": "Pharmaceuticals",
@@ -184,6 +185,35 @@
    25011.2,
    30197.5
   ]
+ },
+ "details": {
+  "codes": {
+   "NSE": "DRREDDY",
+   "BSE": "500124"
+  },
+  "sector": "Healthcare",
+  "started": 1984,
+  "headOffice": "Hyderabad",
+  "website": "https://www.drreddys.com",
+  "businesses": [
+   "Generic medicines",
+   "Ingredients for medicines"
+  ],
+  "employees": {
+   "count": null,
+   "year": null
+  },
+  "size": {
+   "class": null,
+   "asOf": null,
+   "source": null
+  }
+ },
+ "perShare": {
+  "year": 2026,
+  "eps": 51.48,
+  "dividend": 8,
+  "shares": 83.466
  },
  "events": [
   {

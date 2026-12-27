@@ -1,5 +1,6 @@
 {
- "id": "itc-hotels",
+ "ticker": "ITCHOTELS",
+ "oldTickers": [],
  "name": "ITC Hotels",
  "country": "IN",
  "industry": "Hotels",
@@ -109,6 +110,35 @@
    3456.96,
    3258.85
   ]
+ },
+ "details": {
+  "codes": {
+   "NSE": "ITCHOTELS",
+   "BSE": "544325"
+  },
+  "sector": "Consumer Services",
+  "started": 2023,
+  "headOffice": "Kolkata",
+  "website": "https://www.itchotels.com",
+  "businesses": [
+   "Hotels"
+  ],
+  "employees": {
+   "count": 3038,
+   "year": 2026,
+   "note": "permanent, the company alone"
+  },
+  "size": {
+   "class": null,
+   "asOf": null,
+   "source": null
+  }
+ },
+ "perShare": {
+  "year": 2026,
+  "eps": 3.92,
+  "dividend": 1,
+  "shares": 208.3
  },
  "events": [
   {

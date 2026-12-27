@@ -1,5 +1,6 @@
 {
- "id": "tata-power",
+ "ticker": "TATAPOWER",
+ "oldTickers": [],
  "name": "Tata Power",
  "country": "IN",
  "industry": "Electricity",
@@ -184,6 +185,37 @@
    28756.65,
    30571.05
   ]
+ },
+ "details": {
+  "codes": {
+   "NSE": "TATAPOWER",
+   "BSE": "500400"
+  },
+  "sector": "Power",
+  "started": 1919,
+  "headOffice": "Mumbai",
+  "website": "https://www.tatapower.com",
+  "businesses": [
+   "Making electricity",
+   "Transmission and distribution",
+   "Renewable energy"
+  ],
+  "employees": {
+   "count": 3295,
+   "year": 2026,
+   "note": "permanent, the company alone"
+  },
+  "size": {
+   "class": null,
+   "asOf": null,
+   "source": null
+  }
+ },
+ "perShare": {
+  "year": 2026,
+  "eps": 11.72,
+  "dividend": 2.5,
+  "shares": 319.534
  },
  "events": [
   {

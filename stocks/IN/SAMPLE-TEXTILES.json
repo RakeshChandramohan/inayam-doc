@@ -1,5 +1,6 @@
 {
-  "id": "sample-textiles",
+  "ticker": "SAMPLE-TEXTILES",
+  "oldTickers": [],
   "name": "Sample Textiles",
   "country": "IN",
   "industry": "Cotton cloth",

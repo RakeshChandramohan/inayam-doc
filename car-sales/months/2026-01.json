@@ -1,0 +1,118 @@
+{
+ "month": "2026-01",
+ "asOf": "2026-02-10",
+ "source": {
+  "name": "FADA",
+  "url": "https://fada.in/press-release-list.php",
+  "via": {
+   "name": "RushLane",
+   "url": "https://www.rushlane.com/car-retail-sales-jan-2026-maruti-hyundai-tata-mahindra-toyota-kia-skoda-12539795.html"
+  }
+ },
+ "total": {
+  "now": 513475,
+  "monthBefore": 379671,
+  "yearBefore": 478915
+ },
+ "financialYear": null,
+ "makers": [
+  {
+   "name": "Maruti Suzuki",
+   "now": 216043,
+   "yearBefore": 214494
+  },
+  {
+   "name": "Hyundai",
+   "now": 65914,
+   "yearBefore": 61497
+  },
+  {
+   "name": "Tata Motors",
+   "now": 63558,
+   "yearBefore": 54885
+  },
+  {
+   "name": "Mahindra",
+   "now": 63366,
+   "yearBefore": 54916
+  },
+  {
+   "name": "Toyota",
+   "now": 35053,
+   "yearBefore": 30900
+  },
+  {
+   "name": "Kia",
+   "now": 29954,
+   "yearBefore": 22909
+  },
+  {
+   "name": "Skoda Auto Volkswagen",
+   "now": 9794,
+   "yearBefore": 9562
+  },
+  {
+   "name": "JSW MG Motor",
+   "now": 5926,
+   "yearBefore": 6762
+  },
+  {
+   "name": "Honda",
+   "now": 5848,
+   "yearBefore": 7968
+  },
+  {
+   "name": "Renault",
+   "now": 4839,
+   "yearBefore": 3966
+  },
+  {
+   "name": "Nissan",
+   "now": 2387,
+   "yearBefore": 2602
+  },
+  {
+   "name": "BMW",
+   "now": 1962,
+   "yearBefore": 1828
+  },
+  {
+   "name": "Mercedes-Benz",
+   "now": 1806,
+   "yearBefore": 1862
+  },
+  {
+   "name": "Stellantis (Citroën, Jeep)",
+   "now": 1532,
+   "yearBefore": 1170
+  },
+  {
+   "name": "Force Motors",
+   "now": 1152,
+   "yearBefore": 643
+  },
+  {
+   "name": "VinFast",
+   "now": 435,
+   "yearBefore": 0
+  },
+  {
+   "name": "Jaguar Land Rover",
+   "now": 442,
+   "yearBefore": 512
+  },
+  {
+   "name": "BYD",
+   "now": 231,
+   "yearBefore": 338
+  },
+  {
+   "name": "Others",
+   "now": 3233,
+   "yearBefore": 2101
+  }
+ ],
+ "fuel": null,
+ "models": null,
+ "corrections": []
+}

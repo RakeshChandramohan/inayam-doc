@@ -1,0 +1,282 @@
+{
+ "month": "2026-11",
+ "asOf": "2026-12-04",
+ "source": {
+  "name": "FADA",
+  "url": "https://fada.in/images/press-release/16b1629a8e2526FADA%20Releases%20November%202026%20Vehicle%20Retail%20Data.pdf"
+ },
+ "total": {
+  "now": 473673,
+  "monthBefore": 507768,
+  "yearBefore": 427751
+ },
+ "financialYear": {
+  "now": 3557939,
+  "yearBefore": 3063521
+ },
+ "makers": [
+  {
+   "name": "Maruti Suzuki",
+   "now": 190518,
+   "share": 40.22,
+   "yearBefore": 164646,
+   "shareBefore": 38.49
+  },
+  {
+   "name": "Tata Motors",
+   "now": 67252,
+   "share": 14.2,
+   "yearBefore": 57676,
+   "shareBefore": 13.48
+  },
+  {
+   "name": "Mahindra",
+   "now": 63874,
+   "share": 13.48,
+   "yearBefore": 59244,
+   "shareBefore": 13.85
+  },
+  {
+   "name": "Hyundai",
+   "now": 56774,
+   "share": 11.99,
+   "yearBefore": 52742,
+   "shareBefore": 12.33
+  },
+  {
+   "name": "Kia",
+   "now": 31600,
+   "share": 6.67,
+   "yearBefore": 25844,
+   "shareBefore": 6.04
+  },
+  {
+   "name": "Toyota",
+   "now": 25099,
+   "share": 5.3,
+   "yearBefore": 30586,
+   "shareBefore": 7.15
+  },
+  {
+   "name": "Skoda Auto Volkswagen",
+   "now": 9049,
+   "share": 1.91,
+   "yearBefore": 10428,
+   "shareBefore": 2.44
+  },
+  {
+   "name": "JSW MG Motor",
+   "now": 6747,
+   "share": 1.42,
+   "yearBefore": 5174,
+   "shareBefore": 1.21
+  },
+  {
+   "name": "Honda",
+   "now": 5433,
+   "share": 1.15,
+   "yearBefore": 5744,
+   "shareBefore": 1.34
+  },
+  {
+   "name": "Renault",
+   "now": 4289,
+   "share": 0.91,
+   "yearBefore": 3578,
+   "shareBefore": 0.84
+  },
+  {
+   "name": "Nissan",
+   "now": 3511,
+   "share": 0.74,
+   "yearBefore": 2012,
+   "shareBefore": 0.47
+  },
+  {
+   "name": "VinFast",
+   "now": 1704,
+   "share": 0.36,
+   "yearBefore": 329,
+   "shareBefore": 0.08
+  },
+  {
+   "name": "BMW",
+   "now": 1672,
+   "share": 0.35,
+   "yearBefore": 1516,
+   "shareBefore": 0.35
+  },
+  {
+   "name": "Mercedes-Benz",
+   "now": 1498,
+   "share": 0.32,
+   "yearBefore": 1755,
+   "shareBefore": 0.41
+  },
+  {
+   "name": "Force Motors",
+   "now": 1109,
+   "share": 0.23,
+   "yearBefore": 1021,
+   "shareBefore": 0.24
+  },
+  {
+   "name": "Stellantis (Citroën, Jeep)",
+   "now": 1048,
+   "share": 0.22,
+   "yearBefore": 1366,
+   "shareBefore": 0.32
+  },
+  {
+   "name": "BYD",
+   "now": 731,
+   "share": 0.15,
+   "yearBefore": 573,
+   "shareBefore": 0.13
+  },
+  {
+   "name": "Jaguar Land Rover",
+   "now": 441,
+   "share": 0.09,
+   "yearBefore": 428,
+   "shareBefore": 0.1
+  },
+  {
+   "name": "Others",
+   "now": 1324,
+   "share": 0.28,
+   "yearBefore": 3089,
+   "shareBefore": 0.72
+  }
+ ],
+ "fuel": [
+  {
+   "name": "Petrol",
+   "now": 43.81,
+   "yearBefore": 48.87
+  },
+  {
+   "name": "CNG or LPG",
+   "now": 22.44,
+   "yearBefore": 20.84
+  },
+  {
+   "name": "Diesel",
+   "now": 16.73,
+   "yearBefore": 18.34
+  },
+  {
+   "name": "Hybrid",
+   "now": 9.7,
+   "yearBefore": 7.82
+  },
+  {
+   "name": "Electric",
+   "now": 7.34,
+   "yearBefore": 4.12
+  }
+ ],
+ "models": [
+  {
+   "name": "Dzire",
+   "maker": "Maruti Suzuki",
+   "now": 20853,
+   "yearBefore": 21082,
+   "sources": [
+    "https://www.autocarindia.com/industry/10-bestselling-cars-in-november-2026-dzire-leads-maruti-takes-top-five-441589",
+    "https://gaadiwale.com/top-10-best-selling-cars-in-nov-2026-dzire-swift-wagon-r-brezza-nexon-scorpio/"
+   ]
+  },
+  {
+   "name": "Swift",
+   "maker": "Maruti Suzuki",
+   "now": 20414,
+   "yearBefore": 19733,
+   "sources": [
+    "https://www.autocarindia.com/industry/10-bestselling-cars-in-november-2026-dzire-leads-maruti-takes-top-five-441589",
+    "https://gaadiwale.com/top-10-best-selling-cars-in-nov-2026-dzire-swift-wagon-r-brezza-nexon-scorpio/"
+   ]
+  },
+  {
+   "name": "Wagon R",
+   "maker": "Maruti Suzuki",
+   "now": 19907,
+   "yearBefore": 14619,
+   "sources": [
+    "https://www.autocarindia.com/industry/10-bestselling-cars-in-november-2026-dzire-leads-maruti-takes-top-five-441589",
+    "https://gaadiwale.com/top-10-best-selling-cars-in-nov-2026-dzire-swift-wagon-r-brezza-nexon-scorpio/"
+   ]
+  },
+  {
+   "name": "Ertiga",
+   "maker": "Maruti Suzuki",
+   "now": 19186,
+   "yearBefore": 16197,
+   "sources": [
+    "https://www.autocarindia.com/industry/10-bestselling-cars-in-november-2026-dzire-leads-maruti-takes-top-five-441589",
+    "https://gaadiwale.com/top-10-best-selling-cars-in-nov-2026-dzire-swift-wagon-r-brezza-nexon-scorpio/"
+   ]
+  },
+  {
+   "name": "Brezza",
+   "maker": "Maruti Suzuki",
+   "now": 18368,
+   "yearBefore": 13947,
+   "sources": [
+    "https://www.autocarindia.com/industry/10-bestselling-cars-in-november-2026-dzire-leads-maruti-takes-top-five-441589",
+    "https://gaadiwale.com/top-10-best-selling-cars-in-nov-2026-dzire-swift-wagon-r-brezza-nexon-scorpio/"
+   ]
+  },
+  {
+   "name": "Nexon",
+   "maker": "Tata",
+   "now": 18320,
+   "yearBefore": 22434,
+   "sources": [
+    "https://www.autocarindia.com/industry/10-bestselling-cars-in-november-2026-dzire-leads-maruti-takes-top-five-441589",
+    "https://gaadiwale.com/top-10-best-selling-cars-in-nov-2026-dzire-swift-wagon-r-brezza-nexon-scorpio/"
+   ]
+  },
+  {
+   "name": "Fronx",
+   "maker": "Maruti Suzuki",
+   "now": 17250,
+   "yearBefore": 15058,
+   "sources": [
+    "https://www.autocarindia.com/industry/10-bestselling-cars-in-november-2026-dzire-leads-maruti-takes-top-five-441589",
+    "https://gaadiwale.com/top-10-best-selling-cars-in-nov-2026-dzire-swift-wagon-r-brezza-nexon-scorpio/"
+   ]
+  },
+  {
+   "name": "Punch",
+   "maker": "Tata",
+   "now": 16864,
+   "yearBefore": 18753,
+   "sources": [
+    "https://www.autocarindia.com/industry/10-bestselling-cars-in-november-2026-dzire-leads-maruti-takes-top-five-441589",
+    "https://gaadiwale.com/top-10-best-selling-cars-in-nov-2026-dzire-swift-wagon-r-brezza-nexon-scorpio/"
+   ]
+  },
+  {
+   "name": "Baleno",
+   "maker": "Maruti Suzuki",
+   "now": 15319,
+   "yearBefore": 13784,
+   "sources": [
+    "https://www.autocarindia.com/industry/10-bestselling-cars-in-november-2026-dzire-leads-maruti-takes-top-five-441589",
+    "https://gaadiwale.com/top-10-best-selling-cars-in-nov-2026-dzire-swift-wagon-r-brezza-nexon-scorpio/"
+   ]
+  },
+  {
+   "name": "Scorpio",
+   "maker": "Mahindra",
+   "now": 14135,
+   "yearBefore": 15616,
+   "sources": [
+    "https://www.autocarindia.com/industry/10-bestselling-cars-in-november-2026-dzire-leads-maruti-takes-top-five-441589",
+    "https://gaadiwale.com/top-10-best-selling-cars-in-nov-2026-dzire-swift-wagon-r-brezza-nexon-scorpio/"
+   ]
+  }
+ ],
+ "corrections": []
+}

@@ -1,0 +1,131 @@
+{
+ "id": "tata-motors-cv",
+ "name": "Tata Motors (commercial vehicles)",
+ "country": "IN",
+ "industry": "Trucks and buses",
+ "about": "It makes trucks, buses and small goods vehicles.",
+ "currency": "₹",
+ "unit": "₹ crore",
+ "checked": "2026-12-27",
+ "source": "Consolidated figures from the annual report of FY 2026. The company was formed on 23 June 2024, so FY 2025 covers about nine months and cannot be compared with FY 2026. Loans include leases; supplier dues include acceptances.",
+ "years": [
+  2025,
+  2026
+ ],
+ "figures": {
+  "sales": [
+   58217.0,
+   83855.0
+  ],
+  "profit": [
+   3195.0,
+   3030.0
+  ],
+  "oneTime": [
+   null,
+   null
+  ],
+  "pbt": [
+   4088.0,
+   4663.0
+  ],
+  "interest": [
+   1079.0,
+   874.0
+  ],
+  "depreciation": [
+   1690.0,
+   1945.0
+  ],
+  "operatingCash": [
+   8547.0,
+   14981.0
+  ],
+  "capex": [
+   1663.0,
+   2248.0
+  ],
+  "financingCash": [
+   -7970.0,
+   -5223.0
+  ],
+  "dividends": [
+   0.0,
+   0.0
+  ],
+  "totalAssets": [
+   46851.0,
+   52309.0
+  ],
+  "shareCapital": [
+   736.0,
+   736.0
+  ],
+  "reserves": [
+   9797.0,
+   11998.0
+  ],
+  "borrowings": [
+   9925.0,
+   5615.0
+  ],
+  "payables": [
+   14376.0,
+   15704.0
+  ],
+  "currentLiabilities": [
+   25671.0,
+   30603.0
+  ],
+  "fixedAssets": [
+   13664.0,
+   13962.0
+  ],
+  "workInProgress": [
+   1875.0,
+   2026.0
+  ],
+  "goodwill": [
+   0.0,
+   0.0
+  ],
+  "receivables": [
+   3064.0,
+   2721.0
+  ],
+  "inventory": [
+   4625.0,
+   5448.0
+  ],
+  "investments": [
+   5282.0,
+   13283.0
+  ],
+  "cash": [
+   2266.0,
+   7776.0
+  ],
+  "currentAssets": [
+   23969.0,
+   23208.0
+  ]
+ },
+ "events": [
+  {
+   "year": 2025,
+   "text": "Covers only 23 June 2024 to 31 March 2025, not a full year.",
+   "row": "sales"
+  },
+  {
+   "year": 2026,
+   "text": "Shares it holds in other companies lost ₹2,418 crore in value.",
+   "page": 267,
+   "row": "profit"
+  },
+  {
+   "year": 2026,
+   "text": "The company plans to buy the Italian truck maker Iveco.",
+   "page": 9
+  }
+ ]
+}

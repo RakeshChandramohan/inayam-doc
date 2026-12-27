@@ -1,0 +1,213 @@
+{
+ "id": "tata-steel",
+ "name": "Tata Steel",
+ "country": "IN",
+ "industry": "Steel",
+ "about": "It makes steel in India, the Netherlands, the UK and Thailand.",
+ "currency": "₹",
+ "unit": "₹ crore",
+ "checked": "2026-12-27",
+ "source": "Consolidated figures from the annual reports of FY 2023 to FY 2026. Loans include leases.",
+ "years": [
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "figures": {
+  "sales": [
+   243959.17,
+   243352.69,
+   229170.78,
+   218542.51,
+   232139.94
+  ],
+  "profit": [
+   40153.93,
+   8760.4,
+   -4437.44,
+   3420.51,
+   10793.87
+  ],
+  "oneTime": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "pbt": [
+   50226.87,
+   18235.12,
+   -1147.04,
+   8412.87,
+   15968.69
+  ],
+  "interest": [
+   5462.2,
+   6298.7,
+   7507.57,
+   7340.95,
+   7167.06
+  ],
+  "depreciation": [
+   9100.87,
+   9335.2,
+   9882.16,
+   10421.33,
+   11954.51
+  ],
+  "operatingCash": [
+   44380.99,
+   21683.08,
+   20300.67,
+   23137.58,
+   35064.46
+  ],
+  "capex": [
+   10522.2,
+   14142.49,
+   18206.6,
+   15670.52,
+   14559.05
+  ],
+  "financingCash": [
+   -23401.09,
+   -6980.69,
+   -11096.99,
+   -7002.44,
+   -21387.12
+  ],
+  "dividends": [
+   3004.16,
+   6227.15,
+   4409.79,
+   4489.87,
+   4489.87
+  ],
+  "totalAssets": [
+   285445.6,
+   288021.74,
+   273423.5,
+   279394.8,
+   301254.11
+  ],
+  "shareCapital": [
+   1221.21,
+   1221.24,
+   1247.44,
+   1247.44,
+   1247.44
+  ],
+  "reserves": [
+   113221.83,
+   101860.86,
+   90788.32,
+   89922.19,
+   100920.21
+  ],
+  "borrowings": [
+   75561.35,
+   84893.05,
+   87082.12,
+   94801.05,
+   92381.68
+  ],
+  "payables": [
+   36764.87,
+   37832.54,
+   30227.64,
+   29314.38,
+   34810.14
+  ],
+  "currentLiabilities": [
+   90396.89,
+   97295.13,
+   98403.48,
+   86093.55,
+   96917.64
+  ],
+  "fixedAssets": [
+   128976.63,
+   141019.81,
+   143069.08,
+   144955.53,
+   172374.33
+  ],
+  "workInProgress": [
+   22045.55,
+   31213.02,
+   34355.53,
+   41622.35,
+   28496.71
+  ],
+  "goodwill": [
+   4311.2,
+   5601.65,
+   5745.3,
+   5958.53,
+   7533.8
+  ],
+  "receivables": [
+   12246.43,
+   8257.24,
+   6263.53,
+   5260.06,
+   4916.89
+  ],
+  "inventory": [
+   48824.39,
+   54415.33,
+   49157.51,
+   44589.94,
+   47249.22
+  ],
+  "investments": [
+   13139.85,
+   8410.31,
+   6257.57,
+   6194.11,
+   7088.85
+  ],
+  "cash": [
+   15898.93,
+   13357.26,
+   8677.72,
+   11646.98,
+   10057.53
+  ],
+  "currentAssets": [
+   92256.07,
+   86606.14,
+   70503.59,
+   68391.54,
+   72265.11
+  ]
+ },
+ "events": [
+  {
+   "year": 2023,
+   "text": "Tata Steel bought 93.71% of Neelachal Ispat Nigam for ₹12,100 crore.",
+   "row": "fixedAssets"
+  },
+  {
+   "year": 2024,
+   "text": "One-time costs of ₹7,814.08 crore turned the year into a loss.",
+   "row": "profit"
+  },
+  {
+   "year": 2025,
+   "text": "Both blast furnaces at Port Talbot in the UK were closed."
+  },
+  {
+   "year": 2025,
+   "text": "India's largest blast furnace started at the Kalinganagar plant.",
+   "row": "fixedAssets"
+  },
+  {
+   "year": 2026,
+   "text": "Tata Steel bought another 49.99% of Tata BlueScope Steel for ₹1,099.97 crore."
+  }
+ ]
+}

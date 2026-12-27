@@ -1,0 +1,216 @@
+{
+ "id": "itc",
+ "name": "ITC",
+ "country": "IN",
+ "industry": "Cigarettes, foods and paper",
+ "about": "It sells cigarettes, packaged foods, paper and farm products.",
+ "currency": "₹",
+ "unit": "₹ crore",
+ "checked": "2026-12-27",
+ "source": "Consolidated figures from the annual reports of FY 2023 to FY 2026. Sales include excise duty. From FY 2024 sales, profit before tax, interest and depreciation leave out the hotels business; profit and cash flow still include it until 31 December 2024. Loans include leases.",
+ "years": [
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "figures": {
+  "sales": [
+   65204.96,
+   76518.21,
+   73891.43,
+   81612.78,
+   89913.33
+  ],
+  "profit": [
+   15242.66,
+   19191.66,
+   20458.78,
+   34746.63,
+   20689.47
+  ],
+  "oneTime": [
+   0.0,
+   null,
+   null,
+   null,
+   null
+  ],
+  "pbt": [
+   20740.47,
+   25915.12,
+   26400.28,
+   26926.94,
+   28033.39
+  ],
+  "interest": [
+   39.36,
+   43.2,
+   39.11,
+   45.06,
+   85.17
+  ],
+  "depreciation": [
+   1732.41,
+   1809.01,
+   1518.05,
+   1646.32,
+   1710.53
+  ],
+  "operatingCash": [
+   15775.51,
+   18877.55,
+   17178.86,
+   17627.04,
+   18464.31
+  ],
+  "capex": [
+   2141.64,
+   2742.99,
+   3562.53,
+   2278.7,
+   2182.89
+  ],
+  "financingCash": [
+   -13580.5,
+   -13006.03,
+   -18550.96,
+   -17037.4,
+   -16147.12
+  ],
+  "dividends": [
+   13547.07,
+   15150.44,
+   19606.06,
+   17496.65,
+   17967.58
+  ],
+  "totalAssets": [
+   77259.55,
+   85882.98,
+   91826.16,
+   88090.68,
+   93792.38
+  ],
+  "shareCapital": [
+   1232.33,
+   1242.8,
+   1248.47,
+   1251.41,
+   1252.95
+  ],
+  "reserves": [
+   61223.24,
+   67912.46,
+   73258.53,
+   68778.64,
+   71254.35
+  ],
+  "borrowings": [
+   249.44,
+   306.04,
+   303.43,
+   284.54,
+   2399.06
+  ],
+  "payables": [
+   4417.26,
+   4658.99,
+   4797.83,
+   4807.3,
+   5639.55
+  ],
+  "currentLiabilities": [
+   12163.71,
+   13739.41,
+   13690.4,
+   14334.11,
+   16687.27
+  ],
+  "fixedAssets": [
+   23451.86,
+   25071.54,
+   27040.49,
+   21057.92,
+   21449.24
+  ],
+  "workInProgress": [
+   3225.54,
+   3003.3,
+   2860.78,
+   1090.91,
+   1601.88
+  ],
+  "goodwill": [
+   779.73,
+   779.73,
+   779.73,
+   896.93,
+   993.29
+  ],
+  "receivables": [
+   2461.9,
+   2956.17,
+   4025.82,
+   4719.67,
+   3922.86
+  ],
+  "inventory": [
+   10864.15,
+   11771.16,
+   14152.88,
+   15637.56,
+   18622.96
+  ],
+  "investments": [
+   24841.01,
+   29415.02,
+   31114.02,
+   34719.82,
+   38128.43
+  ],
+  "cash": [
+   4654.42,
+   4880.19,
+   7217.68,
+   4012.36,
+   3008.79
+  ],
+  "currentAssets": [
+   34232.45,
+   39670.89,
+   41065.54,
+   43893.28,
+   50708.41
+  ]
+ },
+ "events": [
+  {
+   "year": 2023,
+   "text": "Insurance paid part of the claim for tobacco stocks destroyed by fire.",
+   "page": 188
+  },
+  {
+   "year": 2024,
+   "text": "From this year, sales leave out hotels, so growth looks lower.",
+   "row": "sales"
+  },
+  {
+   "year": 2025,
+   "text": "Hotels became a separate company on 1 January 2025; one-time gain ₹15,128.81 crore.",
+   "page": 294,
+   "row": "profit"
+  },
+  {
+   "year": 2026,
+   "text": "New labour laws added a one-time staff cost of ₹379.78 crore.",
+   "page": 276
+  },
+  {
+   "year": 2026,
+   "text": "ITC has agreed to buy Century Pulp and Paper for up to ₹3,500 crore.",
+   "page": 279
+  }
+ ]
+}

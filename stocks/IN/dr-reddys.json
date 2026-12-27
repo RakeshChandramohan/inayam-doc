@@ -1,0 +1,240 @@
+{
+ "id": "dr-reddys",
+ "name": "Dr. Reddy's Laboratories",
+ "country": "IN",
+ "industry": "Pharmaceuticals",
+ "about": "It makes and sells medicines and the active ingredients used in them.",
+ "currency": "₹",
+ "unit": "₹ crore",
+ "checked": "2026-12-27",
+ "source": "Consolidated IFRS figures from Form 20-F of FY 2023 to FY 2026. Loans include leases. Event pages are the printed pages of that year's Form 20-F.",
+ "years": [
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "figures": {
+  "sales": [
+   21439.1,
+   24587.9,
+   27916.4,
+   32553.5,
+   33593.3
+  ],
+  "profit": [
+   2356.8,
+   4506.7,
+   5568.4,
+   5654.4,
+   4285
+  ],
+  "oneTime": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "pbt": [
+   3229.8,
+   6036.7,
+   7187,
+   7678.4,
+   5481.7
+  ],
+  "interest": [
+   95.8,
+   142.8,
+   171.1,
+   282.9,
+   373.8
+  ],
+  "depreciation": [
+   1182.4,
+   1263.6,
+   1484.1,
+   1705.8,
+   2060.5
+  ],
+  "operatingCash": [
+   2810.8,
+   5887.5,
+   4543.3,
+   4642.8,
+   5675.5
+  ],
+  "capex": [
+   1904.9,
+   1886.6,
+   2743.5,
+   3439.8,
+   3842.5
+  ],
+  "financingCash": [
+   -242.2,
+   -2686.1,
+   -376.3,
+   1891.1,
+   829
+  ],
+  "dividends": [
+   414.6,
+   497.9,
+   664.8,
+   666.2,
+   665.9
+  ],
+  "totalAssets": [
+   29282.7,
+   32185.4,
+   38751.8,
+   49298.9,
+   57934.6
+  ],
+  "shareCapital": [
+   83.2,
+   83.3,
+   83.4,
+   83.4,
+   83.5
+  ],
+  "reserves": [
+   18969.5,
+   23015.8,
+   27971.6,
+   33255.4,
+   37622.8
+  ],
+  "borrowings": [
+   3384.5,
+   1347.2,
+   2002,
+   4676.6,
+   7734.1
+  ],
+  "payables": [
+   1597.1,
+   1785.7,
+   2154.7,
+   2005.3,
+   2236.2
+  ],
+  "currentLiabilities": [
+   9401.5,
+   8584.5,
+   9603.9,
+   13039.2,
+   16756.6
+  ],
+  "fixedAssets": [
+   7589.8,
+   8669.2,
+   9869.2,
+   16906.5,
+   20572.4
+  ],
+  "workInProgress": [
+   1351.7,
+   1061.9,
+   1514.5,
+   2549.9,
+   1526.5
+  ],
+  "goodwill": [
+   441.8,
+   424.5,
+   425.3,
+   1181,
+   1289.3
+  ],
+  "receivables": [
+   6681.8,
+   7248.5,
+   8029.8,
+   9042,
+   10121.9
+  ],
+  "inventory": [
+   5088.4,
+   4867,
+   6355.2,
+   7108.5,
+   7653.1
+  ],
+  "investments": [
+   3749.9,
+   6138,
+   7961.8,
+   5845.6,
+   8881.4
+  ],
+  "cash": [
+   1485.2,
+   577.9,
+   710.7,
+   1465.4,
+   1536.8
+  ],
+  "currentAssets": [
+   18185.6,
+   20425.3,
+   24804.9,
+   25011.2,
+   30197.5
+  ]
+ },
+ "events": [
+  {
+   "year": 2022,
+   "text": "Rights to the cancer drug E7777 were sold to Citius for ₹295.1 crore upfront.",
+   "page": 169
+  },
+  {
+   "year": 2022,
+   "text": "The Shreveport business in the US was written down by ₹305.1 crore.",
+   "page": 155
+  },
+  {
+   "year": 2023,
+   "text": "Dr. Reddy's bought the heart medicine brand Cidmus in India for ₹463.3 crore.",
+   "page": 160,
+   "row": "fixedAssets"
+  },
+  {
+   "year": 2023,
+   "text": "The development centre in Leiden, Netherlands, was sold at a ₹99.1 crore loss.",
+   "page": 169
+  },
+  {
+   "year": 2024,
+   "text": "Dr. Reddy's bought Mayne Pharma's US generic medicines portfolio for US$93 million, net.",
+   "page": 152,
+   "row": "fixedAssets"
+  },
+  {
+   "year": 2025,
+   "text": "Nestlé India took a 49% stake in Dr. Reddy's nutrition subsidiary.",
+   "page": 199
+  },
+  {
+   "year": 2025,
+   "text": "Dr. Reddy's bought Haleon's nicotine replacement business, paying ₹5,140.7 crore upfront.",
+   "page": 200,
+   "row": "fixedAssets"
+  },
+  {
+   "year": 2026,
+   "text": "Dr. Reddy's bought the Stugeron brand for ₹446.4 crore.",
+   "page": 151,
+   "row": "fixedAssets"
+  },
+  {
+   "year": 2026,
+   "text": "Some CAR-T therapy research was stopped, with a ₹88.5 crore loss on assets.",
+   "page": 146,
+   "row": "fixedAssets"
+  }
+ ]
+}

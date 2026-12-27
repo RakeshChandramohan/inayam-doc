@@ -1,0 +1,200 @@
+{
+ "id": "natco-pharma",
+ "name": "Natco Pharma",
+ "country": "IN",
+ "industry": "Medicines",
+ "about": "It makes medicines, many of them for cancer, and sells them in India and abroad.",
+ "currency": "₹",
+ "unit": "₹ crore",
+ "checked": "2026-12-27",
+ "source": "Consolidated figures from the annual reports of FY 2023 to FY 2026, changed from ₹ million to ₹ crore. Loans include leases.",
+ "years": [
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "figures": {
+  "sales": [
+   1944.8,
+   2707.1,
+   3998.8,
+   4429.5,
+   4078.3
+  ],
+  "profit": [
+   170.0,
+   715.3,
+   1388.3,
+   1885.4,
+   1418.5
+  ],
+  "oneTime": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pbt": [
+   202.2,
+   861.9,
+   1673.5,
+   2291.4,
+   1490.8
+  ],
+  "interest": [
+   17.7,
+   14.5,
+   19.2,
+   23.9,
+   36.7
+  ],
+  "depreciation": [
+   142.6,
+   163.8,
+   186.8,
+   235.2,
+   206.6
+  ],
+  "operatingCash": [
+   46.5,
+   849.1,
+   1211.6,
+   1696.8,
+   1768.3
+  ],
+  "capex": [
+   242.7,
+   205.6,
+   358.7,
+   511.6,
+   391.1
+  ],
+  "financingCash": [
+   34.8,
+   -363.0,
+   -246.9,
+   -210.7,
+   297.5
+  ],
+  "dividends": [
+   82.2,
+   100.4,
+   170.8,
+   107.8,
+   90.2
+  ],
+  "totalAssets": [
+   5109.1,
+   5657.4,
+   6906.3,
+   8630.8,
+   11073.7
+  ],
+  "shareCapital": [
+   36.5,
+   36.5,
+   35.8,
+   35.8,
+   35.8
+  ],
+  "reserves": [
+   4227.1,
+   4837.3,
+   5817.3,
+   7571.2,
+   9185.3
+  ],
+  "borrowings": [
+   415.5,
+   166.7,
+   371.2,
+   279.4,
+   713.9
+  ],
+  "payables": [
+   161.8,
+   263.8,
+   235.5,
+   274.9,
+   409.3
+  ],
+  "currentLiabilities": [
+   710.4,
+   683.1,
+   972.8,
+   943.5,
+   1680.9
+  ],
+  "fixedAssets": [
+   2261.1,
+   2371.7,
+   2434.8,
+   2640.6,
+   2739.7
+  ],
+  "workInProgress": [
+   129.5,
+   64.3,
+   137.3,
+   225.4,
+   293.7
+  ],
+  "goodwill": [
+   50.7,
+   55.2,
+   56.0,
+   57.4,
+   63.0
+  ],
+  "receivables": [
+   620.6,
+   856.1,
+   1188.9,
+   1246.6,
+   881.2
+  ],
+  "inventory": [
+   762.0,
+   742.9,
+   700.5,
+   765.8,
+   908.5
+  ],
+  "investments": [
+   308.1,
+   392.3,
+   539.4,
+   473.6,
+   3127.1
+  ],
+  "cash": [
+   206.1,
+   546.3,
+   952.9,
+   2176.0,
+   1550.9
+  ],
+  "currentAssets": [
+   2486.7,
+   3000.3,
+   4023.5,
+   5270.0,
+   5052.3
+  ]
+ },
+ "events": [
+  {
+   "year": 2024,
+   "text": "Natco bought back its own shares for ₹253.7 crore, including costs and taxes.",
+   "page": 266
+  },
+  {
+   "year": 2026,
+   "text": "Natco bought 35.75% of the South African medicine company Adcock Ingram.",
+   "row": "investments"
+  }
+ ]
+}

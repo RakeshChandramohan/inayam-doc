@@ -30,3 +30,11 @@ Leave these two out when nothing applies. The text is shown on the page.
 `details` is shown as "About the company". What is not known is `null` or left out, and is not shown. `sector` is the "Industry" of NSE's list of index companies. `size.class` is `large`, `mid` or `small` from the half-yearly AMFI list (January and July), with `asOf` and `source`. `employees.note` says who is counted.
 
 `"perShare": { "year": 2026, "eps": 16.52, "dividend": 14.5, "shares": 1252.95 }` is for the price box: basic earnings per share, all dividends for the year, and the shares at the year end in the unit of the figures (crore). Only the newest year. Update it once a year with the annual report.
+
+## What makes the checks honest
+
+The rules are the same for every company. What is special about one company stands in its file, never in the code of the website. All three parts may be left out.
+
+- `"stakes": [0, 0, 0, 0, 2275.7]`: the part of `investments` in associates and joint ventures ("accounted for using the equity method"), one value for each year. It is shown apart from cash. `null` when it is not known.
+- `"notes": [{ "year": 2026, "checks": ["growth"], "text": "…", "page": 298 }]`: the company itself says that figures are not strictly comparable. The text stands beside the named checks, which are then never "Good".
+- `"after": [{ "date": "2026-07", "text": "…", "page": 7 }]`: what happened after the newest year end. It changes no check. Move it to `events` when the figures of that year are added.

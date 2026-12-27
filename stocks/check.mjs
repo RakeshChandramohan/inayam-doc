@@ -9,6 +9,7 @@ const here = dirname(fileURLToPath(import.meta.url));
 const ROWS = ['sales', 'profit', 'oneTime', 'pbt', 'interest', 'depreciation', 'operatingCash', 'capex', 'financingCash', 'dividends', 'totalAssets', 'shareCapital', 'reserves', 'borrowings', 'payables', 'currentLiabilities', 'fixedAssets', 'workInProgress', 'goodwill', 'receivables', 'inventory', 'investments', 'cash', 'currentAssets'];
 const OWNS = ['cash', 'investments', 'receivables', 'inventory', 'fixedAssets', 'workInProgress', 'goodwill'];
 const TICKER = /^[A-Z0-9][A-Z0-9-]*$/;
+const CHECKS = ['profit-held', 'cash-vs-profit', 'free-cash', 'who-pays', 'profit-jumps', 'dividends', 'growth', 'debt', 'interest', 'net-debt', 'current', 'receivables', 'inventory', 'goodwill', 'building', 'roe', 'roce'];
 const PAID = ['shareCapital', 'reserves', 'borrowings', 'payables'];
 
 const isPart = v => !!v && typeof v === 'object' && !Array.isArray(v), noText = v => v !== undefined && v !== null && !(typeof v === 'string' && v.trim()), noNumber = v => v !== null && !Number.isFinite(v);
@@ -51,6 +52,10 @@ function faults(c, country, ticker) {
     if (c.perShare !== undefined && !(isPart(c.perShare) && Number.isInteger(c.perShare.year) && ![c.perShare.eps, c.perShare.dividend, c.perShare.shares].some(noNumber) && (c.perShare.shares === null || c.perShare.shares > 0))) found.push('perShare needs a year, and a number or null for eps, dividend and shares.');
     if (c.breaks !== undefined && !(Array.isArray(c.breaks) && c.breaks.every(b => mark(b) && (b.rows === undefined || (Array.isArray(b.rows) && b.rows.length && b.rows.every(r => ROWS.includes(r))))))) found.push('breaks need one of the years, a text, and known rows if they are given.');
     if (c.unusual !== undefined && !(Array.isArray(c.unusual) && c.unusual.every(mark))) found.push('unusual needs one of the years and a text.');
+    const page = p => p === undefined || Number.isInteger(p), newest = c.years[c.years.length - 1];
+    if (c.stakes !== undefined && !(Array.isArray(c.stakes) && c.stakes.length === c.years.length && c.stakes.every((v, i) => v === null || (Number.isFinite(v) && v >= 0 && v <= (c.figures.investments?.[i] ?? 0) + 1e-9)))) found.push('stakes need a number or null for each year, not above the investments.');
+    if (c.notes !== undefined && !(Array.isArray(c.notes) && c.notes.every(n => mark(n) && page(n.page) && Array.isArray(n.checks) && n.checks.length && n.checks.every(id => CHECKS.includes(id))))) found.push(`notes need one of the years, a text and known checks: ${CHECKS.join(', ')}.`);
+    if (c.after !== undefined && !(Array.isArray(c.after) && c.after.every(a => isPart(a) && /^\d{4}-(0[1-9]|1[0-2])$/.test(a.date ?? '') && a.date >= `${newest}-${country === 'IN' ? '04' : '01'}` && typeof a.text === 'string' && a.text.trim() && page(a.page)))) found.push('after needs a month behind the newest year end, such as 2026-07, and a text.');
     c.years.forEach((year, i) => {
         const total = c.figures.totalAssets?.[i] ?? null, sum = keys => keys.reduce((n, key) => n + (c.figures[key]?.[i] ?? 0), 0);
         if (total === null) return;

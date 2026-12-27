@@ -218,6 +218,13 @@
   "dividend": 14.5,
   "shares": 1252.95
  },
+ "stakes": [
+  269.24,
+  337.59,
+  549.73,
+  4711.78,
+  5288.24
+ ],
  "events": [
   {
    "year": 2023,
@@ -231,7 +238,7 @@
   },
   {
    "year": 2025,
-   "text": "Hotels became a separate company on 1 January 2025; one-time gain ₹15,128.81 crore.",
+   "text": "Hotels became a separate company on 1 January 2025; one-time gain ₹15,128.81 crore before tax.",
    "page": 294,
    "row": "profit"
   },
@@ -285,7 +292,25 @@
  "unusual": [
   {
    "year": 2025,
-   "text": "Profit of FY 2025 holds a one-time gain of ₹15,128.81 crore from separating the hotels."
+   "text": "Profit of FY 2025 holds a one-time gain of ₹15,128.81 crore before tax from separating the hotels."
+  }
+ ],
+ "notes": [
+  {
+   "year": 2026,
+   "checks": [
+    "growth"
+   ],
+   "text": "ITC says that sales of FY 2026 are not strictly comparable, because excise duty on cigarettes rose sharply on 1 February 2026. By our calculation, sales without this duty rose by about 8% in FY 2026, not 10%.",
+   "page": 298
+  },
+  {
+   "year": 2026,
+   "checks": [
+    "inventory"
+   ],
+   "text": "ITC says that the higher excise duty is also in the value of its stock, so the years are not strictly comparable.",
+   "page": 298
   }
  ]
 }

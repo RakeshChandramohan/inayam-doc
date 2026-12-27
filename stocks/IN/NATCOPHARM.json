@@ -215,6 +215,13 @@
   "dividend": 5,
   "shares": 17.911
  },
+ "stakes": [
+  0,
+  0,
+  0,
+  0,
+  2275.7
+ ],
  "events": [
   {
    "year": 2024,
@@ -225,6 +232,19 @@
    "year": 2026,
    "text": "Natco bought 35.75% of the South African medicine company Adcock Ingram.",
    "row": "investments"
+  },
+  {
+   "year": 2026,
+   "text": "Exports fell after the exclusivity for the cancer medicine lenalidomide ended.",
+   "row": "sales",
+   "page": 14
+  }
+ ],
+ "after": [
+  {
+   "date": "2026-07",
+   "text": "Natco raised its stake in Adcock Ingram from 35.75% to 49%, for about 1.8 billion South African rand.",
+   "page": 7
   }
  ]
 }

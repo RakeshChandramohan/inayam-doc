@@ -140,6 +140,10 @@
   "dividend": 1,
   "shares": 208.3
  },
+ "stakes": [
+  117.04,
+  126.13
+ ],
  "events": [
   {
    "year": 2025,

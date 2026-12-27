@@ -1,0 +1,50 @@
+{
+  "id": "sample-stores",
+  "name": "Sample Stores",
+  "country": "US",
+  "industry": "Food and home stores",
+  "about": "Runs 210 stores.",
+  "currency": "$",
+  "unit": "$ million",
+  "checked": "2026-12-27",
+  "invented": true,
+  "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "figures": {
+    "sales": [5450,5700,5900,6050,6200],
+    "profit": [131,125,112,103,99],
+    "oneTime": [0,0,0,0,0],
+    "pbt": [175,167,149,137,132],
+    "interest": [43,47,53,58,61],
+    "depreciation": [143,148,154,158,160],
+    "operatingCash": [270,269,241,218,211],
+    "capex": [160,190,210,170,150],
+    "financingCash": [-20,30,60,30,10],
+    "dividends": [40,40,40,40,40],
+    "totalAssets": [2356,2547,2748,2903,3033],
+    "shareCapital": [20,20,20,20,20],
+    "reserves": [831,916,988,1051,1110],
+    "borrowings": [720,790,890,960,1010],
+    "payables": [567,593,614,630,645],
+    "currentLiabilities": [1001,1058,1117,1160,1196],
+    "fixedAssets": [1067,1109,1165,1177,1167],
+    "workInProgress": [0,0,0,0,0],
+    "goodwill": [0,0,0,0,0],
+    "receivables": [60,62,65,66,68],
+    "inventory": [493,531,582,646,713],
+    "investments": [0,0,0,0,0],
+    "cash": [736,845,936,1014,1085],
+    "currentAssets": [1289,1438,1583,1726,1866]
+  },
+  "events": [
+    {"year": 2023,"text": "Opened 14 new stores","page": 12,"row": "capex"
+    },
+    {"year": 2025,"text": "Closed 9 stores","page": 13,"row": "fixedAssets"
+    }
+  ]
+}

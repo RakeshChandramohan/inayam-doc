@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "companies": [
+    {"id":"sample-cement","country":"IN"},
+    {"id":"sample-foods","country":"IN"},
+    {"id":"sample-paints","country":"IN"},
+    {"id":"sample-textiles","country":"IN"},
+    {"id":"sample-tools","country":"IN"},
+    {"id":"sample-travels","country":"IN"},
+    {"id":"sample-devices","country":"US"},
+    {"id":"sample-stores","country":"US"}
+  ]
+}

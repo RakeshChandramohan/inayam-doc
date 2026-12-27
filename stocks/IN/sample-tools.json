@@ -1,0 +1,50 @@
+{
+  "id": "sample-tools",
+  "name": "Sample Tools",
+  "country": "IN",
+  "industry": "Hand and power tools",
+  "about": "Makes tools for workshops and homes.",
+  "currency": "₹",
+  "unit": "₹ crore",
+  "checked": "2026-12-27",
+  "invented": true,
+  "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "figures": {
+    "sales": [450,480,515,560,610],
+    "profit": [40,43,46,50,55],
+    "oneTime": [0,0,0,0,0],
+    "pbt": [53,57,61,67,73],
+    "interest": [22,21,18,16,14],
+    "depreciation": [22,22,22,22,22],
+    "operatingCash": [55,62,59,65,67],
+    "capex": [24,25,26,28,30],
+    "financingCash": [-23,-24,-35,-36,-42],
+    "dividends": [8,9,10,11,12],
+    "totalAssets": [510,534,551,572,593],
+    "shareCapital": [20,20,20,20,20],
+    "reserves": [172,206,242,281,324],
+    "borrowings": [245,230,205,180,150],
+    "payables": [55,59,63,69,75],
+    "currentLiabilities": [147,147,146,145,144],
+    "fixedAssets": [302,305,309,315,323],
+    "workInProgress": [0,0,0,0,0],
+    "goodwill": [0,0,0,0,0],
+    "receivables": [62,64,71,75,82],
+    "inventory": [99,105,113,123,134],
+    "investments": [0,0,0,0,0],
+    "cash": [47,60,58,59,54],
+    "currentAssets": [208,229,242,257,270]
+  },
+  "events": [
+    {"year": 2024,"text": "Started to pay back a large loan early","page": 40,"row": "borrowings"
+    },
+    {"year": 2026,"text": "Second loan paid back","page": 42,"row": "borrowings"
+    }
+  ]
+}

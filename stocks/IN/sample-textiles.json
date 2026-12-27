@@ -1,0 +1,50 @@
+{
+  "id": "sample-textiles",
+  "name": "Sample Textiles",
+  "country": "IN",
+  "industry": "Cotton cloth",
+  "about": "Weaves and dyes cotton cloth for clothing makers.",
+  "currency": "₹",
+  "unit": "₹ crore",
+  "checked": "2026-12-27",
+  "invented": true,
+  "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "figures": {
+    "sales": [690,670,640,630,610],
+    "profit": [60,55,49,46,40],
+    "oneTime": [0,0,0,0,0],
+    "pbt": [80,73,65,61,53],
+    "interest": [7,7,8,9,9],
+    "depreciation": [35,35,35,35,35],
+    "operatingCash": [91,82,73,62,60],
+    "capex": [28,26,40,38,20],
+    "financingCash": [-20,-22,-8,-13,-15],
+    "dividends": [20,20,20,18,15],
+    "totalAssets": [654,684,721,752,774],
+    "shareCapital": [20,20,20,20,20],
+    "reserves": [460,495,524,552,577],
+    "borrowings": [80,78,90,95,95],
+    "payables": [66,64,61,60,58],
+    "currentLiabilities": [118,114,114,113,110],
+    "fixedAssets": [253,244,249,252,237],
+    "workInProgress": [0,0,0,0,0],
+    "goodwill": [0,0,0,0,0],
+    "receivables": [87,88,91,97,100],
+    "inventory": [136,140,144,155,164],
+    "investments": [40,40,40,40,40],
+    "cash": [138,172,197,208,233],
+    "currentAssets": [361,400,432,460,497]
+  },
+  "events": [
+    {"year": 2024,"text": "Built a new dyeing unit","page": 18,"row": "capex"
+    },
+    {"year": 2025,"text": "Lost a large export customer","page": 11,"row": "sales"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "sample-travels",
+  "name": "Sample Travels",
+  "country": "IN",
+  "industry": "Buses and tours",
+  "about": "Runs long-distance buses and package tours.",
+  "currency": "₹",
+  "unit": "₹ crore",
+  "checked": "2026-12-27",
+  "invented": true,
+  "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "figures": {
+    "sales": [170,190,290,380,460],
+    "profit": [7,9,17,25,31],
+    "oneTime": [0,0,0,0,0],
+    "pbt": [9,12,23,33,41],
+    "interest": [10,14,22,26,29],
+    "depreciation": [27,30,38,48,55],
+    "operatingCash": [32,42,62,80,92],
+    "capex": [20,60,110,90,80],
+    "financingCash": [10,35,78,42,26],
+    "dividends": [0,0,2,3,4],
+    "totalAssets": [238,285,392,469,536],
+    "shareCapital": [20,20,20,20,20],
+    "reserves": [97,106,121,143,170],
+    "borrowings": [100,135,215,260,290],
+    "payables": [14,16,24,31,38],
+    "currentLiabilities": [51,64,100,124,143],
+    "fixedAssets": [143,173,245,287,312],
+    "workInProgress": [0,0,0,0,0],
+    "goodwill": [18,18,18,18,18],
+    "receivables": [6,6,10,12,15],
+    "inventory": [2,2,3,4,5],
+    "investments": [0,0,0,0,0],
+    "cash": [69,86,116,148,186],
+    "currentAssets": [77,94,129,164,206]
+  },
+  "events": [
+    {"year": 2023,"text": "Ordered 80 new buses","page": 14,"row": "capex"
+    },
+    {"year": 2024,"text": "Bought a tour company","page": 22,"row": "borrowings"
+    },
+    {"year": 2026,"text": "Opened bookings in three new states","page": 10,"row": "sales"
+    }
+  ]
+}

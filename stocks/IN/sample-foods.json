@@ -1,0 +1,54 @@
+{
+  "id": "sample-foods",
+  "name": "Sample Foods",
+  "country": "IN",
+  "industry": "Snacks and packed food",
+  "about": "Makes snacks and sells them to shops.",
+  "currency": "₹",
+  "unit": "₹ crore",
+  "checked": "2026-12-27",
+  "invented": true,
+  "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "figures": {
+    "sales": [400,460,540,640,780],
+    "profit": [32,38,45,54,76],
+    "oneTime": [0,0,0,0,0],
+    "pbt": [43,51,60,72,101],
+    "interest": [5,5,6,7,11],
+    "depreciation": [8,9,10,11,12],
+    "operatingCash": [34,37,41,44,36],
+    "capex": [12,14,15,20,24],
+    "financingCash": [-15,-14,-16,-12,10],
+    "dividends": [8,9,10,12,14],
+    "totalAssets": [298,326,366,427,538],
+    "shareCapital": [20,20,20,20,20],
+    "reserves": [150,179,214,256,318],
+    "borrowings": [50,52,55,64,98],
+    "payables": [52,50,52,60,72],
+    "currentLiabilities": [80,80,84,100,150],
+    "fixedAssets": [146,150,154,161,169],
+    "workInProgress": [4,5,6,8,12],
+    "goodwill": [10,10,10,10,10],
+    "receivables": [44,52,66,92,150],
+    "inventory": [50,56,66,80,98],
+    "investments": [10,15,23,35,49],
+    "cash": [16,20,22,22,30],
+    "currentAssets": [120,138,165,205,290]
+  },
+  "events": [
+    {"year": 2023,"text": "New packing line","page": 9,"row": "capex"
+    },
+    {"year": 2024,"text": "New chief financial officer","page": 31
+    },
+    {"year": 2025,"text": "First contracts with large shop chains","page": 12,"row": "receivables"
+    },
+    {"year": 2026,"text": "New bank loan of 34","page": 88,"row": "borrowings"
+    }
+  ]
+}

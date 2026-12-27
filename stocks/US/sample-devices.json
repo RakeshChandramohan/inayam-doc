@@ -1,0 +1,50 @@
+{
+  "id": "sample-devices",
+  "name": "Sample Devices",
+  "country": "US",
+  "industry": "Home electronics",
+  "about": "Designs small devices for the home.",
+  "currency": "$",
+  "unit": "$ million",
+  "checked": "2026-12-27",
+  "invented": true,
+  "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "figures": {
+    "sales": [2300,2550,2800,3050,3400],
+    "profit": [253,293,336,366,422],
+    "oneTime": [0,0,0,0,0],
+    "pbt": [337,391,448,488,563],
+    "interest": [20,19,18,16,15],
+    "depreciation": [82,86,90,96,100],
+    "operatingCash": [329,366,425,463,513],
+    "capex": [95,100,110,120,130],
+    "financingCash": [-70,-100,-120,-130,-140],
+    "dividends": [70,80,90,100,120],
+    "totalAssets": [1953,2197,2464,2751,3105],
+    "shareCapital": [20,20,20,20,20],
+    "reserves": [1063,1276,1522,1788,2090],
+    "borrowings": [400,380,350,320,300],
+    "payables": [378,419,460,501,559],
+    "currentLiabilities": [590,635,677,719,785],
+    "fixedAssets": [713,727,747,771,801],
+    "workInProgress": [0,0,0,0,0],
+    "goodwill": [0,0,0,0,0],
+    "receivables": [252,279,307,334,373],
+    "inventory": [284,321,345,368,410],
+    "investments": [260,330,420,520,640],
+    "cash": [444,540,645,758,881],
+    "currentAssets": [980,1140,1297,1460,1664]
+  },
+  "events": [
+    {"year": 2024,"text": "Moved part of production to a second country","page": 27
+    },
+    {"year": 2026,"text": "New product line for kitchens","page": 6,"row": "sales"
+    }
+  ]
+}
